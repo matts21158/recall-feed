@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated": "2026-12-01T07:21:08-05:00",
+  "generated": "2026-12-01T07:28:44-05:00",
   "fda_ongoing_api_total": 1022,
   "counts": {
    "FDA": 933,
    "FSIS": 9,
    "total": 942,
-   "with_upcs": 500,
+   "with_upcs": 527,
    "class_I": 425
   },
   "include_fsis_pha": false,
@@ -58,28 +58,28 @@
    "product_description": "OsteoDenx dietary supplement capsules; \"Bio-replenishment for healthy bone formation & improved joint mobility. Sold in 30 capsule and 60 capsule blister packs.  30 count UPC: 8 57294 00722 8 60 count UPC: 8 57294 00734 1 30 count UPC (Amazon): 8 57294 00725 9  60 count UPC (Amazon): 8 57294 00724 2",
    "brand": null,
    "upcs": [
-    "85729400722860",
-    "85729400734130",
-    "85729400725960",
+    "857294007228",
+    "857294007341",
+    "857294007259",
     "857294007242"
    ],
    "upcs_raw": [
     {
-     "raw": "8 57294 00722 8 60",
-     "normalized": "85729400722860",
-     "check_digit_valid": false,
+     "raw": "8 57294 00722 8",
+     "normalized": "857294007228",
+     "check_digit_valid": true,
      "labeled": true
     },
     {
-     "raw": "8 57294 00734 1 30",
-     "normalized": "85729400734130",
-     "check_digit_valid": false,
+     "raw": "8 57294 00734 1",
+     "normalized": "857294007341",
+     "check_digit_valid": true,
      "labeled": true
     },
     {
-     "raw": "8 57294 00725 9  60",
-     "normalized": "85729400725960",
-     "check_digit_valid": false,
+     "raw": "8 57294 00725 9",
+     "normalized": "857294007259",
+     "check_digit_valid": true,
      "labeled": true
     },
     {
@@ -1616,21 +1616,28 @@
    "product_description": "Voila! juice 100% SQUEEZED ORANGE  VOILA! OAKLAND, CA 94601  16 OZ: UPC 701725001074 32 OZ: UPC 701725001081 64 OZ: UPC 701725001098 128 OZ: UPC 701725001104",
    "brand": null,
    "upcs": [
-    "70172500107432",
-    "70172500108164",
+    "701725001074",
+    "701725001081",
+    "701725001098",
     "701725001104"
    ],
    "upcs_raw": [
     {
-     "raw": "701725001074 32",
-     "normalized": "70172500107432",
-     "check_digit_valid": false,
+     "raw": "701725001074",
+     "normalized": "701725001074",
+     "check_digit_valid": true,
      "labeled": true
     },
     {
-     "raw": "701725001081 64",
-     "normalized": "70172500108164",
-     "check_digit_valid": false,
+     "raw": "701725001081",
+     "normalized": "701725001081",
+     "check_digit_valid": true,
+     "labeled": true
+    },
+    {
+     "raw": "701725001098",
+     "normalized": "701725001098",
+     "check_digit_valid": true,
      "labeled": true
     },
     {
@@ -1674,21 +1681,21 @@
    "product_description": "Andronico's COMMUNITY MARKETS  100% SQUEEZED ORANGE  ANDROINCO'S COMMUNITY MARKETS SAN LEANDRO, CA 94577  16 OZ: UPC 675643050967 32 OZ: UPC 675643050974 64 OZ: UPC 675643050981",
    "brand": null,
    "upcs": [
-    "67564305096732",
-    "67564305097464",
+    "675643050967",
+    "675643050974",
     "675643050981"
    ],
    "upcs_raw": [
     {
-     "raw": "675643050967 32",
-     "normalized": "67564305096732",
-     "check_digit_valid": false,
+     "raw": "675643050967",
+     "normalized": "675643050967",
+     "check_digit_valid": true,
      "labeled": true
     },
     {
-     "raw": "675643050974 64",
-     "normalized": "67564305097464",
-     "check_digit_valid": false,
+     "raw": "675643050974",
+     "normalized": "675643050974",
+     "check_digit_valid": true,
      "labeled": true
     },
     {
@@ -1766,8 +1773,18 @@
    "firm": "Frutas y Hortalizas del Sur S.A.",
    "product_description": "Great Value Organic Blueberries, Net Wt 10 OZ (283 g), Keep Frozen.  UPC  78742-11213.  Resealable Bag.  Distributed by:  Walmart Inc, Bentonville, AR  72716.  5 bags per shipping case.",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "078742112138"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "78742-11213",
+     "normalized": "078742112138",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "Lot 6 019 01, Best if Used By:  January 19, 2028.   Lot 6 040 01 Best if Used By:  February 9, 2028.   Lot 6 163 01  Best if Used By:  June 12, 2028.",
    "lots": [],
    "best_by_ranges": [
@@ -1849,8 +1866,18 @@
    "firm": "Frutas y Hortalizas del Sur S.A.",
    "product_description": "Great Value Organic Triple Berry Blend.  Strawberries, Blackberries, Blueberries.  Net Wt 10 OZ (283 g), Keep Frozen.  UPC  78742-11226.  Resealable Bag.  Distributed by:  Walmart Inc, Bentonville, AR  72716.  5 bags per shipping case.",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "078742112268"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "78742-11226",
+     "normalized": "078742112268",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "Lot 6 031 01,  Best if Used By:  January 31, 2028.   Lot 6 041 01, Best if Used By:  February 10, 2028.",
    "lots": [],
    "best_by_ranges": [
@@ -2015,8 +2042,18 @@
    "firm": "Frutas y Hortalizas del Sur S.A.",
    "product_description": "Tader Joe's Organic Mixed Berry Blend.  Strawberries, Blackberries, Blueberries & Raspberries.  Net Wt 12 OZ (340 g), Keep Frozen.  SKU # 97765-19547  UPC 00977654.  Resealable Bag.  Dist. & Sold Exclusively by:  Trader Joe's, Monrovia, CA  91016.  24 bags per shipping case.",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "00977654"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "00977654",
+     "normalized": "00977654",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "ean-8"
+    }
+   ],
    "code_info": "Lot 6 031 01,  Best if Used By:  January 31, 2028.",
    "lots": [],
    "best_by_ranges": [
@@ -3812,8 +3849,18 @@
    "firm": "Trader Joe's Company",
    "product_description": "Trader Joe's Crispy Rice Milk Chocolate Bar; Imported from Belgium, 3- 1.75 oz bars. Package contains 3 individually wrapped bars packaged together within one outer label.  UPC: 00515092",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "00515092"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "00515092",
+     "normalized": "00515092",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "ean-8"
+    }
+   ],
    "code_info": "Lot code: LT26189 BB 10.08.2027",
    "lots": [],
    "best_by_ranges": [
@@ -6301,8 +6348,18 @@
    "firm": "Taylor Fresh Foods Inc",
    "product_description": "Fiesta Salad with Shrimp. Ingredients: Salad (Romaine Lettuce, Cooked Shrimp *** Pico De Gallo [***Jalapeno Peppers], Fire Roasted Corn, Cooked Black Beans, Lime, Tortilla Strips ***), Creamy Poblano Dressing (***) Net Wt: 11.11 oz. Keep Refrigerated.  Dist. & Sold Exclusively By: Trader Joe's Monrovia, CA 91016.  UPC: 00818377",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "00818377"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "00818377",
+     "normalized": "00818377",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "ean-8"
+    }
+   ],
    "code_info": "Texas: TFTX212, 8/7/2026; TFTX213U11, 8/8/2026; TFTX214, 8/9/2026; TFTX215U11, 8/10/2026; TFTX216U11, 8/11/2026; TFTX217U11, 8/12/2026.",
    "lots": [],
    "best_by_ranges": [],
@@ -6914,15 +6971,39 @@
    "product_description": "Dairyland Produce, LLC Pepper Jalapeno, repackaged into the following sized clear plastic bags:   1.  1 lb., item number 01213, UPC 0009907729    2.  3 lbs., item number 02611, UPC 0009902703;     3.  5 lbs., item number 72618, UPC 0009900168;  and   4.  10 lbs., item number 71537, UPC 0009900167.   Only the 5 lb. packaging is available to consumers and retail stores.",
    "brand": null,
    "upcs": [
-    "000990772925"
+    "000099077297",
+    "000099027032",
+    "000099001681",
+    "000099001674"
    ],
    "upcs_raw": [
     {
-     "raw": "0009907729    2",
-     "normalized": "000990772925",
+     "raw": "0009907729",
+     "normalized": "000099077297",
      "check_digit_valid": true,
      "labeled": true,
-     "note": "11-digit, check digit computed"
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    },
+    {
+     "raw": "0009902703",
+     "normalized": "000099027032",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    },
+    {
+     "raw": "0009900168",
+     "normalized": "000099001681",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    },
+    {
+     "raw": "0009900167",
+     "normalized": "000099001674",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
     }
    ],
    "code_info": "Lot Codes:  X2741775, X2741859, X2744163, X2744706, X2746349, X2746490, X2748743.",
@@ -7318,8 +7399,26 @@
    "firm": "529 COMMERCE, LLC",
    "product_description": "Aquafaba Powder, Vegan Replacement, NET WT. 4 oz (113g) and 12 0z (340g), Resealable stand-up matte foil pouch with zipper. UPC 99284 53095 and UPC 99284 30622",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "099284530952",
+    "099284306229"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "99284 53095",
+     "normalized": "099284530952",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    },
+    {
+     "raw": "99284 30622",
+     "normalized": "099284306229",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "Best By 12/14/2026 (Lot 1) and Best By 12/12/2027 (Lot 2) Lots: NG2024121501, NG2025121301",
    "lots": [],
    "best_by_ranges": [
@@ -17738,14 +17837,14 @@
    "product_description": "RAW FARM RAW CHEDDAR Original NEVER WARMED ABOVE 102F (TRULY RAW) MADE WITH WHOLE RAW MILK MADE IN USA KEEP REFRIGERATED INGREDIENTS: whole raw milk, vegetable rennet, cultures, kosher sea salt Produced By: RAW FARM, LLC www.rawfarmusa.com  8 oz (227g) UPC: 835204001177  16 oz (454g) UPC: 835204000156",
    "brand": "Raw Farm Raw Cheddar",
    "upcs": [
-    "83520400117716",
+    "835204001177",
     "835204000156"
    ],
    "upcs_raw": [
     {
-     "raw": "835204001177  16",
-     "normalized": "83520400117716",
-     "check_digit_valid": false,
+     "raw": "835204001177",
+     "normalized": "835204001177",
+     "check_digit_valid": true,
      "labeled": true
     },
     {
@@ -17807,14 +17906,14 @@
    "product_description": "RAW FARM RAW CHEDDAR Jalapeno NEVER WARMED ABOVE 102F (TRULY RAW) MADE WITH WHOLE RAW MILK MADE IN USA KEEP REFRIGERATED INGREDIENTS: whole raw milk, vegetable rennet, cultures, kosher sea salt, 100% organic chili powder jalapeno, air dried green jalapeno peppers Produced By: RAW FARM, LLC www.rawfarmusa.com  8 oz (227g) UPC: 835204000330  16 oz (454g) UPC: 835204000354",
    "brand": "Raw Farm Raw Cheddar",
    "upcs": [
-    "83520400033016",
+    "835204000330",
     "835204000354"
    ],
    "upcs_raw": [
     {
-     "raw": "835204000330  16",
-     "normalized": "83520400033016",
-     "check_digit_valid": false,
+     "raw": "835204000330",
+     "normalized": "835204000330",
+     "check_digit_valid": true,
      "labeled": true
     },
     {
@@ -18237,22 +18336,31 @@
    "product_description": "Yunker(branded) Energy & Health Herbal Supplement with Vitamins; Manufactured by Sato Pharmaceuticals Co. Ltd.; 30ml container. Packed in single serving, 3 units/pack, and 10 units per pack.  Single UPC: 49873-916-11 3pack UPC: 49873-916-15 10pack UPC: 49873-916-07",
    "brand": null,
    "upcs": [
-    "498739161138",
-    "498739161510"
+    "049873916117",
+    "049873916155",
+    "049873916070"
    ],
    "upcs_raw": [
     {
-     "raw": "49873-916-11 3",
-     "normalized": "498739161138",
+     "raw": "49873-916-11",
+     "normalized": "049873916117",
      "check_digit_valid": true,
      "labeled": true,
-     "note": "11-digit, check digit computed"
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
     },
     {
-     "raw": "49873-916-15 10",
-     "normalized": "498739161510",
+     "raw": "49873-916-15",
+     "normalized": "049873916155",
      "check_digit_valid": true,
-     "labeled": true
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    },
+    {
+     "raw": "49873-916-07",
+     "normalized": "049873916070",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
     }
    ],
    "code_info": "Lot:                         Expiration date: single CXW T          Jan-27 3pack CXW T          Jan-27 10pack PXW Z        Mar-26 10pack XXW W       Dec-27",
@@ -18279,8 +18387,18 @@
    "firm": "Lidl US TRADING",
    "product_description": "Favorina Chocolate Ladybugs German-Style Nougat, Net Wt 3.52 oz (100g).  UPC 2030 4492.  Distributed By Lidl US, LLC, 3500 S. Clark St, Arlington, VA  22202.  Product of Germany.",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "20304492"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "2030 4492",
+     "normalized": "20304492",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "ean-8"
+    }
+   ],
    "code_info": "Best If Used By:  Jun 30 2026",
    "lots": [],
    "best_by_ranges": [
@@ -19164,9 +19282,17 @@
    "product_description": "Item 5650173 Trader Joe's Japanese Style Fried Rice with Edamame, Tofu, and Hijiki Seaweed. SKU #097908. Net wt. 1lb. per bag. Retail bag UPC 00979085.  Product packaging is flexible bags in a master case or flexible bags in cartons in a master case. There are 24/1lb. bags per case. Case UPC 10097908500001.  All products are intended to be stored frozen and fully cooked to 165F before eating.",
    "brand": null,
    "upcs": [
+    "00979085",
     "10097908500001"
    ],
    "upcs_raw": [
+    {
+     "raw": "00979085",
+     "normalized": "00979085",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "ean-8"
+    },
     {
      "raw": "10097908500001",
      "normalized": "10097908500001",
@@ -20361,8 +20487,7 @@
    "brand": null,
    "upcs": [
     "015000005962",
-    "015000935726",
-    "20265254565505"
+    "015000935726"
    ],
    "upcs_raw": [
     {
@@ -20376,12 +20501,6 @@
      "normalized": "015000935726",
      "check_digit_valid": true,
      "labeled": true
-    },
-    {
-     "raw": "2026  - 5254565505",
-     "normalized": "20265254565505",
-     "check_digit_valid": true,
-     "labeled": false
     }
    ],
    "code_info": "Product Number: 12212034  Batch Code/Best If Used By Date: - 5198565504 BB: 16 OCT 2026 - 5202565504 BB: 20 OCT 2026 - 5203565504 BB: 21 OCT 2026 - 5204565504 BB: 22 OCT 2026 - 5205565504 BB: 23 OCT 2026 - 5209565504 BB: 27 OCT 2026 - 5210565504 BB: 28 OCT 2026 - 5211565504 BB: 29 OCT 2026 - 5233565504 BB: 20 NOV 2026 - 5238565504 BB: 25 NOV 2026 - 5239565504 BB: 26 NOV 2026 - 5239565505 BB: 26 NOV 2026  - 5240565505 BB: 27 NOV 2026  - 5245565505 BB: 02 DEC 2026 - 5246565505 BB: 03 DEC 2026  - 5251565505 BB: 08 DEC 2026  - 5252565505 BB: 09 DEC 2026 - 5253565505 BB: 10 DEC 2026  - 5254565505 BB: 11 DEC 2026  - 5258565505 BB: 15 DEC 2026  - 5259565505 BB: 16 DEC 2026",
@@ -20742,7 +20861,8 @@
    "upcs": [
     "713733883870",
     "850061353184",
-    "072036956316"
+    "072036956316",
+    "00644358"
    ],
    "upcs_raw": [
     {
@@ -20762,6 +20882,13 @@
      "normalized": "072036956316",
      "check_digit_valid": true,
      "labeled": true
+    },
+    {
+     "raw": "0064 4358",
+     "normalized": "00644358",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "ean-8"
     }
    ],
    "code_info": "Frederik's by Meijer Slow Roasted Tomato & Parm Focaccia: Lot 20359045 UB 4/27/26,  Lot 20360217 UB 4/28/26, Lot 20367746 UB 7/3/26 & Lot 20373614 UB 8/3/26.  Fresh & Simple Roasted Tomato Parmesan Focaccia: Lot 20370988 UB 7/19/26  HT Traders Roasted Tomato Parmesan Focaccia: Lot 20360340 UB 5/1/26 & Lot 20368264 UB 7/7/26  Trader Joe's Focaccia Bread Roasted Tomato & Parm: Lot 20366937 UB 7/26/26  Lot 20367144 UB 7/27/26, Lot 20367326 UB 7/28/26, Lot 20367484 UB 7/29/26, Lot 20369659 UB 8/11/26, Lot 20370576 UB 8/13/26, Lot 20371292 UB 8/18/26, Lot 20371619 UB 8/19/26, Lot 20367326 UB 8/20/26, Lot 20375535 UB 9/14/26, Lot 20376542 UB 9/27/26, Lot 20376732 UB 9/28/26, Lot 20376925 UB 9/29/26, Lot 20377124 UB 9/30/26, Lot 20377366 UB 10/1/26, Lot 20378027 UB 10/6/26, Lot 20378264 UB 10/7/26, Lot 20378471 UB 10/8/26, Lot 20379131 UB 10/11/26, Lot 20379267 UB 10/12/26, Lot 20379723 UB 10/13/26, Lot 20380072 UB 10/14/26 & Lot 20380255 UB 10/15/26.",
@@ -22533,8 +22660,18 @@
    "firm": "The Whole Herb Company, Inc.",
    "product_description": "SENNA LEAVES F/C OG Item No: SEN15001 Net Wt: 44.75 Lbs Distributed By Whole Herb Company 19800 8th Street East, Sonoma, CA 95476 UPC 10031 44312",
    "brand": "Senna Leaves",
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "010031443127"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "10031 44312",
+     "normalized": "010031443127",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "Lot No: 003279ST",
    "lots": [
     "003279ST"
@@ -23122,8 +23259,17 @@
    "firm": "Dough-To-Go Inc",
    "product_description": "Linzer Hearts Baked Cut Out Cookies UPC 0 44964 22072 2 72 - 4.0 oz Cut Cookies CBB-220-LZ Net Weight: 18 lbs Ingredients: Enriched flour (bleached WHEAT flowr, malted barley flour, niacin, iron, thaimine mononitrate, riboflavin, folic acid), butter (pasteurized cream (MILK), salt), granulated sugar, EGGS (whole EGGS, citric acid), raspberry filling (raspberries, corn syrup, sugar, water, contains 2% or less of the following, pectin, citric acid, guar gum, calcium chloride, potassium sorbate (preservative), natural flavor, Red 40, Blue 1), vanilla. Contains: Wheat, Eggs, Milk May contain tree nuts, peanuts, and soy Dough-to-Go, Inc Santa Clara, CA 95054",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "044964220722"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "0 44964 22072 2",
+     "normalized": "044964220722",
+     "check_digit_valid": true,
+     "labeled": true
+    }
+   ],
    "code_info": "Lots: 30924, 31024, 31224, 31624, 34124, 34424, 34524, 34624, 34724, 34824, 35124, 35224, 35324, 35424, 35524, 35824, 00224, 00625, 00725, 00825, 00925, 01025, 01325, 01425, 01525, 01625, 01725, 04325, 07625, 07725, 07725, 07925, 08325, 08425, 08526, 08526, 09225, 09325, 09425, 11425, 11825, 11925, 12025, 12125, 12525, 12525, 12625, 12725, 12825, 13225, 13325, 13425, 13525, 13925, 14025, 14125, 14225, 14725, 14825, 14925, 17825, 18125, 18225, 18325, 18425, 19625, 19725, 19825, 20225, 20325, 20525, 20925, 22025, 22325, 23225, 23325, 23425, 23825, 23925, 24025, 24125, 26125, 26125, 26725, 26825",
    "lots": [],
    "best_by_ranges": [],
@@ -25220,7 +25366,7 @@
    "upcs": [
     "888109010027",
     "888109110611",
-    "88810901182616",
+    "888109011826",
     "888109110925"
    ],
    "upcs_raw": [
@@ -25237,9 +25383,9 @@
      "labeled": true
     },
     {
-     "raw": "8 88109 01182 6 16",
-     "normalized": "88810901182616",
-     "check_digit_valid": false,
+     "raw": "8 88109 01182 6",
+     "normalized": "888109011826",
+     "check_digit_valid": true,
      "labeled": true
     },
     {
@@ -25377,8 +25523,18 @@
    "firm": "Itacate Foods LLC",
    "product_description": "CAMPSITE LENTEJAS Hearty lentil soup with a tomato and cilantro base that takes no time to rehydrate. NET WT 4.0 OZ (115G) INGREDIENTS: *** VEGETABLE FLAVOR BASE (SALT, SUGAR, SOYBEAN OIL, ONION POWDER, CORN STARCH, MALTODEXTRIN, HYDROLYZED CORN PROTEIN, GARLIC POWDER, TURMERIC (COLOR), SPICES, CARROT JUICE CONCENTRATE, CALCIUM SILICATE (ANTICAKING AGENT), CARAMEL COLOR, NATURAL FLAVORS, DISODIUM INOSINATE, DISODIUM GUANYLATE, CITRIC ACID) ***",
    "brand": "Campsite Lentejas",
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "060008775317"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "6000877531",
+     "normalized": "060008775317",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "Lot: 52060 UPC: 6000877531 Best by date 8/27",
    "lots": [
     "52060"
@@ -28476,8 +28632,18 @@
    "firm": "Chicken of the Sea; Thai Union",
    "product_description": "Genova branded Solid white Tuna; In Olive Oil; Wild Caught; NET WT. 5 OZ (142g) RD WT. 4 OZ (113g); Distributed by Tri-Union Seafoods, LLC.; El Sugundo, CA 90245 U.S.A. UPC# 48000 00215,",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "048000002150"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "48000 00215",
+     "normalized": "048000002150",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "Best By dates: 12/12/2027, 01/24/2028   Lots: S94N 42K; S94N 43K; S94N 44K; S94N D1L  flat of 24- 5 ounce individual cans: 01/13/2028 ;01/17/2028; 01/24/2028; 12/12/2027; 01/21/2028; 01/27/2028 Lots: S84ND1N; S84ND2M; S84ND4H; S88ND1M; S94N42K; S94N43K; S94N44K; S94ND1M; S94ND1L   Shrink wrapped 6- 7 ounce can pack: 01/21/2028; 01/23/2028; 01/27/2028  Lots: S84ND1D; S84ND3D; S84ND2D",
    "lots": [],
    "best_by_ranges": [
@@ -28515,8 +28681,42 @@
    "firm": "Chicken of the Sea; Thai Union",
    "product_description": "HEB branded Solid White Albacore Tuna in water; Wild Caught; NET WT. 5 OZ (142g) DR WT. 4 OZ (113g); Made with Pride and Care for H-E-B, San Antonio, TX 78204  UPC# 41220 14184 (can); UPC# 41220 43345 (4 pack shrink pack)  Chunk White Albacore Tuna in water; wild caught; NET WT. 5 OZ (142g) DR WT. 4 OZ (113g); Made with Pride and Care for H-E-B, San Antonio, TX 78204  UPC# 41220 14205 (can); UPC# 41220 24585 (4 pack shrink pack)",
    "brand": "Heb",
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "041220141845",
+    "041220433452",
+    "041220142057",
+    "041220245857"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "41220 14184",
+     "normalized": "041220141845",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    },
+    {
+     "raw": "41220 43345",
+     "normalized": "041220433452",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    },
+    {
+     "raw": "41220 14205",
+     "normalized": "041220142057",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    },
+    {
+     "raw": "41220 24585",
+     "normalized": "041220245857",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "Best By dates: 12/12/2027 Lots: S9FA45K; S9FA46K",
    "lots": [],
    "best_by_ranges": [
@@ -28548,8 +28748,18 @@
    "firm": "Chicken of the Sea; Thai Union",
    "product_description": "Trader Joe's branded Solid White Albacore Tuna in Water, no salt added; NET WT. 5 OZ (142g) DR WT. 4 OZ (113g); Dist & Sold Exclusively By: Trader Joe's, Monrovia, CA 91816;  UPC# 0099 2848",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "00992848"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "0099 2848",
+     "normalized": "00992848",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "ean-8"
+    }
+   ],
    "code_info": "Best By dates: 01/08/2028; 01/09/2028 Lots: S90ND2N; S90ND1M; S90ND2N",
    "lots": [],
    "best_by_ranges": [
@@ -28614,8 +28824,18 @@
    "firm": "Chicken of the Sea; Thai Union",
    "product_description": "Genova branded Yellowfin Tuna in Extra Virgin Olive Oil and Sea Salt; NET WT. 5 OZ (142g) RD WT. 4 OZ (113g); Distributed by Tri-Union Seafoods, LLC.; El Sugundo, CA 90245 U.S.A.  UPC# 48000 13275",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "048000132758"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "48000 13275",
+     "normalized": "048000132758",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "Best By dates: 01/17/2028 Lots: S88N D1M",
    "lots": [],
    "best_by_ranges": [
@@ -28647,8 +28867,26 @@
    "firm": "Chicken of the Sea; Thai Union",
    "product_description": "Van Camp's  branded Solid Light Yellowfin in Vegetable oil;  NET WT. 5 OZ (142g) DR WT. 4 OZ (113g); Distributed by: Chicken of The Sea Intl.; El Segundo, CA 90245 U.S.A. UPC# 48000 25015 UPC# 48000 75015",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "048000250155",
+    "048000750150"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "48000 25015",
+     "normalized": "048000250155",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    },
+    {
+     "raw": "48000 75015",
+     "normalized": "048000750150",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "Best By dates: 12/02/2027 Lots: S83N 45K",
    "lots": [],
    "best_by_ranges": [
@@ -28864,8 +29102,18 @@
    "firm": "Braga Fresh Foods LLC",
    "product_description": "Simple Truth Organic, BROCCOLI FLORETS, STEAM IN BAG, 12oz, BEST IF USED BY NOV 08 2024, PRODUCT OF MEXICO",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "011110612403"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "11110 61240",
+     "normalized": "011110612403",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "BFFS295A21 13:31 UPC 11110 61240",
    "lots": [],
    "best_by_ranges": [
@@ -31719,15 +31967,16 @@
    "product_description": "365 Whole Foods Market Ricotta Part Skim 15 oz. UPC 9-94824-63052  365 Whole Foods Market Ricotta Whole Milk 15 oz. UPC 9-94824-96245  Ricotta Part Skim 65%, 70%, 75% Moisture (bulk)",
    "brand": "365",
    "upcs": [
-    "99482463052365",
+    "994824630522",
     "994824962456"
    ],
    "upcs_raw": [
     {
-     "raw": "9-94824-63052  365",
-     "normalized": "99482463052365",
-     "check_digit_valid": false,
-     "labeled": true
+     "raw": "9-94824-63052",
+     "normalized": "994824630522",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "11-digit, check digit computed"
     },
     {
      "raw": "9-94824-96245",
@@ -32828,8 +33077,18 @@
    "firm": "Somebody's Mother's Chocolate Sauce",
    "product_description": "Somebody's Mother's Island Sauce, Net Wt 9.5 oz (270g), UPC 5803100115",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "058031001152"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "5803100115",
+     "normalized": "058031001152",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "Lot 060723",
    "lots": [
     "060723"
@@ -32858,8 +33117,18 @@
    "firm": "Somebody's Mother's Chocolate Sauce",
    "product_description": "Somebody's Mother's White Chocolate, Net Wt 9.5 oz (270g), UPC 5803100102",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "058031001022"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "5803100102",
+     "normalized": "058031001022",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "Lot 060723",
    "lots": [
     "060723"
@@ -36618,8 +36887,18 @@
    "firm": "Karben4 Brewing LLC",
    "product_description": "Wisco Pop Strawberry Soda, 12 FL OZ. 355 ML, UPC 50037-32406.  Handcrafted for Wisco pop Bev. Co. Madison, WI  53704",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "050037324068"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "50037-32406",
+     "normalized": "050037324068",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "Lots:  040822.01",
    "lots": [],
    "best_by_ranges": [],
@@ -36648,8 +36927,18 @@
    "firm": "Karben4 Brewing LLC",
    "product_description": "Wisco Pop Cherry Soda, 12 FL OZ. 355 ML, UPC 50037-32412.  Handcrafted for Wisco pop Bev. Co. Madison, WI  53704",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "050037324129"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "50037-32412",
+     "normalized": "050037324129",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "Lots:  030722.01 and 040822.02",
    "lots": [],
    "best_by_ranges": [],
@@ -36678,8 +36967,18 @@
    "firm": "Karben4 Brewing LLC",
    "product_description": "Wisco Pop Grapefruit Soda, 12 FL OZ. 355 ML, UPC 50037-32408.  Handcrafted for Wisco pop Bev. Co. Madison, WI  53704",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "050037324082"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "50037-32408",
+     "normalized": "050037324082",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "Lots:  031022.02",
    "lots": [],
    "best_by_ranges": [],
@@ -36708,8 +37007,18 @@
    "firm": "Karben4 Brewing LLC",
    "product_description": "Wisco Pop Ginger Soda, 12 FL OZ. 355 ML, UPC 50037-32410.  Handcrafted for Wisco pop Bev. Co. Madison, WI  53704",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "050037324105"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "50037-32410",
+     "normalized": "050037324105",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "Lots:  031322.02 and 040822.03",
    "lots": [],
    "best_by_ranges": [],
@@ -37503,7 +37812,6 @@
    "product_description": "Abbott Similac Human Milk Fortifier 0.9g Pouch / Sachet, 50 Pouch / Sachet per retail unit. 3 retail units per case    Item numbers:  54598  5459813  5459814  5459820  5459886  6771009    Retail UPCs:   70074545998  070074545998  055325545996  070074109404  070074103297  070074671833",
    "brand": null,
    "upcs": [
-    "545985459813",
     "700745459988",
     "070074545998",
     "055325545996",
@@ -37512,12 +37820,6 @@
     "070074671833"
    ],
    "upcs_raw": [
-    {
-     "raw": "54598  5459813",
-     "normalized": "545985459813",
-     "check_digit_valid": true,
-     "labeled": false
-    },
     {
      "raw": "70074545998",
      "normalized": "700745459988",
@@ -38910,7 +39212,6 @@
    "product_description": "Abbott Similac EleCare HMO, Abbott Similac EleCare, Abbott EleCare Similac Gold, Abbott EleCare Similac 400g can. 6 cans per case     Item numbers:  6676006  6676012  6676021  6676025  6676030  6676045  6676053  6676057    Retail UPCs:   8699548995217  0070074124155  0070074123851  0070074120195  070074120850  070074122502  0070074120157",
    "brand": null,
    "upcs": [
-    "66760306676045",
     "8699548995217",
     "070074124155",
     "070074123851",
@@ -38920,12 +39221,6 @@
     "070074120157"
    ],
    "upcs_raw": [
-    {
-     "raw": "6676030  6676045",
-     "normalized": "66760306676045",
-     "check_digit_valid": true,
-     "labeled": false
-    },
     {
      "raw": "8699548995217",
      "normalized": "8699548995217",
@@ -42447,8 +42742,18 @@
    "firm": "Freshouse Produce",
    "product_description": "Wegmans Valencia Oranges, 4lb mesh bag, UPC 77890 52363",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "077890523636"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "77890 52363",
+     "normalized": "077890523636",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "There are no codes on the retail packages    Bulk boxes Shipper Reference Numbers: 1187099, 1187015 & 1187112.",
    "lots": [],
    "best_by_ranges": [],
@@ -42479,8 +42784,18 @@
    "firm": "Freshouse Produce",
    "product_description": "Fresh from the Start Red B Potatoes, 3lb mesh bag, UPC 33383 51003",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "033383510033"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "33383 51003",
+     "normalized": "033383510033",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "Trace #: 174575, 174403 & 174595.     Bulk boxes Shipper Reference Numbers: 1187098, 320873, 320992 & 2182424.",
    "lots": [],
    "best_by_ranges": [],
@@ -42511,8 +42826,26 @@
    "firm": "Freshouse Produce",
    "product_description": "Freshouse Limes, 2lb mesh bag, UPC 33383 14683 & Nature Promise Organic Limes, 1lb mesh bag, UPC 88267 53813",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "033383146836",
+    "088267538139"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "33383 14683",
+     "normalized": "033383146836",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    },
+    {
+     "raw": "88267 53813",
+     "normalized": "088267538139",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "Freshouse - Tag #'s: 174618, 174570, 174571 & 174572 . Natures Promise - Tag #: 174375.    Bulk boxes Shipper Reference Numbers: 1187112, 1187099, 1187128 & 1186832.",
    "lots": [],
    "best_by_ranges": [],
@@ -42543,8 +42876,26 @@
    "firm": "Freshouse Produce",
    "product_description": "Lemons, 2lb mesh bag sold under the brand names of Fresh from the Start, UPC 33383 14020 & Wegmans, UPC 77890 15917",
    "brand": null,
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "033383140209",
+    "077890159170"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "33383 14020",
+     "normalized": "033383140209",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    },
+    {
+     "raw": "77890 15917",
+     "normalized": "077890159170",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "10-digit labeled, leading 0 padded, check digit computed"
+    }
+   ],
    "code_info": "Fresh from the Start - Tag #'s: 174551 & 174552. There are no codes for the Wegmans brand.    Bulk boxes Shipper Reference Numbers: 1187005, 1187128, 1187103 & 1187112.",
    "lots": [],
    "best_by_ranges": [],
@@ -43717,8 +44068,18 @@
    "firm": "COCA COLA BOTTLING COMPAN",
    "product_description": "NO SUGAR NO CALORIES Diet Coke 12 FL OZ (355 mL) CONTAINS PHENYLALANINE CAFFEINE FREE THE COCA-COLA COMPANY FOR CONSUMER INFORMATION CALL 1-800-438-2653 UPC 0 495940 3",
    "brand": "No Sugar No Calories",
-   "upcs": [],
-   "upcs_raw": [],
+   "upcs": [
+    "04959403"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "0 495940 3",
+     "normalized": "04959403",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "ean-8"
+    }
+   ],
    "code_info": "NOV 0518 CNG",
    "lots": [],
    "best_by_ranges": [],
