@@ -1,22 +1,22 @@
 {
  "meta": {
-  "generated": "2026-12-16T07:09:00-05:00",
+  "generated": "2026-12-16T14:49:26-05:00",
   "fda_ongoing_api_total": 1030,
   "counts": {
    "FDA": 1030,
    "FSIS": 10,
-   "total": 1126,
-   "with_upcs": 651,
+   "total": 1127,
+   "with_upcs": 652,
    "class_I": 480,
-   "FDA-ANNOUNCEMENT": 50,
+   "FDA-ANNOUNCEMENT": 51,
    "COMPANY-NOTICE": 36,
-   "class_pending": 86,
+   "class_pending": 87,
    "merged_announcements": 5
   },
   "include_fsis_pha": false,
   "announcement_stats": {
-   "listed": 35,
-   "food": 23,
+   "listed": 36,
+   "food": 24,
    "page_errors": 0,
    "manual_rows": 36
   },
@@ -107,6 +107,63 @@
   "issues": []
  },
  "recalls": [
+  {
+   "source": "FDA-ANNOUNCEMENT",
+   "recall_number": "amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+   "firm": "Amy\u2019s Kitchen",
+   "product_description": "Breakfast Tofu Scramble Wrap",
+   "brand": "Amy\u2019s",
+   "upcs": [
+    "042272008070"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "0-42272-00807-0",
+     "normalized": "042272008070",
+     "check_digit_valid": true,
+     "labeled": true
+    }
+   ],
+   "code_info": "Amy\u2019s Kitchen, LLC of Petaluma, California is recalling 341 cases of Amy\u2019s Kitchen brand Gluten Free Breakfast Tofu Scramble Wraps, lot code 30I1626J, because it may contain undeclared milk. People who have a sensitivity or allergy to dairy may be at risk of a serious adverse reaction if they consume this product.\nFrom 10/21/2026 to 12/14/2026, the recalled products may have been distributed to Arizona, California, Delaware, the District of Columbia, Hawaii, Maryland, New Jersey, Nevada, North Carolina, Pennsylvania, Utah, Virginia, and West Virginia.\nThe product can be identified as follows:\nProduct Name : Amy\u2019s Gluten Free Breakfast Tofu Scramble Wrap\nPackaging Type & Size : 5.5 oz Plastic Film Wrapped Frozen Burrito\nConsumer Unit UPC : 0-42272-00807-0\nLot Code : 30I1626J\nBest-Before Date : 09/2028\nTo date, there have been no reported illnesses or injuries from this product.\nNo other lots or products are impacted by this recall, including other units from lot code 30I1626 that are not followed by a \u2018J\u2019.\nConsumers with a sensitivity or allergy to dairy who possess the product should not consume the product and are urged to dispose or return it to the store where it was purchased for an exchange or full refund. Consumers may call Amy's dedicated Recall Response Line at 855-215-4935 M-F 8am-5pm EST.\nThis recall is being conducted with the knowledge of the Food and Drug Administration.",
+   "lots": [
+    "30I1626J",
+    "30I1626"
+   ],
+   "best_by_ranges": [],
+   "distribution_states": [
+    "AZ",
+    "CA",
+    "DC",
+    "DE",
+    "HI",
+    "MD",
+    "NC",
+    "NJ",
+    "NV",
+    "PA",
+    "UT",
+    "VA",
+    "WV"
+   ],
+   "nationwide": false,
+   "distribution_raw": "From 10/21/2026 to 12/14/2026, the recalled products may have been distributed to Arizona, California, Delaware, the District of Columbia, Hawaii, Maryland, New Jersey, Nevada, North Carolina, Pennsylvania, Utah, Virginia, and West Virginia.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "May contain undeclared milk.",
+   "recall_date": "2026-12-15",
+   "report_date": "2026-12-16",
+   "status": "Announced",
+   "notice_type": "recall",
+   "action": "Do not eat/use. Return to the place of purchase for a refund or discard, per the official notice.",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+   "event_id": null,
+   "announcement_title": "Amy\u2019s Kitchen, LLC Recalls Gluten Free Breakfast Tofu Scramble Wrap Due to Undeclared Milk",
+   "announcement_products": 1,
+   "product_type": "Food & Beverages Allergens",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
   {
    "source": "FDA-ANNOUNCEMENT",
    "recall_number": "rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk#01",
@@ -4822,57 +4879,6 @@
   },
   {
    "source": "FDA-ANNOUNCEMENT",
-   "recall_number": "sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
-   "firm": "Sunflower Food Company",
-   "product_description": "Rabbit Creek Premium Baking Butterscotch Cookie Mix",
-   "brand": "Rabbit Creek",
-   "upcs": [
-    "701175943474"
-   ],
-   "upcs_raw": [
-    {
-     "raw": "701175943474",
-     "normalized": "701175943474",
-     "check_digit_valid": true,
-     "labeled": true
-    }
-   ],
-   "code_info": "Sunflower Food Company of Lenexa, Kansas is recalling 96 units of Rabbit Creek brand Butterscotch Cookie Mix because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions if they consume this product.\nThe product was distributed through retailer, Kitchen Kettle located in Intercourse, PA between 9/01/2026 and 12/02/2026.\nThe Rabbit Creek brand Butterscotch Cookie Mix is sold in 13.5-ounce (328g) gable boxes. The recall applies to product with the following identifiers:\n\u2022 Product # CM-603\n\u2022 UPC Code 701175943474\n\u2022 Lot code 22926RC00 (located on the side of the box)\n\u2022 Best buy date of August 17, 2028\nThe recall applies only to Butterscotch Cookie Mix with the above lot code purchased from Kitchen Kettle. No other Sunflower Food Company products are affected by this recall.\nNo consumer complaints of an allergic reaction have been received to date.\nThe issue was discovered by the retailer, as they opened a box for inspection. 29 units have already been recovered, leaving 67 units to be recalled. The company has ceased the production and distribution of this product as they investigate.\nConsumers with peanut allergies or other concerns with exposure to peanuts should not eat the impacted Butterscotch Cookie Mix, are urged to return it to the place of purchase for a full refund. Consumers with questions may contact the company\u2019s recall representative, E.J. Adams, at ej@sunflowerfoodcompany.com. The inbox will be monitored Monday \u2013 Friday, 8am \u2013 3pm Central Standard Time.",
-   "lots": [
-    "22926RC00"
-   ],
-   "best_by_ranges": [
-    {
-     "start": "2028-08-17",
-     "end": "2028-08-17",
-     "raw": "August 17, 2028",
-     "kind": "best buy date of"
-    }
-   ],
-   "distribution_states": [
-    "PA"
-   ],
-   "nationwide": false,
-   "distribution_raw": "The product was distributed through retailer, Kitchen Kettle located in Intercourse, PA between 9/01/2026 and 12/02/2026. The Rabbit Creek brand Butterscotch Cookie Mix is sold in 13.5-ounce (328g) gable boxes. The issue was discovered by the retailer, as they opened a box for inspection. The company has ceased the production and distribution of this product as they investigate.",
-   "classification": null,
-   "class_pending": true,
-   "reason": "Due to Undeclared Peanut",
-   "recall_date": "2026-12-07",
-   "report_date": "2026-12-07",
-   "status": "Announced",
-   "notice_type": "recall",
-   "action": "Do not eat/use. Return to the place of purchase per the official notice.",
-   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
-   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
-   "event_id": null,
-   "announcement_title": "Sunflower Food Company Recalls Rabbit Creek Premium Butterscotch Cookie Mix due to Undeclared Peanut",
-   "announcement_products": 1,
-   "product_type": "Food & Beverages",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
-  },
-  {
-   "source": "FDA-ANNOUNCEMENT",
    "recall_number": "iyasa-holistics-llc-recalls-8-oz-organic-neem-leaf-powder-lot-no-25247-due-possible-salmonella",
    "firm": "Iyasa Holistics, LLC.",
    "product_description": "Organic Neem Leaf Powder",
@@ -4954,9 +4960,60 @@
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
    "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
    "event_id": null,
-   "announcement_title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AUGASON FARMS VEGETABLE MEDLEY",
+   "announcement_title": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley",
    "announcement_products": 1,
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Allergens",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "source": "FDA-ANNOUNCEMENT",
+   "recall_number": "sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
+   "firm": "Sunflower Food Company",
+   "product_description": "Rabbit Creek Premium Baking Butterscotch Cookie Mix",
+   "brand": "Rabbit Creek",
+   "upcs": [
+    "701175943474"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "701175943474",
+     "normalized": "701175943474",
+     "check_digit_valid": true,
+     "labeled": true
+    }
+   ],
+   "code_info": "Sunflower Food Company of Lenexa, Kansas is recalling 96 units of Rabbit Creek brand Butterscotch Cookie Mix because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions if they consume this product.\nThe product was distributed through retailer, Kitchen Kettle located in Intercourse, PA between 9/01/2026 and 12/02/2026.\nThe Rabbit Creek brand Butterscotch Cookie Mix is sold in 13.5-ounce (328g) gable boxes. The recall applies to product with the following identifiers:\nProduct # CM-603\nUPC Code 701175943474\nLot code 22926RC00 (located on the side of the box)\nBest buy date of August 17, 2028\nThe recall applies only to Butterscotch Cookie Mix with the above lot code purchased from Kitchen Kettle. No other Sunflower Food Company products are affected by this recall.\nNo consumer complaints of an allergic reaction have been received to date.\nThe issue was discovered by the retailer, as they opened a box for inspection. 29 units have already been recovered, leaving 67 units to be recalled. The company has ceased the production and distribution of this product as they investigate.\nConsumers with peanut allergies or other concerns with exposure to peanuts should not eat the impacted Butterscotch Cookie Mix, are urged to return it to the place of purchase for a full refund. Consumers with questions may contact the company\u2019s recall representative, E.J. Adams, at ej@sunflowerfoodcompany.com . The inbox will be monitored Monday \u2013 Friday, 8am \u2013 3pm Central Standard Time.",
+   "lots": [
+    "22926RC00"
+   ],
+   "best_by_ranges": [
+    {
+     "start": "2028-08-17",
+     "end": "2028-08-17",
+     "raw": "August 17, 2028",
+     "kind": "best buy date of"
+    }
+   ],
+   "distribution_states": [
+    "PA"
+   ],
+   "nationwide": false,
+   "distribution_raw": "The product was distributed through retailer, Kitchen Kettle located in Intercourse, PA between 9/01/2026 and 12/02/2026. The Rabbit Creek brand Butterscotch Cookie Mix is sold in 13.5-ounce (328g) gable boxes. The issue was discovered by the retailer, as they opened a box for inspection. The company has ceased the production and distribution of this product as they investigate.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "Due to Undeclared Peanut",
+   "recall_date": "2026-12-04",
+   "report_date": "2026-12-07",
+   "status": "Announced",
+   "notice_type": "recall",
+   "action": "Do not eat/use. Return to the place of purchase per the official notice.",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
+   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
+   "event_id": null,
+   "announcement_title": "Sunflower Food Company Recalls Rabbit Creek Premium Butterscotch Cookie Mix Due to Undeclared Peanut",
+   "announcement_products": 1,
+   "product_type": "Food & Beverages Allergens",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-16"
   },
@@ -5684,7 +5741,7 @@
      "labeled": true
     }
    ],
-   "code_info": "Nuwati Herbals of Trenton, Texas is recalling Nuwati Herbals brand Toxaway Tea, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems. Healthy persons infected with Salmonella often experience fever, diarrhea (which may be bloody), nausea, vomiting and abdominal pain. In rare circumstances, infection with Salmonella can result in the organism getting into the bloodstream and producing more severe illnesses such as arterial infections (i.e., infected aneurysms), endocarditis and arthritis.\nToxaway Tea was distributed to Florida, North Carolina, Arkansas, South Carolina, Arizona, California, and Tennessee via Amazon, and our website between 10/12/2026 and 11/17/2026. We have also sold this product to wholesale sellers that may have further distributed the recalled product to other states.\nThis recalled Nuwati Herbals brand Toxaway Tea was sold in plastic bottles with green and white labeling. The product was sold in 6oz (170g) with UPC #859254000751 and 3oz (85g) with UPC #859254000768 and can be identified by a batch number sticker with the number: 261502.\nNo illnesses have been reported to date.\nThis recall was initiated after Nuwati Herbals was notified by their ingredient supplier, that the Yellow Dock Root ingredient may be contaminated with Salmonella. Nuwati Herbals used Yellow Dock Root in the Toxaway Tea and we are recalling this product. We have ceased the production and distribution of this batch of product.\nConsumers who have purchased the affected Toxaway Tea with the batch number 261502 are urged to discontinue use of the product, immediately discard it, and contact Nuwati Herbals for a full refund or product replacement. Consumers with questions may contact Nuwati Herbals at 214-906-5106. We are available Monday through Friday 9am-5pm Central Standard Time. You can also email our team at info@nuwatiherbals.com.",
+   "code_info": "Nuwati Herbals of Trenton, Texas is recalling Nuwati Herbals brand Toxaway Tea, because it has the potential to be contaminated with Salmonella , an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems. Healthy persons infected with Salmonella often experience fever, diarrhea (which may be bloody), nausea, vomiting and abdominal pain. In rare circumstances, infection with Salmonella can result in the organism getting into the bloodstream and producing more severe illnesses such as arterial infections (i.e., infected aneurysms), endocarditis and arthritis.\nToxaway Tea was distributed to Florida, North Carolina, Arkansas, South Carolina, Arizona, California, and Tennessee via Amazon, and our website between 10/12/2026 and 11/17/2026. We have also sold this product to wholesale sellers that may have further distributed the recalled product to other states.\nThis recalled Nuwati Herbals brand Toxaway Tea was sold in plastic bottles with green and white labeling.The product was sold in 6oz (170g) with UPC #859254000751 and 3oz (85g) with UPC #859254000768 and can be identified by a batch number sticker with the number: 261502.\nNo illnesses have been reported to date.\nThis recall was initiated after Nuwati Herbals was notified by their ingredient supplier, that the Yellow Dock Root ingredient may be contaminated with Salmonella . Nuwati Herbals used Yellow Dock Root in the Toxaway Tea and we are recalling this product.We have ceased the production and distribution of this batch of product.\nConsumers who have purchased the affected Toxaway Tea with the batch number 261502 are urged to discontinue use of the product, immediately discard it, and contact Nuwati Herbals for a full refund or product replacement. Consumers with questions may contact Nuwati Herbals at 214-906-5106. We are available Monday through Friday 9am-5pm Central Standard Time. You can also email our team at info@nuwatiherbals.com .",
    "lots": [
     "261502"
    ],
@@ -5699,7 +5756,7 @@
     "TN"
    ],
    "nationwide": false,
-   "distribution_raw": "Toxaway Tea was distributed to Florida, North Carolina, Arkansas, South Carolina, Arizona, California, and Tennessee via Amazon, and our website between 10/12/2026 and 11/17/2026. We have also sold this product to wholesale sellers that may have further distributed the recalled product to other states. This recalled Nuwati Herbals brand Toxaway Tea was sold in plastic bottles with green and white labeling. The product was sold in 6oz (170g) with UPC #859254000751 and 3oz (85g) with UPC #859254000768 and can be identified by a batch number sticker with the number: 261502. We have ceased the pro",
+   "distribution_raw": "Toxaway Tea was distributed to Florida, North Carolina, Arkansas, South Carolina, Arizona, California, and Tennessee via Amazon, and our website between 10/12/2026 and 11/17/2026. We have also sold this product to wholesale sellers that may have further distributed the recalled product to other states. This recalled Nuwati Herbals brand Toxaway Tea was sold in plastic bottles with green and white labeling.The product was sold in 6oz (170g) with UPC #859254000751 and 3oz (85g) with UPC #859254000768 and can be identified by a batch number sticker with the number: 261502. Nuwati Herbals used Yel",
    "classification": null,
    "class_pending": true,
    "reason": "Potential to be contaminated with Salmonella",
@@ -5711,9 +5768,9 @@
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
    "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
    "event_id": null,
-   "announcement_title": "NUWATI HERBALS RECALLS TOXAWAY TEA BECAUSE OF POSSIBLE HEALTH RISK",
+   "announcement_title": "Nuwati Herbals Recalls Toxaway Tea Because of Possible Health Risk",
    "announcement_products": 1,
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Foodborne Illness",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-16"
   },
