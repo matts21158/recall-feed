@@ -1,16 +1,16 @@
 {
  "meta": {
-  "generated": "2026-12-17T06:52:28-05:00",
+  "generated": "2026-12-17T06:55:19-05:00",
   "fda_ongoing_api_total": 1030,
   "counts": {
    "FDA": 1030,
    "FSIS": 10,
-   "total": 1137,
-   "with_upcs": 661,
+   "total": 1142,
+   "with_upcs": 666,
    "class_I": 480,
    "FDA-ANNOUNCEMENT": 97,
-   "COMPANY-NOTICE": 0,
-   "class_pending": 97,
+   "COMPANY-NOTICE": 5,
+   "class_pending": 102,
    "merged_announcements": 6
   },
   "include_fsis_pha": false,
@@ -108,8 +108,8 @@
     "source": "COMPANY-NOTICE",
     "firm": "Flowers Foods, Inc.",
     "rows": 36,
-    "merged_rows": 36,
-    "kept_rows": 0,
+    "merged_rows": 31,
+    "kept_rows": 5,
     "merged_into": [
      "FDA-ANNOUNCEMENT:flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
     ],
@@ -1038,8 +1038,7 @@
    ],
    "code_info": "codes: 166 344 12:44 -; 166 344 13:37 | dates: Dec 31 26 | UPC as printed: 73402115405",
    "lots": [
-    "166 344 12:44 -",
-    "166 344 13:37"
+    "166 344 12:44 - 166 344 13:37"
    ],
    "best_by_ranges": [
     {
@@ -1104,8 +1103,7 @@
    ],
    "code_info": "codes: 166 344 14:42 -; 166 344 15:12 | dates: Dec 31 26 | UPC as printed: 73402115207",
    "lots": [
-    "166 344 14:42 -",
-    "166 344 15:12"
+    "166 344 14:42 - 166 344 15:12"
    ],
    "best_by_ranges": [
     {
@@ -1170,8 +1168,7 @@
    ],
    "code_info": "codes: 166 344 12:44 -; 166 344 13:37 | dates: Dec 31 26 | UPC as printed: 73402115108",
    "lots": [
-    "166 344 12:44 -",
-    "166 344 13:37"
+    "166 344 12:44 - 166 344 13:37"
    ],
    "best_by_ranges": [
     {
@@ -1236,10 +1233,8 @@
    ],
    "code_info": "codes: 166 343 22:43 -; 166 344 01:11; 166 344 04:05 -; 166 344 04:40 | dates: Dec 22 26; Dec 23 26; Dec 23 26 | UPC as printed: 13764027053",
    "lots": [
-    "166 343 22:43 -",
-    "166 344 01:11",
-    "166 344 04:05 -",
-    "166 344 04:40"
+    "166 343 22:43 - 166 344 01:11",
+    "166 344 04:05 - 166 344 04:40"
    ],
    "best_by_ranges": [
     {
@@ -1286,7 +1281,6 @@
    "announcement_products": 33,
    "product_group": "Multiple types of bread loaves",
    "product_type": "Food & Beverages Contaminants",
-   "company_notice_url": "https://flowersfoods.com/news/news-releases/2026/flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination/",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
   },
@@ -1310,8 +1304,7 @@
    ],
    "code_info": "codes: 166 343 16:18 -; 166 343 17:42 | dates: Dec 22 26 | UPC as printed: 13764027138",
    "lots": [
-    "166 343 16:18 -",
-    "166 343 17:42"
+    "166 343 16:18 - 166 343 17:42"
    ],
    "best_by_ranges": [
     {
@@ -1376,8 +1369,7 @@
    ],
    "code_info": "codes: 166 343 14:05 -; 166 343 15:46 | dates: Dec 22 26 | UPC as printed: 13764027121",
    "lots": [
-    "166 343 14:05 -",
-    "166 343 15:46"
+    "166 343 14:05 - 166 343 15:46"
    ],
    "best_by_ranges": [
     {
@@ -1442,8 +1434,7 @@
    ],
    "code_info": "codes: 166 344 02:24 -; 166 344 03:20 | dates: Dec 22 26 | UPC as printed: 13764027039",
    "lots": [
-    "166 344 02:24 -",
-    "166 344 03:20"
+    "166 344 02:24 - 166 344 03:20"
    ],
    "best_by_ranges": [
     {
@@ -1508,8 +1499,7 @@
    ],
    "code_info": "codes: 166 344 01:13 -; 166 344 02:24 | dates: Dec 23 26 | UPC as printed: 13764027282",
    "lots": [
-    "166 344 01:13 -",
-    "166 344 02:24"
+    "166 344 01:13 - 166 344 02:24"
    ],
    "best_by_ranges": [
     {
@@ -1573,8 +1563,7 @@
    ],
    "code_info": "codes: 166 344 01:13 -; 166 344 02:24 | dates: Dec 23 26 | UPC as printed: 845215988602",
    "lots": [
-    "166 344 01:13 -",
-    "166 344 02:24"
+    "166 344 01:13 - 166 344 02:24"
    ],
    "best_by_ranges": [
     {
@@ -1639,8 +1628,7 @@
    ],
    "code_info": "codes: 166 343 23:00 -; 166 343 23:15 | dates: Dec 22 26 | UPC as printed: 13764028074",
    "lots": [
-    "166 343 23:00 -",
-    "166 343 23:15"
+    "166 343 23:00 - 166 343 23:15"
    ],
    "best_by_ranges": [
     {
@@ -1705,8 +1693,7 @@
    ],
    "code_info": "codes: 166 344 04:48 -; 166 344 06:27 | dates: Dec 23 26 | UPC as printed: 13764027220",
    "lots": [
-    "166 344 04:48 -",
-    "166 344 06:27"
+    "166 344 04:48 - 166 344 06:27"
    ],
    "best_by_ranges": [
     {
@@ -1771,8 +1758,7 @@
    ],
    "code_info": "codes: 166 343 07:59 -; 166 343 09:21 | dates: Dec 22 26 | UPC as printed: 13764028081",
    "lots": [
-    "166 343 07:59 -",
-    "166 343 09:21"
+    "166 343 07:59 - 166 343 09:21"
    ],
    "best_by_ranges": [
     {
@@ -1837,8 +1823,7 @@
    ],
    "code_info": "codes: 166 343 07:59 -; 166 343 09:21 | dates: Dec 22 26 | UPC as printed: 13764027879",
    "lots": [
-    "166 343 07:59 -",
-    "166 343 09:21"
+    "166 343 07:59 - 166 343 09:21"
    ],
    "best_by_ranges": [
     {
@@ -1903,8 +1888,7 @@
    ],
    "code_info": "codes: 166 344 09:19 -; 166 344 10:16 | dates: Dec 26 26 | UPC as printed: 78742020525",
    "lots": [
-    "166 344 09:19 -",
-    "166 344 10:16"
+    "166 344 09:19 - 166 344 10:16"
    ],
    "best_by_ranges": [
     {
@@ -1969,10 +1953,8 @@
    ],
    "code_info": "codes: 166 344 11:33 -; 166 344 12:36; 166 344 13:51 -; 166 344 14:08 | dates: Dec 29 26; Dec 29 26 | UPC as printed: 78742020532",
    "lots": [
-    "166 344 11:33 -",
-    "166 344 12:36",
-    "166 344 13:51 -",
-    "166 344 14:08"
+    "166 344 11:33 - 166 344 12:36",
+    "166 344 13:51 - 166 344 14:08"
    ],
    "best_by_ranges": [
     {
@@ -2037,8 +2019,7 @@
    ],
    "code_info": "codes: 166 344 10:22 -; 166 344 11:29 | dates: Dec 29 26 | UPC as printed: 78742020471",
    "lots": [
-    "166 344 10:22 -",
-    "166 344 11:29"
+    "166 344 10:22 - 166 344 11:29"
    ],
    "best_by_ranges": [
     {
@@ -2103,8 +2084,7 @@
    ],
    "code_info": "codes: 166 344 06:41 -; 166 344 09:14 | dates: Dec 29 26 | UPC as printed: 78742020570",
    "lots": [
-    "166 344 06:41 -",
-    "166 344 09:14"
+    "166 344 06:41 - 166 344 09:14"
    ],
    "best_by_ranges": [
     {
@@ -2169,8 +2149,7 @@
    ],
    "code_info": "codes: 166 344 21:50 -; 166 344 22:31 | dates: Dec 26 26 | UPC as printed: 41268168620",
    "lots": [
-    "166 344 21:50 -",
-    "166 344 22:31"
+    "166 344 21:50 - 166 344 22:31"
    ],
    "best_by_ranges": [
     {
@@ -2235,8 +2214,7 @@
    ],
    "code_info": "codes: 166 344 13:45 -; 166 344 14:28 | dates: Dec 26 26 | UPC as printed: 41268206261",
    "lots": [
-    "166 344 13:45 -",
-    "166 344 14:28"
+    "166 344 13:45 - 166 344 14:28"
    ],
    "best_by_ranges": [
     {
@@ -2301,8 +2279,7 @@
    ],
    "code_info": "codes: 166 344 12:44 -; 166 344 13:37 | dates: Dec 29 26 | UPC as printed: 41268206278",
    "lots": [
-    "166 344 12:44 -",
-    "166 344 13:37"
+    "166 344 12:44 - 166 344 13:37"
    ],
    "best_by_ranges": [
     {
@@ -2367,8 +2344,7 @@
    ],
    "code_info": "codes: 166 344 15:38 -; 166 344 16:59 | dates: Dec 29 26 | UPC as printed: 41268255054",
    "lots": [
-    "166 344 15:38 -",
-    "166 344 16:59"
+    "166 344 15:38 - 166 344 16:59"
    ],
    "best_by_ranges": [
     {
@@ -2433,8 +2409,7 @@
    ],
    "code_info": "codes: 166 344 14:42 -; 166 344 15:12 | dates: Dec 29 26 | UPC as printed: 41268206674",
    "lots": [
-    "166 344 14:42 -",
-    "166 344 15:12"
+    "166 344 14:42 - 166 344 15:12"
    ],
    "best_by_ranges": [
     {
@@ -2499,8 +2474,7 @@
    ],
    "code_info": "codes: 166 344 09:19 -; 166 344 10:16 | dates: Dec 26 26 | UPC as printed: 72036900142",
    "lots": [
-    "166 344 09:19 -",
-    "166 344 10:16"
+    "166 344 09:19 - 166 344 10:16"
    ],
    "best_by_ranges": [
     {
@@ -2565,10 +2539,8 @@
    ],
    "code_info": "codes: 166 344 11:33 -; 166 344 12:36; 166 344 13:51 -; 166 344 14:08 | dates: Dec 29 26; Dec 29 26 | UPC as printed: 72036900159",
    "lots": [
-    "166 344 11:33 -",
-    "166 344 12:36",
-    "166 344 13:51 -",
-    "166 344 14:08"
+    "166 344 11:33 - 166 344 12:36",
+    "166 344 13:51 - 166 344 14:08"
    ],
    "best_by_ranges": [
     {
@@ -2623,8 +2595,7 @@
    "upcs_raw": [],
    "code_info": "codes: 166 344 12:44 -; 166 344 13:37 | dates: Dec 29 26",
    "lots": [
-    "166 344 12:44 -",
-    "166 344 13:37"
+    "166 344 12:44 - 166 344 13:37"
    ],
    "best_by_ranges": [
     {
@@ -2688,8 +2659,7 @@
    ],
    "code_info": "codes: 166 344 13:45 -; 166 344 14:28 | dates: Dec 26 26 | UPC as printed: 4099100042832",
    "lots": [
-    "166 344 13:45 -",
-    "166 344 14:28"
+    "166 344 13:45 - 166 344 14:28"
    ],
    "best_by_ranges": [
     {
@@ -2753,8 +2723,7 @@
    ],
    "code_info": "codes: 166 344 13:45 -; 166 344 14:28 | dates: Dec 26 26 | UPC as printed: 4061459284096",
    "lots": [
-    "166 344 13:45 -",
-    "166 344 14:28"
+    "166 344 13:45 - 166 344 14:28"
    ],
    "best_by_ranges": [
     {
@@ -2818,10 +2787,8 @@
    ],
    "code_info": "codes: 166 344 11:33 -; 166 344 12:36; 166 344 13:51 -; 166 344 14:08 | dates: Dec 29 26; Dec 29 26 | UPC as printed: 4061459284089",
    "lots": [
-    "166 344 11:33 -",
-    "166 344 12:36",
-    "166 344 13:51 -",
-    "166 344 14:08"
+    "166 344 11:33 - 166 344 12:36",
+    "166 344 13:51 - 166 344 14:08"
    ],
    "best_by_ranges": [
     {
@@ -2885,8 +2852,7 @@
    ],
    "code_info": "codes: 166 344 15:38 -; 166 344 16:59 | dates: Dec 29 26 | UPC as printed: 4061459284034",
    "lots": [
-    "166 344 15:38 -",
-    "166 344 16:59"
+    "166 344 15:38 - 166 344 16:59"
    ],
    "best_by_ranges": [
     {
@@ -2950,8 +2916,7 @@
    ],
    "code_info": "codes: 166 344 20:46 -; 166 344 21:37 | dates: Dec 29 26 | UPC as printed: 4061459284102",
    "lots": [
-    "166 344 20:46 -",
-    "166 344 21:37"
+    "166 344 20:46 - 166 344 21:37"
    ],
    "best_by_ranges": [
     {
@@ -3015,10 +2980,8 @@
    ],
    "code_info": "codes: 166 342 9:03 -; 166 342 9:44; 166 343 4:13 -; 166 343 6:04 | dates: Dec 27 26; Dec 28 26 | UPC as printed: 4061459284041",
    "lots": [
-    "166 342 9:03 -",
-    "166 342 9:44",
-    "166 343 4:13 -",
-    "166 343 6:04"
+    "166 342 9:03 - 166 342 9:44",
+    "166 343 4:13 - 166 343 6:04"
    ],
    "best_by_ranges": [
     {
@@ -3089,8 +3052,7 @@
    ],
    "code_info": "codes: 166 344 19:34 -; 166 344 20:24 | dates: Dec 24 26 | UPC as printed: 72250025232",
    "lots": [
-    "166 344 19:34 -",
-    "166 344 20:24"
+    "166 344 19:34 - 166 344 20:24"
    ],
    "best_by_ranges": [
     {
@@ -3132,6 +3094,333 @@
    "product_group": "Multiple types of bread loaves",
    "product_type": "Food & Beverages Contaminants",
    "company_notice_url": "https://flowersfoods.com/news/news-releases/2026/flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination/",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "source": "COMPANY-NOTICE",
+   "recall_number": "flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination#05",
+   "firm": "Flowers Foods, Inc.",
+   "product_description": "Dave's Killer Bread 100% Wheat 25 oz.",
+   "brand": "Dave's Killer Bread",
+   "upcs": [
+    "137640271764"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "13764027176",
+     "normalized": "137640271764",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "11-digit, check digit computed"
+    }
+   ],
+   "code_info": "product codes: 166 344 03:26 \u2013 166 344 03:46 | best if used by: Dec 23 26 | UPC as printed: 13764027176",
+   "lots": [
+    "166 344 03:26 \u2013 166 344 03:46"
+   ],
+   "best_by_ranges": [
+    {
+     "start": "2026-12-23",
+     "end": "2026-12-23",
+     "kind": "best if used by",
+     "raw": "Dec 23 26"
+    }
+   ],
+   "distribution_states": [
+    "CT",
+    "DE",
+    "MA",
+    "MD",
+    "ME",
+    "NH",
+    "NJ",
+    "NY",
+    "PA",
+    "RI",
+    "VA",
+    "VT"
+   ],
+   "nationwide": false,
+   "distribution_raw": "Distributed to retail customers in Connecticut, Delaware, Massachusetts, Maryland, Maine, New Hampshire, New Jersey, New York, Pennsylvania, Rhode Island, Virginia, and Vermont.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "Possible foreign matter contamination: potential presence of aluminum fragments (products produced at Lepage Bakeries - Cedar St., Lewiston, Maine).",
+   "recall_date": "2026-12-14",
+   "report_date": "2026-12-14",
+   "status": "Announced",
+   "notice_type": "recall",
+   "action": "Do not eat. Discard the product or return it to the place of purchase for a full refund, per the official notice.",
+   "source_url": "https://flowersfoods.com/news/news-releases/2026/flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination/",
+   "announcement_url": "https://flowersfoods.com/news/news-releases/2026/flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination/",
+   "event_id": null,
+   "announcement_title": "FLOWERS FOODS ISSUES RECALL OF SELECT PRODUCTS DUE TO POSSIBLE FOREIGN MATTER CONTAMINATION",
+   "announcement_products": 36,
+   "manual_entry": true,
+   "expires_after_days": 60,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "source": "COMPANY-NOTICE",
+   "recall_number": "flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination#06",
+   "firm": "Flowers Foods, Inc.",
+   "product_description": "Dave's Killer Bread 2 Pack 21 Whole Grain 54 oz.",
+   "brand": "Dave's Killer Bread",
+   "upcs": [
+    "137640277568"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "13764027756",
+     "normalized": "137640277568",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "11-digit, check digit computed"
+    }
+   ],
+   "code_info": "product codes: 166 343 23:00 \u2013 166 343 23:15 | best if used by: Dec 22 26 | UPC as printed: 13764027756",
+   "lots": [
+    "166 343 23:00 \u2013 166 343 23:15"
+   ],
+   "best_by_ranges": [
+    {
+     "start": "2026-12-22",
+     "end": "2026-12-22",
+     "kind": "best if used by",
+     "raw": "Dec 22 26"
+    }
+   ],
+   "distribution_states": [
+    "CT",
+    "DE",
+    "MA",
+    "MD",
+    "ME",
+    "NH",
+    "NJ",
+    "NY",
+    "PA",
+    "RI",
+    "VA",
+    "VT"
+   ],
+   "nationwide": false,
+   "distribution_raw": "Distributed to retail customers in Connecticut, Delaware, Massachusetts, Maryland, Maine, New Hampshire, New Jersey, New York, Pennsylvania, Rhode Island, Virginia, and Vermont.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "Possible foreign matter contamination: potential presence of aluminum fragments (products produced at Lepage Bakeries - Cedar St., Lewiston, Maine).",
+   "recall_date": "2026-12-14",
+   "report_date": "2026-12-14",
+   "status": "Announced",
+   "notice_type": "recall",
+   "action": "Do not eat. Discard the product or return it to the place of purchase for a full refund, per the official notice.",
+   "source_url": "https://flowersfoods.com/news/news-releases/2026/flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination/",
+   "announcement_url": "https://flowersfoods.com/news/news-releases/2026/flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination/",
+   "event_id": null,
+   "announcement_title": "FLOWERS FOODS ISSUES RECALL OF SELECT PRODUCTS DUE TO POSSIBLE FOREIGN MATTER CONTAMINATION",
+   "announcement_products": 36,
+   "manual_entry": true,
+   "expires_after_days": 60,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "source": "COMPANY-NOTICE",
+   "recall_number": "flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination#07",
+   "firm": "Flowers Foods, Inc.",
+   "product_description": "Dave's Killer Bread 2 Pack Good Seed 54 oz.",
+   "brand": "Dave's Killer Bread",
+   "upcs": [
+    "137640277322"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "13764027732",
+     "normalized": "137640277322",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "11-digit, check digit computed"
+    }
+   ],
+   "code_info": "product codes: 166 343 14:05 \u2013 166 343 15:46 | best if used by: Dec 22 26 | UPC as printed: 13764027732",
+   "lots": [
+    "166 343 14:05 \u2013 166 343 15:46"
+   ],
+   "best_by_ranges": [
+    {
+     "start": "2026-12-22",
+     "end": "2026-12-22",
+     "kind": "best if used by",
+     "raw": "Dec 22 26"
+    }
+   ],
+   "distribution_states": [
+    "CT",
+    "DE",
+    "MA",
+    "MD",
+    "ME",
+    "NH",
+    "NJ",
+    "NY",
+    "PA",
+    "RI",
+    "VA",
+    "VT"
+   ],
+   "nationwide": false,
+   "distribution_raw": "Distributed to retail customers in Connecticut, Delaware, Massachusetts, Maryland, Maine, New Hampshire, New Jersey, New York, Pennsylvania, Rhode Island, Virginia, and Vermont.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "Possible foreign matter contamination: potential presence of aluminum fragments (products produced at Lepage Bakeries - Cedar St., Lewiston, Maine).",
+   "recall_date": "2026-12-14",
+   "report_date": "2026-12-14",
+   "status": "Announced",
+   "notice_type": "recall",
+   "action": "Do not eat. Discard the product or return it to the place of purchase for a full refund, per the official notice.",
+   "source_url": "https://flowersfoods.com/news/news-releases/2026/flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination/",
+   "announcement_url": "https://flowersfoods.com/news/news-releases/2026/flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination/",
+   "event_id": null,
+   "announcement_title": "FLOWERS FOODS ISSUES RECALL OF SELECT PRODUCTS DUE TO POSSIBLE FOREIGN MATTER CONTAMINATION",
+   "announcement_products": 36,
+   "manual_entry": true,
+   "expires_after_days": 60,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "source": "COMPANY-NOTICE",
+   "recall_number": "flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination#08",
+   "firm": "Flowers Foods, Inc.",
+   "product_description": "Dave's Killer Bread 21 Whole Grain 27 oz.",
+   "brand": "Dave's Killer Bread",
+   "upcs": [
+    "137640270538"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "13764027053",
+     "normalized": "137640270538",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "11-digit, check digit computed"
+    }
+   ],
+   "code_info": "product codes: 166 343 22:43 \u2013 166 344 01:11; 166 344 04:05 \u2013 166 344 04:40 | best if used by: Dec 22 26; Dec 23 26; Dec 23 26 | UPC as printed: 13764027053",
+   "lots": [
+    "166 343 22:43 \u2013 166 344 01:11",
+    "166 344 04:05 \u2013 166 344 04:40"
+   ],
+   "best_by_ranges": [
+    {
+     "start": "2026-12-22",
+     "end": "2026-12-22",
+     "kind": "best if used by",
+     "raw": "Dec 22 26"
+    },
+    {
+     "start": "2026-12-23",
+     "end": "2026-12-23",
+     "kind": "best if used by",
+     "raw": "Dec 23 26"
+    }
+   ],
+   "distribution_states": [
+    "CT",
+    "DE",
+    "MA",
+    "MD",
+    "ME",
+    "NH",
+    "NJ",
+    "NY",
+    "PA",
+    "RI",
+    "VA",
+    "VT"
+   ],
+   "nationwide": false,
+   "distribution_raw": "Distributed to retail customers in Connecticut, Delaware, Massachusetts, Maryland, Maine, New Hampshire, New Jersey, New York, Pennsylvania, Rhode Island, Virginia, and Vermont.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "Possible foreign matter contamination: potential presence of aluminum fragments (products produced at Lepage Bakeries - Cedar St., Lewiston, Maine).",
+   "recall_date": "2026-12-14",
+   "report_date": "2026-12-14",
+   "status": "Announced",
+   "notice_type": "recall",
+   "action": "Do not eat. Discard the product or return it to the place of purchase for a full refund, per the official notice.",
+   "source_url": "https://flowersfoods.com/news/news-releases/2026/flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination/",
+   "announcement_url": "https://flowersfoods.com/news/news-releases/2026/flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination/",
+   "event_id": null,
+   "announcement_title": "FLOWERS FOODS ISSUES RECALL OF SELECT PRODUCTS DUE TO POSSIBLE FOREIGN MATTER CONTAMINATION",
+   "announcement_products": 36,
+   "manual_entry": true,
+   "expires_after_days": 60,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "source": "COMPANY-NOTICE",
+   "recall_number": "flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination#13",
+   "firm": "Flowers Foods, Inc.",
+   "product_description": "Dave's Killer Bread Powerseed Thin Sliced 20.5 oz.",
+   "brand": "Dave's Killer Bread",
+   "upcs": [
+    "137640271900"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "13764027190",
+     "normalized": "137640271900",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "11-digit, check digit computed"
+    }
+   ],
+   "code_info": "product codes: 166 344 01:13 \u2013 166 344 02:24 | best if used by: Dec 23 26 | UPC as printed: 13764027190",
+   "lots": [
+    "166 344 01:13 \u2013 166 344 02:24"
+   ],
+   "best_by_ranges": [
+    {
+     "start": "2026-12-23",
+     "end": "2026-12-23",
+     "kind": "best if used by",
+     "raw": "Dec 23 26"
+    }
+   ],
+   "distribution_states": [
+    "CT",
+    "DE",
+    "MA",
+    "MD",
+    "ME",
+    "NH",
+    "NJ",
+    "NY",
+    "PA",
+    "RI",
+    "VA",
+    "VT"
+   ],
+   "nationwide": false,
+   "distribution_raw": "Distributed to retail customers in Connecticut, Delaware, Massachusetts, Maryland, Maine, New Hampshire, New Jersey, New York, Pennsylvania, Rhode Island, Virginia, and Vermont.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "Possible foreign matter contamination: potential presence of aluminum fragments (products produced at Lepage Bakeries - Cedar St., Lewiston, Maine).",
+   "recall_date": "2026-12-14",
+   "report_date": "2026-12-14",
+   "status": "Announced",
+   "notice_type": "recall",
+   "action": "Do not eat. Discard the product or return it to the place of purchase for a full refund, per the official notice.",
+   "source_url": "https://flowersfoods.com/news/news-releases/2026/flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination/",
+   "announcement_url": "https://flowersfoods.com/news/news-releases/2026/flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination/",
+   "event_id": null,
+   "announcement_title": "FLOWERS FOODS ISSUES RECALL OF SELECT PRODUCTS DUE TO POSSIBLE FOREIGN MATTER CONTAMINATION",
+   "announcement_products": 36,
+   "manual_entry": true,
+   "expires_after_days": 60,
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
   },
