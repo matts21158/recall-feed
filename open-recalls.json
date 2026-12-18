@@ -1,22 +1,22 @@
 {
  "meta": {
-  "generated": "2026-12-18T06:54:24-05:00",
+  "generated": "2026-12-18T06:55:19-05:00",
   "fda_ongoing_api_total": 1030,
   "counts": {
    "FDA": 1030,
    "FSIS": 10,
-   "total": 1143,
-   "with_upcs": 667,
+   "total": 1142,
+   "with_upcs": 666,
    "class_I": 480,
-   "FDA-ANNOUNCEMENT": 98,
+   "FDA-ANNOUNCEMENT": 97,
    "COMPANY-NOTICE": 5,
-   "class_pending": 103,
+   "class_pending": 102,
    "merged_announcements": 5
   },
   "include_fsis_pha": false,
   "announcement_stats": {
    "listed": 36,
-   "food": 25,
+   "food": 24,
    "page_errors": 0,
    "manual_rows": 36
   },
@@ -5918,60 +5918,6 @@
    "announcement_products": 1,
    "product_type": "Food & Beverages",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "source": "FDA-ANNOUNCEMENT",
-   "recall_number": "ocpp-llc-voluntarily-removes-oc-raw-freeze-dried-chicken-hearts-market-because-potential-health-risk",
-   "firm": "OCPP, LLC",
-   "product_description": "Freeze Dried Chicken Hearts",
-   "brand": "OC Raw",
-   "upcs": [
-    "095225853340"
-   ],
-   "upcs_raw": [
-    {
-     "raw": "095225853340",
-     "normalized": "095225853340",
-     "check_digit_valid": true,
-     "labeled": true
-    }
-   ],
-   "code_info": "OCPP, LLC of Corona, California is removing from the market 144 lbs. of Freeze Dried Chicken Hearts because it has the potential to be contaminated with Salmonella . Salmonella can affect animals eating the products and there is risk to humans from handling contaminated pet products, especially if they have not thoroughly washed their hands after having contact with the products or any surfaces exposed to these products.\nHealthy people infected with Salmonella should monitor themselves for some or all of the following symptoms: nausea, vomiting, diarrhea or bloody diarrhea, abdominal cramping and fever. Rarely, Salmonella can result in more serious ailments, including arterial infections, endocarditis, arthritis, muscle pain, eye irritation, and urinary tract symptoms. Consumers exhibiting these signs after having contact with this product should contact their healthcare providers.\nPets with Salmonella infections may be lethargic and have diarrhea or bloody diarrhea, fever, and vomiting. Some pets will have only decreased appetite, fever and abdominal pain. Infected but otherwise, healthy pets can be carriers and infect other animals or humans. If your pet has consumed the recalled product and has these symptoms, please contact your veterinarian.\nThis product was distributed in California, Maryland, New Mexico, and Washington through retail stores. The product is packaged in 4 oz bags with UPC of 095225853340 stamped with lot 0697 and a USE BY date of 2/20/2028 affixed to the bags.\nNo illnesses have been reported to date in connection with this problem.\nCurrently, there is minimal information or verification. We are conducting an internal investigation. With an abundance of caution this notice is our immediate attempt to reach our consumers. The contamination was identified after a product sample collected by Washington Department of Agriculture tested positive for Salmonella . Confirmation has not been completed by OCPP. The source of the issue is currently unknown.\nCustomers who have purchased OC Raw Freeze Dried Chicken Hearts with the lot of 0697 are urged to return it to the place of purchase for a full refund. Consumers with questions may contact the company anytime.\ntoll free at 1-844-215-3647 / the office at 949-215-1111\nemail info@ocraw.com\nInstagram @oc_raw\nFacebook @ocrawdog\nwebsite at ocraw.com",
-   "lots": [
-    "0697"
-   ],
-   "best_by_ranges": [
-    {
-     "start": "2028-02-20",
-     "end": "2028-02-20",
-     "raw": "2/20/2028",
-     "kind": "use by date of"
-    }
-   ],
-   "distribution_states": [
-    "CA",
-    "MD",
-    "NM",
-    "WA"
-   ],
-   "nationwide": false,
-   "distribution_raw": "This product was distributed in California, Maryland, New Mexico, and Washington through retail stores.",
-   "classification": null,
-   "class_pending": true,
-   "reason": "Potential to be contaminated with Salmonella",
-   "recall_date": "2026-11-25",
-   "report_date": "2026-11-27",
-   "status": "Announced",
-   "notice_type": "recall",
-   "action": "Do not eat/use. Return to the place of purchase per the official notice.",
-   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ocpp-llc-voluntarily-removes-oc-raw-freeze-dried-chicken-hearts-market-because-potential-health-risk",
-   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ocpp-llc-voluntarily-removes-oc-raw-freeze-dried-chicken-hearts-market-because-potential-health-risk",
-   "event_id": null,
-   "announcement_title": "OCPP, LLC. Voluntarily Removes OC Raw Freeze Dried Chicken Hearts from the Market Because of Potential Health Risk",
-   "announcement_products": 1,
-   "product_type": "Animal & Veterinary Food & Beverages",
-   "first_seen": "2026-12-18",
    "last_seen": "2026-12-18"
   },
   {
