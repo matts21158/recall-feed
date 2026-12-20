@@ -1,22 +1,22 @@
 {
  "meta": {
-  "generated": "2026-12-20T06:48:26-05:00",
+  "generated": "2026-12-20T14:47:39-05:00",
   "fda_ongoing_api_total": 1030,
   "counts": {
    "FDA": 1030,
    "FSIS": 10,
-   "total": 1142,
-   "with_upcs": 666,
+   "total": 1143,
+   "with_upcs": 667,
    "class_I": 480,
-   "FDA-ANNOUNCEMENT": 97,
+   "FDA-ANNOUNCEMENT": 98,
    "COMPANY-NOTICE": 5,
-   "class_pending": 102,
+   "class_pending": 103,
    "merged_announcements": 3
   },
   "include_fsis_pha": false,
   "announcement_stats": {
-   "listed": 32,
-   "food": 21,
+   "listed": 33,
+   "food": 22,
    "page_errors": 0,
    "manual_rows": 36
   },
@@ -73,6 +73,106 @@
   "issues": []
  },
  "recalls": [
+  {
+   "source": "FDA-ANNOUNCEMENT",
+   "recall_number": "gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
+   "firm": "GoMacro",
+   "product_description": "Cherries + Berries MacroBar & Breakfast Variety Pack",
+   "brand": "GoMacro",
+   "upcs": [
+    "181945000826",
+    "853555006382"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "181945000826",
+     "normalized": "181945000826",
+     "check_digit_valid": true,
+     "labeled": true
+    },
+    {
+     "raw": "853555006382",
+     "normalized": "853555006382",
+     "check_digit_valid": true,
+     "labeled": true
+    }
+   ],
+   "code_info": "December 17, 2026 \u2013 GoMacro, Viola, WI is voluntarily recalling four lots of its Cherries + Berries MacroBar (2 oz) and five lots of its Breakfast Variety Packs because the recalled Cherries + Berries MacroBars (including those in the recalled Breakfast Variety Packs) may contain cherry pits or pit fragments and could present a choking risk or cause a dental injury. GoMacro is working with its retail partners to remove affected products from shelves.\nThe recalled products were sold through GoMacro.com and retailers nationwide starting on August 12, 2026.\nAffected Cherries + Berries MacroBars can be identified by checking lot number and Best by Dates on the back of the wrapper or on the back of the tray labels. The recall is limited to the products listed below and no other GoMacro products are affected by this recall .\nThe recalled product can be identified as follows:\nProduct: Cherries + Berries MacroBar, Net Weight 2oz UPC: 181945000826\nLot Numbers Affected + Best by Dates: Lot 7099 - Best by June 5, 2027\nLot 1163 - Best by June 12, 2027\nLot 7130 - Best by July 9, 2027\nLot 7146 - Best by July 29, 2027\nProduct: Breakfast Variety Pack UPC: 853555006382\nLot Numbers Affected + Best by Dates: Lot 7148 - Best by March 6, 2027\nLot 7149 - Best by June 3, 2027\nLot 7150 - Best by June 3, 2027\nLot 7151 - Best by June 13, 2027\nLot 7152 \u2013 Best by June 13, 2027\nThis voluntary recall is being conducted after GoMacro received numerous consumer complaints regarding the presence of cherry pits or pit fragments. Upon investigating these complaints, GoMacro identified two lots of dried organic cherries that contained pits or pit fragments. While occasional pits are normal and not avoidable, the presence of whole cherry pits could cause dental injury/damage or present a potential choking hazard, particularly in special risk groups, such as young children and the elderly.\nWhat to do:\nIf you have the recalled product, do not consume it. You should discard the product or you can return the product to the retailer where you purchased it for a full refund. Customers who purchased affected product on GoMacro.com will be contacted directly by email. If you have any questions, please contact our team at recall@gomacro.com or by phone at 1(833) 466-2276 Monday through Friday from 8AM-4PM CST. Anyone concerned about an injury or illness should contact a health care provider.\nWe are working to resolve this quickly and remain dedicated to the standard of trust you expect from GoMacro.\nThis recall is being made with the knowledge of the U.S. Food and Drug Administration.",
+   "lots": [
+    "7099",
+    "1163",
+    "7130",
+    "7146",
+    "7148",
+    "7149",
+    "7150",
+    "7151",
+    "7152"
+   ],
+   "best_by_ranges": [
+    {
+     "start": "2027-06-05",
+     "end": "2027-06-05",
+     "raw": "June 5, 2027",
+     "kind": "best by"
+    },
+    {
+     "start": "2027-06-12",
+     "end": "2027-06-12",
+     "raw": "June 12, 2027",
+     "kind": "best by"
+    },
+    {
+     "start": "2027-07-09",
+     "end": "2027-07-09",
+     "raw": "July 9, 2027",
+     "kind": "best by"
+    },
+    {
+     "start": "2027-07-29",
+     "end": "2027-07-29",
+     "raw": "July 29, 2027",
+     "kind": "best by"
+    },
+    {
+     "start": "2027-03-06",
+     "end": "2027-03-06",
+     "raw": "March 6, 2027",
+     "kind": "best by"
+    },
+    {
+     "start": "2027-06-03",
+     "end": "2027-06-03",
+     "raw": "June 3, 2027",
+     "kind": "best by"
+    },
+    {
+     "start": "2027-06-13",
+     "end": "2027-06-13",
+     "raw": "June 13, 2027",
+     "kind": "best by"
+    }
+   ],
+   "distribution_states": [],
+   "nationwide": true,
+   "distribution_raw": "GoMacro is working with its retail partners to remove affected products from shelves. The recalled products were sold through GoMacro.com and retailers nationwide starting on August 12, 2026. You should discard the product or you can return the product to the retailer where you purchased it for a full refund.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "May contain cherry pits or pit fragments, presenting a potential choking risk or cause a dental injury.",
+   "recall_date": "2026-12-17",
+   "report_date": "2026-12-18",
+   "status": "Announced",
+   "notice_type": "recall",
+   "action": "Do not eat/use. Return to the place of purchase for a refund or discard, per the official notice.",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
+   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
+   "event_id": null,
+   "announcement_title": "GoMacro Voluntarily Recalls Select Lots of Cherries + Berries MacroBar and Breakfast Variety Pack Due to Potential Health Risk From Cherry Pits and Fragments",
+   "announcement_products": 1,
+   "product_type": "Food & Beverages",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20"
+  },
   {
    "source": "FDA-ANNOUNCEMENT",
    "recall_number": "rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy#01",
