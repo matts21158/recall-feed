@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-21T06:51:26-05:00",
+  "generated": "2026-12-21T14:53:27-05:00",
   "fda_ongoing_api_total": 1030,
   "counts": {
    "FDA": 1030,
@@ -15,7 +15,7 @@
   },
   "include_fsis_pha": false,
   "announcement_stats": {
-   "listed": 31,
+   "listed": 32,
    "food": 23,
    "page_errors": 0,
    "manual_rows": 36
@@ -3620,38 +3620,7 @@
    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
    "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
    "event_id": null,
-   "announcement_title": "HANSCOMB & MARRA INC. DBA SAN FRANCISCO HERB COMPANY RECALLS YELLOW DOCK ROOT BECAUSE OF POSSIBLE HEALTH RISK",
-   "announcement_products": 1,
-   "product_type": "Food & Beverages",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "source": "FDA-ANNOUNCEMENT",
-   "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "firm": "Zenith Foods LLC",
-   "product_description": "Bakreu Dried Taranka with Caviar 1.13lb.",
-   "brand": "Bakreu",
-   "upcs": [],
-   "upcs_raw": [],
-   "code_info": "Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. \u201cBAKREU Dried Taranka with Caviar\u201d because the product was found to be improperly eviscerated.\nThe recalled \u201cBAKREU Dried Taranka with Caviar\u201d was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic package marked with a production date of 06/02/2026.\nThe recall was initiated after routine sampling by New York State Department of Agriculture and Markets Food Inspectors and subsequent analysis by the Department\u2019s Food Laboratory revealed that the product was not properly eviscerated prior to processing.\nThe sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium botulinum spores are more likely to be concentrated in the viscera than any other portion of the fish. Uneviscerated fish have been linked to outbreaks of botulism poisoning. Symptoms of botulism include dizziness, blurred or double vision and trouble with speaking or swallowing. Other symptoms may include difficulty breathing, muscle weakness, abdominal swelling and constipation. Seek immediate medical attention if you experience any of these symptoms.\nNo illnesses have been reported to date in connection with this problem.\nConsumers who have purchased the recalled 1.13 lb packages of \u201cBAKREU Dried Taranka with Caviar\u201d should not consume the product and are urged to return it to the place of purchase for a full refund. Consumers with questions may contact the company at 718-682-3125.",
-   "lots": [],
-   "best_by_ranges": [],
-   "distribution_states": [],
-   "nationwide": true,
-   "distribution_raw": "The recalled \u201cBAKREU Dried Taranka with Caviar\u201d was distributed nationwide in retail stores.",
-   "classification": null,
-   "class_pending": true,
-   "reason": "The product was found to be improperly eviscerated.",
-   "recall_date": "2026-12-09",
-   "report_date": "2026-12-11",
-   "status": "Announced",
-   "notice_type": "safety_alert",
-   "action": "Do not eat/use. Return to the place of purchase per the official notice.",
-   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "event_id": null,
-   "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Taranka with Caviar\u201d",
+   "announcement_title": "Hanscomb & Marra Inc. dba San Francisco Herb Company Recalls Yellow Dock Root Because of Possible Health Risk",
    "announcement_products": 1,
    "product_type": "Food & Beverages",
    "first_seen": "2026-12-15",
@@ -3690,6 +3659,37 @@
   },
   {
    "source": "FDA-ANNOUNCEMENT",
+   "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "firm": "Zenith Foods LLC",
+   "product_description": "Bakreu Dried Taranka with Caviar 1.13lb.",
+   "brand": "Bakreu",
+   "upcs": [],
+   "upcs_raw": [],
+   "code_info": "Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. \u201cBAKREU Dried Taranka with Caviar\u201d because the product was found to be improperly eviscerated.\nThe recalled \u201cBAKREU Dried Taranka with Caviar\u201d was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic package marked with a production date of 06/02/2026.\nThe recall was initiated after routine sampling by New York State Department of Agriculture and Markets Food Inspectors and subsequent analysis by the Department\u2019s Food Laboratory revealed that the product was not properly eviscerated prior to processing.\nThe sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium botulinum spores are more likely to be concentrated in the viscera than any other portion of the fish. Uneviscerated fish have been linked to outbreaks of botulism poisoning. Symptoms of botulism include dizziness, blurred or double vision and trouble with speaking or swallowing. Other symptoms may include difficulty breathing, muscle weakness, abdominal swelling and constipation. Seek immediate medical attention if you experience any of these symptoms.\nNo illnesses have been reported to date in connection with this problem.\nConsumers who have purchased the recalled 1.13 lb packages of \u201cBAKREU Dried Taranka with Caviar\u201d should not consume the product and are urged to return it to the place of purchase for a full refund. Consumers with questions may contact the company at 718-682-3125.",
+   "lots": [],
+   "best_by_ranges": [],
+   "distribution_states": [],
+   "nationwide": true,
+   "distribution_raw": "The recalled \u201cBAKREU Dried Taranka with Caviar\u201d was distributed nationwide in retail stores.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "The product was found to be improperly eviscerated.",
+   "recall_date": "2026-12-09",
+   "report_date": "2026-12-11",
+   "status": "Announced",
+   "notice_type": "safety_alert",
+   "action": "Do not eat/use. Return to the place of purchase per the official notice.",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "event_id": null,
+   "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Taranka with Caviar\u201d",
+   "announcement_products": 1,
+   "product_type": "Food & Beverages",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-21"
+  },
+  {
+   "source": "FDA-ANNOUNCEMENT",
    "recall_number": "post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk#01",
    "firm": "Post Consumer Brands",
    "product_description": "Millville Berry Kids Krunch 13 oz (46196)",
@@ -3705,7 +3705,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1; SEP2427PDA SEP2527PC1 SEP2527PD1 SEP2627PC1 SEP2627PD1 SEP2727PC1 SEP2727PD1 SEP2827PC1 SEP2827PD1 | UPC as printed: 406146143785",
+   "code_info": "dates: AUG0127PCA; AUG0127PDA; AUG0227PCA; AUG0227PDA; AUG0327PCA; AUG0327PDA; AUG0427PCA; AUG0427PDA; AUG0527PCA; AUG0527PDA; AUG0627PCA; AUG0627PDA; JUN0927PDA; JUN1027PDA; JUN1127PDA; JUN1227PCA; JUN1227PDA; SEP2327PCA; SEP2327PDA; SEP2427PC1; SEP2427PCA; SEP2427PD1; SEP2427PDA; SEP2527PC1; SEP2527PD1; SEP2627PC1; SEP2627PD1; SEP2727PC1; SEP2727PD1; SEP2827PC1; SEP2827PD1 | UPC as printed: 406146143785",
    "lots": [],
    "best_by_ranges": [
     {
@@ -3809,7 +3809,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -3845,7 +3845,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: APR1427PDA APR1527PDA APR1627PDA APR1727PDA APR1827PDA APR1927PDA AUG0827PDA AUG0927PDA AUG1027PDA JUN1427PDA JUN1527PDA JUN1627PDA JUN1727PDA JUN1827PDA OCT0627PDA OCT0727PDA OCT0827PDA OCT0927PDA OCT1027PDA | UPC as printed: 042400207573",
+   "code_info": "dates: APR1427PDA; APR1527PDA; APR1627PDA; APR1727PDA; APR1827PDA; APR1927PDA; AUG0827PDA; AUG0927PDA; AUG1027PDA; JUN1427PDA; JUN1527PDA; JUN1627PDA; JUN1727PDA; JUN1827PDA; OCT0627PDA; OCT0727PDA; OCT0827PDA; OCT0927PDA; OCT1027PDA | UPC as printed: 042400207573",
    "lots": [],
    "best_by_ranges": [
     {
@@ -3967,7 +3967,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -4003,7 +4003,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: APR1627PDA APR1727PDA APR1827PDA APR1927PCA APR1927PDA APR2027PCA APR2027PDA AUG0727PDA AUG0827PDA AUG0927PDA AUG1027PDA JUN1627PDA JUN1727PDA JUN1827PDA | UPC as printed: 194346525652",
+   "code_info": "dates: APR1627PDA; APR1727PDA; APR1827PDA; APR1927PCA; APR1927PDA; APR2027PCA; APR2027PDA; AUG0727PDA; AUG0827PDA; AUG0927PDA; AUG1027PDA; JUN1627PDA; JUN1727PDA; JUN1827PDA | UPC as printed: 194346525652",
    "lots": [],
    "best_by_ranges": [
     {
@@ -4083,7 +4083,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -4119,7 +4119,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: APR1627PCA APR1727PCA APR1827PCA APR1927PCA AUG0827PCA AUG0927PCA JUN1427PCA JUN1527PCA JUN1627PCA OCT0927PCA OCT1027PCA | UPC as printed: 042400924784",
+   "code_info": "dates: APR1627PCA; APR1727PCA; APR1827PCA; APR1927PCA; AUG0827PCA; AUG0927PCA; JUN1427PCA; JUN1527PCA; JUN1627PCA; OCT0927PCA; OCT1027PCA | UPC as printed: 042400924784",
    "lots": [],
    "best_by_ranges": [
     {
@@ -4193,7 +4193,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -4229,7 +4229,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: AUG0127PCA AUG0227PCA AUG0327PCA AUG0427PCA JUN0927PCA JUN1027PCA JUN1127PCA JUN1227PCA SEP2327PCA SEP2427PC1 SEP2527PC1 | UPC as printed: 042400462934",
+   "code_info": "dates: AUG0127PCA; AUG0227PCA; AUG0327PCA; AUG0427PCA; JUN0927PCA; JUN1027PCA; JUN1127PCA; JUN1227PCA; SEP2327PCA; SEP2427PC1; SEP2527PC1 | UPC as printed: 042400462934",
    "lots": [],
    "best_by_ranges": [
     {
@@ -4303,7 +4303,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -4339,7 +4339,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: APR1327PDA APR1427PDA APR1527PDA APR1627PDA APR1927PCA AUG0727PCA AUG0827PCA AUG0927PCA AUG1027PCA JUN1627PCA JUN1727PCA JUN1827PCA OCT0727PCA OCT0827PCA OCT0927PCA | UPC as printed: 042400148623",
+   "code_info": "dates: APR1327PDA; APR1427PDA; APR1527PDA; APR1627PDA; APR1927PCA; AUG0727PCA; AUG0827PCA; AUG0927PCA; AUG1027PCA; JUN1627PCA; JUN1727PCA; JUN1827PCA; OCT0727PCA; OCT0827PCA; OCT0927PCA | UPC as printed: 042400148623",
    "lots": [],
    "best_by_ranges": [
     {
@@ -4437,7 +4437,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -4473,7 +4473,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: APR1327PCA APR1427PCA APR1527PCA AUG0727PCA AUG0827PCA JUN1627PCA JUN1727PCA OCT0727PCA OCT0827PCA OCT0927PCA OCT1027PCA | UPC as printed: 042400402992",
+   "code_info": "dates: APR1327PCA; APR1427PCA; APR1527PCA; AUG0727PCA; AUG0827PCA; JUN1627PCA; JUN1727PCA; OCT0727PCA; OCT0827PCA; OCT0927PCA; OCT1027PCA | UPC as printed: 042400402992",
    "lots": [],
    "best_by_ranges": [
     {
@@ -4547,7 +4547,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -4583,7 +4583,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: APR1327PCA APR1427PCA APR1527PCA APR1627PCA AUG0727PCA AUG0827PCA JUN1327PCA JUN1427PCA OCT0727PCA OCT0827PCA OCT0927PCA | UPC as printed: 042400188971",
+   "code_info": "dates: APR1327PCA; APR1427PCA; APR1527PCA; APR1627PCA; AUG0727PCA; AUG0827PCA; JUN1327PCA; JUN1427PCA; OCT0727PCA; OCT0827PCA; OCT0927PCA | UPC as printed: 042400188971",
    "lots": [],
    "best_by_ranges": [
     {
@@ -4657,7 +4657,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -4693,7 +4693,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: OCT0127PCA OCT0127PDA OCT0227PCA OCT0227PDA OCT0327PCA OCT0327PDA OCT0427PCA OCT0427PDA OCT0527PCA OCT0527PDA SEP2927PCA SEP3027PCA SEP3027PDA | UPC as printed: 194346679058",
+   "code_info": "dates: OCT0127PCA; OCT0127PDA; OCT0227PCA; OCT0227PDA; OCT0327PCA; OCT0327PDA; OCT0427PCA; OCT0427PDA; OCT0527PCA; OCT0527PDA; SEP2927PCA; SEP3027PCA; SEP3027PDA | UPC as printed: 194346679058",
    "lots": [],
    "best_by_ranges": [
     {
@@ -4743,7 +4743,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -4779,7 +4779,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: APR1527PDA APR1627PDA AUG0827PDA AUG0927PDA JUN1527PDA JUN1627PDA OCT0827PDA OCT0927PDA | UPC as printed: 032251469800",
+   "code_info": "dates: APR1527PDA; APR1627PDA; AUG0827PDA; AUG0927PDA; JUN1527PDA; JUN1627PDA; OCT0827PDA; OCT0927PDA | UPC as printed: 032251469800",
    "lots": [],
    "best_by_ranges": [
     {
@@ -4835,7 +4835,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -4871,7 +4871,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: APR1327PCA APR1627PCA AUG0727PCA AUG1027PCA JUN1427PCA JUN1527PCA JUN1627PCA JUN1727PCA JUN1827PCA OCT0627PCA OCT0727PCA | UPC as printed: 042400067375",
+   "code_info": "dates: APR1327PCA; APR1627PCA; AUG0727PCA; AUG1027PCA; JUN1427PCA; JUN1527PCA; JUN1627PCA; JUN1727PCA; JUN1827PCA; OCT0627PCA; OCT0727PCA | UPC as printed: 042400067375",
    "lots": [],
    "best_by_ranges": [
     {
@@ -4945,7 +4945,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -4981,7 +4981,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: APR1527PCA APR1627PCA AUG0827PCA AUG0927PCA AUG1027PCA JUN1327PCA JUN1427PCA | UPC as printed: 042400479482",
+   "code_info": "dates: APR1527PCA; APR1627PCA; AUG0827PCA; AUG0927PCA; AUG1027PCA; JUN1327PCA; JUN1427PCA | UPC as printed: 042400479482",
    "lots": [],
    "best_by_ranges": [
     {
@@ -5031,7 +5031,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -5067,7 +5067,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: APR1327PDA APR1427PDA AUG0727PDA AUG0827PDA JUN1427PDA JUN1527PDA JUN1627PDA OCT0927PDA | UPC as printed: 042400062844",
+   "code_info": "dates: APR1327PDA; APR1427PDA; AUG0727PDA; AUG0827PDA; JUN1427PDA; JUN1527PDA; JUN1627PDA; OCT0927PDA | UPC as printed: 042400062844",
    "lots": [],
    "best_by_ranges": [
     {
@@ -5123,7 +5123,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -5159,7 +5159,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: AUG0427PCA JUN1027PCA SEP2627PC1 | UPC as printed: 195515054973",
+   "code_info": "dates: AUG0427PCA; JUN1027PCA; SEP2627PC1 | UPC as printed: 195515054973",
    "lots": [],
    "best_by_ranges": [
     {
@@ -5185,7 +5185,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -5221,7 +5221,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: APR1627PCA APR1727PCA APR1827PCA APR1927PCA | UPC as printed: 087381103629",
+   "code_info": "dates: APR1627PCA; APR1727PCA; APR1827PCA; APR1927PCA | UPC as printed: 087381103629",
    "lots": [],
    "best_by_ranges": [
     {
@@ -5253,7 +5253,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -5289,7 +5289,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: APR1427PDA APR1527PDA AUG0727PDA AUG0827PDA | UPC as printed: 041190088317",
+   "code_info": "dates: APR1427PDA; APR1527PDA; AUG0727PDA; AUG0827PDA | UPC as printed: 041190088317",
    "lots": [],
    "best_by_ranges": [
     {
@@ -5321,7 +5321,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -5357,7 +5357,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: APR1327PDA APR1427PDA AUG0727PDA JUN1427PDA OCT0627PDA OCT0727PDA | UPC as printed: 051933050501",
+   "code_info": "dates: APR1327PDA; APR1427PDA; AUG0727PDA; JUN1427PDA; OCT0627PDA; OCT0727PDA | UPC as printed: 051933050501",
    "lots": [],
    "best_by_ranges": [
     {
@@ -5401,7 +5401,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -5437,7 +5437,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: APR1627PCA AUG0727PCA OCT0627PCA OCT0727PCA | UPC as printed: 042400318606",
+   "code_info": "dates: APR1627PCA; AUG0727PCA; OCT0627PCA; OCT0727PCA | UPC as printed: 042400318606",
    "lots": [],
    "best_by_ranges": [
     {
@@ -5469,7 +5469,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -5505,7 +5505,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: AUG0427PCA JUN0927PCA JUN1027PCA | UPC as printed: 077890585719",
+   "code_info": "dates: AUG0427PCA; JUN0927PCA; JUN1027PCA | UPC as printed: 077890585719",
    "lots": [],
    "best_by_ranges": [
     {
@@ -5531,7 +5531,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -5567,7 +5567,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: APR1327PDA JUN1427PDA OCT0727PDA | UPC as printed: 072036726698",
+   "code_info": "dates: APR1327PDA; JUN1427PDA; OCT0727PDA | UPC as printed: 072036726698",
    "lots": [],
    "best_by_ranges": [
     {
@@ -5593,7 +5593,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -5629,7 +5629,7 @@
      "labeled": true
     }
    ],
-   "code_info": "dates: AUG1027PCA JUN1827PCA | UPC as printed: 042400410164",
+   "code_info": "dates: AUG1027PCA; JUN1827PCA | UPC as printed: 042400410164",
    "lots": [],
    "best_by_ranges": [
     {
@@ -5649,7 +5649,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -5699,7 +5699,7 @@
     "PR"
    ],
    "nationwide": true,
-   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. Product Description Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
+   "distribution_raw": "Post is working with its retail partners to remove affected products from shelves. These products were distributed nationwide, including Puerto Rico, through grocery stores and other retail outlets. PRODUCT DESCRIPTION Retail UPC Case GTIN Best By Date(s) Millville Berry Kids Krunch 13 oz (46196) 406146143785 4099100053166 AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 ",
    "classification": null,
    "class_pending": true,
    "reason": "Due to a Potential Choking Hazard",
@@ -5735,7 +5735,7 @@
      "labeled": true
     }
    ],
-   "code_info": "Product (EAN 7426966819082, Exp. 10/31/2027) was sold nationwide online and in retail stores.\nConsumers urged not to consume/use or feed to pets.\nMECHANICSBURG, PA, UNITED STATES, December 5, 2026 /EINPresswire.com/ -- Iyasa Holistics LLC of Mechanicsburg, PA is voluntarily recalling its 8 oz packages of Organic Neem Leaf Powder, Lot No. 25247, because it has the potential to be contaminated with Salmonella\nSalmonella is an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems. Healthy persons infected with Salmonella often experience fever, diarrhea (which may be bloody), nausea, vomiting, and abdominal pain. In rare circumstances, infection with Salmonella can result in the organism getting into the bloodstream and producing more severe illnesses such as arterial infections (i.e., infected aneurysms), endocarditis, and arthritis. Pets with Salmonella infections may be lethargic and have diarrhea or bloody diarrhea, fever, and vomiting. Some pets will have only decreased appetite, fever and abdominal pain. Infected but otherwise, healthy pets can be carriers and infect other animals or humans.\nThe recalled Organic Neem Leaf Powder was sold nationwide online through Amazon.com, Walmart.com, eBay.com, Etsy.com, and iyasaholistics.com, as well as in select retail stores. The product is packaged in an 8 oz white stand-up pouch marked with Lot # 25247 on the bottom left corner of the back label, with an expiration date of 10/31/2027 stamped below it and EAN:7426966819082.\nNo human or pet illnesses have been reported to date in connection with this problem.\nNo other lot numbers or products manufactured or distributed by Iyasa Holistics LLC are affected by this recall.\nThe potential contamination was identified after routine sampling by the Maryland Department of Health revealed that finished product from Lot No. 25247, Product EAN: 7426966819082 tested positive for Salmonella. Production, distribution, and sale of the affected lot have been suspended while the FDA and Iyasa Holistics LLC continue to investigate the source of the problem.\nConsumers who have purchased Iyasa Holistics LLC Organic Neem Leaf Powder Pack of 8 oz, lot No: 25247 are urged not to consume it. Consumers should immediately discard the product in a sealed container or return it to the place of purchase for a full refund.\nConsumers with questions or seeking a direct refund may contact Iyasa Holistics LLC via email at support@iyasaholistics.com or through telephone at (612)701-9408, Monday through Friday, 9:00 AM - 5:00 PM EST. Consumers who have consumed this product and are experiencing symptoms should contact their healthcare provider and if pets have consumed the product or show symptoms, contact a veterinarian.\nAdverse reactions or quality problems experienced with the use of this product may also be reported to the FDA's MedWatch Adverse Event Reporting program either online, by regular mail, or by fax:\n\u2022 Online: www.fda.gov/medwatch/report.htm\n\u2022 Regular Mail or Fax: Download form at www.fda.gov/MedWatch/getforms.htm or call 1-800-332-1088 to request a reporting form, then complete and return to the address on the preaddressed form, or submit by fax to 1-800-FDA-0178.\nThis recall is being conducted with the knowledge of the U.S. Food and Drug Administration.",
+   "code_info": "Product (EAN 7426966819082, Exp. 10/31/2027) was sold nationwide online and in retail stores. Consumers urged not to consume/use or feed to pets.\nMECHANICSBURG, PA, UNITED STATES, December 5, 2026 /EINPresswire.com/ -- Iyasa Holistics LLC of Mechanicsburg, PA is voluntarily recalling its 8 oz packages of Organic Neem Leaf Powder, Lot No. 25247, because it has the potential to be contaminated with Salmonella .\nSalmonella is an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems. Healthy persons infected with Salmonella often experience fever, diarrhea (which may be bloody), nausea, vomiting, and abdominal pain. In rare circumstances, infection with Salmonella can result in the organism getting into the bloodstream and producing more severe illnesses such as arterial infections (i.e., infected aneurysms), endocarditis, and arthritis. Pets with Salmonella infections may be lethargic and have diarrhea or bloody diarrhea, fever, and vomiting. Some pets will have only decreased appetite, fever and abdominal pain. Infected but otherwise, healthy pets can be carriers and infect other animals or humans.\nThe recalled Organic Neem Leaf Powder was sold nationwide online through Amazon.com, Walmart.com, eBay.com, Etsy.com, and iyasaholistics.com , as well as in select retail stores. The product is packaged in an 8 oz white stand-up pouch marked with Lot # 25247 on the bottom left corner of the back label, with an expiration date of 10/31/2027 stamped below it and EAN:7426966819082.\nNo human or pet illnesses have been reported to date in connection with this problem.\nNo other lot numbers or products manufactured or distributed by Iyasa Holistics LLC are affected by this recall.\nThe potential contamination was identified after routine sampling by the Maryland Department of Health revealed that finished product from Lot No. 25247, Product EAN: 7426966819082 tested positive for Salmonella . Production, distribution, and sale of the affected lot have been suspended while the FDA and Iyasa Holistics LLC continue to investigate the source of the problem.\nConsumers who have purchased Iyasa Holistics LLC Organic Neem Leaf Powder Pack of 8 oz, lot No: 25247 are urged not to consume it. Consumers should immediately discard the product in a sealed container or return it to the place of purchase for a full refund.\nConsumers with questions or seeking a direct refund may contact Iyasa Holistics LLC via email at support@iyasaholistics.com or through telephone at (612) 701-9408, Monday through Friday, 9:00 AM - 5:00 PM EST. Consumers who have consumed this product and are experiencing symptoms should contact their healthcare provider and if pets have consumed the product or show symptoms, contact a veterinarian.\nAdverse reactions or quality problems experienced with the use of this product may also be reported to the FDA's MedWatch Adverse Event Reporting program either online, by regular mail, or by fax:\nOnline : www.fda.gov/medwatch/report.htm\nRegular Mail or Fax : Download form at www.fda.gov/MedWatch/getforms.htm or call 1-800-332-1088 to request a reporting form, then complete and return to the address on the pre-addressed form, or submit by fax to 1-800-FDA-0178.\nThis recall is being conducted with the knowledge of the U.S. Food and Drug Administration.",
    "lots": [
     "25247"
    ],
@@ -5749,7 +5749,7 @@
    ],
    "distribution_states": [],
    "nationwide": true,
-   "distribution_raw": "10/31/2027) was sold nationwide online and in retail stores. The recalled Organic Neem Leaf Powder was sold nationwide online through Amazon.com, Walmart.com, eBay.com, Etsy.com, and iyasaholistics.com, as well as in select retail stores. No other lot numbers or products manufactured or distributed by Iyasa Holistics LLC are affected by this recall. Production, distribution, and sale of the affected lot have been suspended while the FDA and Iyasa Holistics LLC continue to investigate the source of the problem.",
+   "distribution_raw": "10/31/2027) was sold nationwide online and in retail stores. The recalled Organic Neem Leaf Powder was sold nationwide online through Amazon.com, Walmart.com, eBay.com, Etsy.com, and iyasaholistics.com , as well as in select retail stores. No other lot numbers or products manufactured or distributed by Iyasa Holistics LLC are affected by this recall. Production, distribution, and sale of the affected lot have been suspended while the FDA and Iyasa Holistics LLC continue to investigate the source of the problem.",
    "classification": null,
    "class_pending": true,
    "reason": "Potential to be contaminated with Salmonella",
@@ -5763,7 +5763,7 @@
    "event_id": null,
    "announcement_title": "Iyasa Holistics LLC Recalls 8 oz Organic Neem Leaf Powder (Lot No. 25247) Due to Possible Salmonella Health Risk",
    "announcement_products": 1,
-   "product_type": "",
+   "product_type": "Food & Beverages",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-21"
   },
