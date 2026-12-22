@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-22T06:51:03-05:00",
+  "generated": "2026-12-22T14:54:24-05:00",
   "fda_ongoing_api_total": 1055,
   "counts": {
    "FDA": 1055,
@@ -11,12 +11,12 @@
    "FDA-ANNOUNCEMENT": 98,
    "COMPANY-NOTICE": 5,
    "class_pending": 103,
-   "merged_announcements": 5
+   "merged_announcements": 3
   },
   "include_fsis_pha": false,
   "announcement_stats": {
-   "listed": 33,
-   "food": 24,
+   "listed": 32,
+   "food": 23,
    "page_errors": 0,
    "manual_rows": 36
   },
@@ -51,34 +51,6 @@
     "kept_unmatched_products": [
      "United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout / Razz ",
      "United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout / Black"
-    ]
-   },
-   {
-    "announcement": "larbi-inc-recalls-yellow-dock-root-because-possible-health-risk",
-    "source": "FDA-ANNOUNCEMENT",
-    "firm": "Larbi Inc.",
-    "rows": 1,
-    "merged_rows": 1,
-    "kept_rows": 0,
-    "merged_into": [
-     "FDA:H-0306-2027"
-    ],
-    "how": [
-     "name:1.00"
-    ]
-   },
-   {
-    "announcement": "naia-inc-recalls-chocolate-banana-bar-sorbetto-because-undeclared-milk-eggs-and-nuts",
-    "source": "FDA-ANNOUNCEMENT",
-    "firm": "Naia, Inc.",
-    "rows": 1,
-    "merged_rows": 1,
-    "kept_rows": 0,
-    "merged_into": [
-     "FDA:H-0271-2027"
-    ],
-    "how": [
-     "name:1.00"
     ]
    },
    {
@@ -938,7 +910,7 @@
    "event_id": null,
    "announcement_title": "Amy\u2019s Kitchen, LLC Recalls Gluten Free Breakfast Tofu Scramble Wrap Due to Undeclared Milk",
    "announcement_products": 1,
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Allergens",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-22"
   },
@@ -981,7 +953,7 @@
    "announcement_title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk",
    "announcement_products": 6,
    "product_group": "Chocolate Bars",
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Allergens",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-22"
   },
@@ -1024,7 +996,7 @@
    "announcement_title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk",
    "announcement_products": 6,
    "product_group": "Chocolate Bars",
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Allergens",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-22"
   },
@@ -1067,7 +1039,7 @@
    "announcement_title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk",
    "announcement_products": 6,
    "product_group": "Chocolate Bars",
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Allergens",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-22"
   },
@@ -1110,7 +1082,7 @@
    "announcement_title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk",
    "announcement_products": 6,
    "product_group": "Chocolate Bars",
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Allergens",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-22"
   },
@@ -1153,7 +1125,7 @@
    "announcement_title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk",
    "announcement_products": 6,
    "product_group": "Chocolate Bars",
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Allergens",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-22"
   },
@@ -1196,7 +1168,7 @@
    "announcement_title": "Rize of Hope Recalls Three Chocolate Bar Flavors Because of Undeclared Milk",
    "announcement_products": 6,
    "product_group": "Chocolate Bars",
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Allergens",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-22"
   },
@@ -3726,7 +3698,7 @@
    "event_id": null,
    "announcement_title": "Hanscomb & Marra Inc. dba San Francisco Herb Company Recalls Yellow Dock Root Because of Possible Health Risk",
    "announcement_products": 1,
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Foodborne Illness",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-22"
   },
@@ -3757,7 +3729,7 @@
    "event_id": null,
    "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Taranka with Caviar\u201d",
    "announcement_products": 1,
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Foodborne Illness",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-22"
   },
@@ -3788,7 +3760,7 @@
    "event_id": null,
    "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Goby\u201d",
    "announcement_products": 1,
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Foodborne Illness",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-22"
   },
@@ -5907,7 +5879,7 @@
    "event_id": null,
    "announcement_title": "Blue Chip Group Issues Allergy Alert on Undeclared Wheat in Augason Farms Vegetable Medley",
    "announcement_products": 1,
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Allergens",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-22"
   },
@@ -5958,7 +5930,7 @@
    "event_id": null,
    "announcement_title": "Sunflower Food Company Recalls Rabbit Creek Premium Butterscotch Cookie Mix Due to Undeclared Peanut",
    "announcement_products": 1,
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Allergens",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-22"
   },
@@ -6031,7 +6003,7 @@
    "event_id": null,
    "announcement_title": "Novacab S.A.P.I. de C.V. Recalls Multiple Cake Products Because of Possible Health Risk",
    "announcement_products": 1,
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Foodborne Illness",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-22"
   },
@@ -6177,7 +6149,7 @@
    "event_id": null,
    "announcement_title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
    "announcement_products": 1,
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Nuts & Nut Products Allergens",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-22"
   },
@@ -6642,7 +6614,7 @@
    "announcement_title": "Advanced Nutritional Supplements LLC Issues Nationwide Recall of PRE-FORMANCE BLACK Due to Undeclared DMAA",
    "announcement_products": 3,
    "product_group": "PRE-FORMANCE BLACK Extreme Preworkout",
-   "product_type": "Dietary Supplements",
+   "product_type": "Dietary Supplements Ingredients",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-22"
   },
@@ -6687,7 +6659,7 @@
    "announcement_title": "Advanced Nutritional Supplements LLC Issues Nationwide Recall of PRE-FORMANCE BLACK Due to Undeclared DMAA",
    "announcement_products": 3,
    "product_group": "PRE-FORMANCE BLACK Extreme Preworkout",
-   "product_type": "Dietary Supplements",
+   "product_type": "Dietary Supplements Ingredients",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-22"
   },
@@ -6795,7 +6767,7 @@
    "event_id": null,
    "announcement_title": "Prime Food Processing LLC Issues Safety Warning Regarding Uneviscerated \u201cDried Herring Fish\u201d",
    "announcement_products": 1,
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Foodborne Illness",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-22"
   },
@@ -7310,7 +7282,7 @@
    "event_id": null,
    "announcement_title": "Nuwati Herbals Recalls Toxaway Tea Because of Possible Health Risk",
    "announcement_products": 1,
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Foodborne Illness",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-22"
   },
@@ -7787,8 +7759,6 @@
    "action": "Do not eat/use. Check the official notice; return to place of purchase or discard per firm instructions.",
    "source_url": "https://api.fda.gov/food/enforcement.json?search=recall_number:\"H-0271-2027\"",
    "event_id": "100377",
-   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/naia-inc-recalls-chocolate-banana-bar-sorbetto-because-undeclared-milk-eggs-and-nuts",
-   "announcement_source": "FDA-ANNOUNCEMENT",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
   },
@@ -7859,8 +7829,6 @@
    "action": "Do not eat/use. Check the official notice; return to place of purchase or discard per firm instructions.",
    "source_url": "https://api.fda.gov/food/enforcement.json?search=recall_number:\"H-0306-2027\"",
    "event_id": "100388",
-   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/larbi-inc-recalls-yellow-dock-root-because-possible-health-risk",
-   "announcement_source": "FDA-ANNOUNCEMENT",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
   },
@@ -7933,7 +7901,7 @@
    "event_id": null,
    "announcement_title": "Prime Food Processing LLC Issues Safety Warning Regarding Two Uneviscerated Dried Fish Products",
    "announcement_products": 1,
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Foodborne Illness",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-22"
   },
@@ -12648,7 +12616,7 @@
    "event_id": null,
    "announcement_title": "Delicious Food Distribution Inc. Issues Alert on Undeclared Sulfites in \u201cAyyub Natural Organic Apricots with Pits\u201d",
    "announcement_products": 1,
-   "product_type": "Food & Beverages",
+   "product_type": "Food & Beverages Allergens",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-22"
   },
