@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-23T06:53:27-05:00",
+  "generated": "2026-12-23T14:55:23-05:00",
   "fda_ongoing_api_total": 1055,
   "counts": {
    "FDA": 1055,
@@ -15,8 +15,8 @@
   },
   "include_fsis_pha": false,
   "announcement_stats": {
-   "listed": 32,
-   "food": 23,
+   "listed": 33,
+   "food": 24,
    "page_errors": 0,
    "manual_rows": 36
   },
