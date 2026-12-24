@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-24T08:19:29-05:00",
+  "generated": "2026-12-24T08:25:56-05:00",
   "fda_ongoing_api_total": 1055,
   "counts": {
    "FDA": 1124,
@@ -103,13 +103,13 @@
   "company_scan_stats": {
    "days": 3,
    "prn_candidates": 0,
-   "news_leads": 208,
+   "news_leads": 181,
    "statements_checked": 0,
    "accepted": [],
    "covered": [],
    "rejected": [],
-   "lead_lookups": 36,
-   "lead_groups": 47,
+   "lead_lookups": 40,
+   "lead_groups": 54,
    "explained_groups": [
     {
      "lead": "What Caused Flowers Foods\u2019 Metal-Contaminated Bread Recall? - The Food Institute",
@@ -129,7 +129,7 @@
     {
      "lead": "GoMacro recalls MacroBars sold in Hawaii over cherry pits - Honolulu Star-Advertiser",
      "explained_by": "FDA-ANNOUNCEMENT:gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
-     "n": 19
+     "n": 18
     },
     {
      "lead": "Hummus recalled in California over undeclared sesame: FDA - NewsNation",
@@ -154,7 +154,7 @@
     {
      "lead": "Popular salad brand recalls baby spring mix over Listeria risk - San Francisco Chronicle",
      "explained_by": "FDA-ANNOUNCEMENT:organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
-     "n": 87
+     "n": 50
     },
     {
      "lead": "Raley\u2019s Fruit Cocktail Recalled for Lead: 15-Ounce Cans, Lot 6FCB 04 D2215, Best By September 1, 2028, Sold at Raley\u2019s, Bel Air and Nob Hill in California and Nevada From August 10 to December 9. The Lot Code Matches the Pattern on Two Earlier Canne - Food Poison Journal",
@@ -167,7 +167,7 @@
      "n": 1
     }
    ],
-   "leads_written": 37,
+   "leads_written": 44,
    "rejected_count": 0,
    "stored_notices": 3
   },
@@ -4220,37 +4220,6 @@
   },
   {
    "source": "FDA-ANNOUNCEMENT",
-   "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "firm": "Zenith Foods LLC",
-   "product_description": "Bakreu Dried Goby 250g",
-   "brand": "Bakreu",
-   "upcs": [],
-   "upcs_raw": [],
-   "code_info": "Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of \u201cBAKREU Dried Goby\u201d because the product was found to be improperly eviscerated.\nThe recalled \u201cBAKREU Dried Goby\u201d was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a production date of 06/19/2026.\nThe recall was initiated after routine sampling by New York State Department of Agriculture and Markets Food Inspectors and subsequent analysis by the Department\u2019s Food Laboratory revealed that the product was not properly eviscerated prior to processing.\nThe sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium botulinum spores are more likely to be concentrated in the viscera than any other portion of the fish. Uneviscerated fish have been linked to outbreaks of botulism poisoning. Symptoms of botulism include dizziness, blurred or double vision and trouble with speaking or swallowing. Other symptoms may include difficulty breathing, muscle weakness, abdominal swelling and constipation. Seek immediate medical attention if you experience any of these symptoms.\nNo illnesses have been reported to date in connection with this problem.\nConsumers who have purchased the recalled 250 g packages of \u201cBAKREU Dried Goby\u201d should not consume the product and are urged to return it to the place of purchase for a full refund. Consumers with questions may contact the company at 718-682-3125.",
-   "lots": [],
-   "best_by_ranges": [],
-   "distribution_states": [],
-   "nationwide": true,
-   "distribution_raw": "The recalled \u201cBAKREU Dried Goby\u201d was distributed nationwide in retail stores.",
-   "classification": null,
-   "class_pending": true,
-   "reason": "The product was found to be improperly eviscerated.",
-   "recall_date": "2026-12-09",
-   "report_date": "2026-12-11",
-   "status": "Announced",
-   "notice_type": "safety_alert",
-   "action": "Do not eat/use. Return to the place of purchase per the official notice.",
-   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "event_id": null,
-   "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Goby\u201d",
-   "announcement_products": 1,
-   "product_type": "Food & Beverages Foodborne Illness",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-24"
-  },
-  {
-   "source": "FDA-ANNOUNCEMENT",
    "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
    "firm": "Zenith Foods LLC",
    "product_description": "Bakreu Dried Taranka with Caviar 1.13lb.",
@@ -4275,6 +4244,37 @@
    "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
    "event_id": null,
    "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Taranka with Caviar\u201d",
+   "announcement_products": 1,
+   "product_type": "Food & Beverages Foodborne Illness",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "source": "FDA-ANNOUNCEMENT",
+   "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "firm": "Zenith Foods LLC",
+   "product_description": "Bakreu Dried Goby 250g",
+   "brand": "Bakreu",
+   "upcs": [],
+   "upcs_raw": [],
+   "code_info": "Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of \u201cBAKREU Dried Goby\u201d because the product was found to be improperly eviscerated.\nThe recalled \u201cBAKREU Dried Goby\u201d was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a production date of 06/19/2026.\nThe recall was initiated after routine sampling by New York State Department of Agriculture and Markets Food Inspectors and subsequent analysis by the Department\u2019s Food Laboratory revealed that the product was not properly eviscerated prior to processing.\nThe sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium botulinum spores are more likely to be concentrated in the viscera than any other portion of the fish. Uneviscerated fish have been linked to outbreaks of botulism poisoning. Symptoms of botulism include dizziness, blurred or double vision and trouble with speaking or swallowing. Other symptoms may include difficulty breathing, muscle weakness, abdominal swelling and constipation. Seek immediate medical attention if you experience any of these symptoms.\nNo illnesses have been reported to date in connection with this problem.\nConsumers who have purchased the recalled 250 g packages of \u201cBAKREU Dried Goby\u201d should not consume the product and are urged to return it to the place of purchase for a full refund. Consumers with questions may contact the company at 718-682-3125.",
+   "lots": [],
+   "best_by_ranges": [],
+   "distribution_states": [],
+   "nationwide": true,
+   "distribution_raw": "The recalled \u201cBAKREU Dried Goby\u201d was distributed nationwide in retail stores.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "The product was found to be improperly eviscerated.",
+   "recall_date": "2026-12-09",
+   "report_date": "2026-12-11",
+   "status": "Announced",
+   "notice_type": "safety_alert",
+   "action": "Do not eat/use. Return to the place of purchase per the official notice.",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "event_id": null,
+   "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Goby\u201d",
    "announcement_products": 1,
    "product_type": "Food & Beverages Foodborne Illness",
    "first_seen": "2026-12-15",
