@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-24T08:12:55-05:00",
+  "generated": "2026-12-24T08:19:29-05:00",
   "fda_ongoing_api_total": 1055,
   "counts": {
    "FDA": 1124,
@@ -129,7 +129,7 @@
     {
      "lead": "GoMacro recalls MacroBars sold in Hawaii over cherry pits - Honolulu Star-Advertiser",
      "explained_by": "FDA-ANNOUNCEMENT:gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
-     "n": 20
+     "n": 19
     },
     {
      "lead": "Hummus recalled in California over undeclared sesame: FDA - NewsNation",
@@ -167,7 +167,7 @@
      "n": 1
     }
    ],
-   "leads_written": 36,
+   "leads_written": 37,
    "rejected_count": 0,
    "stored_notices": 3
   },
