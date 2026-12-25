@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-24T08:25:56-05:00",
+  "generated": "2026-12-24T20:12:26-05:00",
   "fda_ongoing_api_total": 1055,
   "counts": {
    "FDA": 1124,
@@ -103,43 +103,28 @@
   "company_scan_stats": {
    "days": 3,
    "prn_candidates": 0,
-   "news_leads": 181,
+   "news_leads": 151,
    "statements_checked": 0,
    "accepted": [],
    "covered": [],
    "rejected": [],
    "lead_lookups": 40,
-   "lead_groups": 54,
+   "lead_groups": 56,
    "explained_groups": [
-    {
-     "lead": "What Caused Flowers Foods\u2019 Metal-Contaminated Bread Recall? - The Food Institute",
-     "explained_by": "FDA-ANNOUNCEMENT:flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
-     "n": 2
-    },
-    {
-     "lead": "KIND granola recall - kare11.com",
-     "explained_by": "FDA:H-0325-2027",
-     "n": 2
-    },
     {
      "lead": "Church Brothers recalls bagged salad because of undeclared egg - Food Safety News",
      "explained_by": "FDA-ANNOUNCEMENT:church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
      "n": 1
     },
     {
-     "lead": "GoMacro recalls MacroBars sold in Hawaii over cherry pits - Honolulu Star-Advertiser",
-     "explained_by": "FDA-ANNOUNCEMENT:gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
-     "n": 18
+     "lead": "RAWR Recalled One Lot of Chicken Eats Raw Cat Food After an FDA Sample Found Salmonellaat a Distributor. The Company Says Its Own Test Came Back Negative and Wants FDA\u2019s Paperwork. Fifteen Months Ago It Was the Same Product, Bird Flu, a Dea - Food Poison Journal",
+     "explained_by": "FDA-ANNOUNCEMENT:organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
+     "n": 17
     },
     {
      "lead": "Hummus recalled in California over undeclared sesame: FDA - NewsNation",
      "explained_by": "FDA-ANNOUNCEMENT:california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
-     "n": 4
-    },
-    {
-     "lead": "2026 was a bad year for lettuce \u2014 and it's ending with another recall - Yahoo Health",
-     "explained_by": "FDA-ANNOUNCEMENT:fresh-ready-foods-llc-expands-recall-include-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-and",
-     "n": 3
+     "n": 5
     },
     {
      "lead": "Trader Joe's burritos recalled because of consumer complaint about undeclared allergen - Food Safety News",
@@ -149,12 +134,27 @@
     {
      "lead": "Chocolate lentils recalled over undeclared milk: FDA - NewsNation",
      "explained_by": "FDA-ANNOUNCEMENT:kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
-     "n": 5
+     "n": 4
     },
     {
-     "lead": "Popular salad brand recalls baby spring mix over Listeria risk - San Francisco Chronicle",
+     "lead": "2026 was a bad year for lettuce \u2014 and it's ending with another recall - Yahoo Health",
+     "explained_by": "FDA-ANNOUNCEMENT:fresh-ready-foods-llc-expands-recall-include-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-and",
+     "n": 2
+    },
+    {
+     "lead": "Organic baby spring mix recalled from Oregon stores - Polk County Itemizer-Observer",
      "explained_by": "FDA-ANNOUNCEMENT:organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
-     "n": 50
+     "n": 11
+    },
+    {
+     "lead": "DOH alerts public to GoMacro recall of Cherries + Berries Macrobars and Breakfast Variety Packs - Maui Now",
+     "explained_by": "FDA-ANNOUNCEMENT:gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
+     "n": 14
+    },
+    {
+     "lead": "KIND Granola Recall for Potential Undeclared Peanuts Gets FDA\u2019s Highest Warning Level - People.com",
+     "explained_by": "FDA:H-0325-2027",
+     "n": 4
     },
     {
      "lead": "Raley\u2019s Fruit Cocktail Recalled for Lead: 15-Ounce Cans, Lot 6FCB 04 D2215, Best By September 1, 2028, Sold at Raley\u2019s, Bel Air and Nob Hill in California and Nevada From August 10 to December 9. The Lot Code Matches the Pattern on Two Earlier Canne - Food Poison Journal",
@@ -162,40 +162,29 @@
      "n": 2
     },
     {
-     "lead": "Huel Powder Recall: Wheat Cross-Contact in 12 Flavors - openclassactions.com",
-     "explained_by": "FDA:H-0285-2027",
-     "n": 1
+     "lead": "Walmart\u2019s Great Value and Food Lion Sliced Peaches Recalled in 8 States, 19,584 Cans With a Sept. 1, 2028 Best-By Date, Over Elevated Lead Levels - NewsBreak: Local News & Alerts",
+     "explained_by": "FDA-ANNOUNCEMENT:flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
+     "n": 4
+    },
+    {
+     "lead": "FSAI recalls batches of prepared meals due to incorrect use-by dates - Agriland",
+     "explained_by": "FDA-ANNOUNCEMENT:fresh-ready-foods-llc-expands-recall-include-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-and",
+     "n": 2
     }
    ],
-   "leads_written": 44,
+   "leads_written": 66,
    "rejected_count": 0,
    "stored_notices": 3
   },
   "include_fsis_pha": false,
   "announcement_stats": {
-   "listed": 31,
+   "listed": 35,
    "food": 25,
    "page_errors": 0,
    "manual_rows": 36,
    "rss_items": 20,
    "ein_links": 49,
    "extra_announcements": [
-    {
-     "slug": "church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
-     "via": "fda food-safety rss"
-    },
-    {
-     "slug": "rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
-     "via": "fda food-safety rss"
-    },
-    {
-     "slug": "california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
-     "via": "fda food-safety rss"
-    },
-    {
-     "slug": "cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
-     "via": "fda food-safety rss"
-    },
     {
      "slug": "laubs-feeding-cubing-inc-voluntary-recalls-grade-mini-hay-cubes-because-potential-clostridium",
      "via": "ein presswire copy of fda announcement"
@@ -242,6 +231,10 @@
     },
     {
      "slug": "naia-inc-recalls-chocolate-banana-bar-sorbetto-because-undeclared-milk-eggs-and-nuts",
+     "via": "ein presswire copy of fda announcement"
+    },
+    {
+     "slug": "slr-food-distribution-inc-recalls-wise-wife-brand-ground-cinnamon-due-elevated-lead-levels",
      "via": "ein presswire copy of fda announcement"
     },
     {
@@ -309,7 +302,7 @@
      "via": "ein presswire copy of fda announcement"
     }
    ],
-   "extra_skipped_old": 23,
+   "extra_skipped_old": 24,
    "company_scan_rows": 3
   },
   "announcement_merges": [
@@ -548,55 +541,6 @@
  "recalls": [
   {
    "source": "FDA-ANNOUNCEMENT",
-   "recall_number": "church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
-   "firm": "Church Brothers Farms",
-   "product_description": "Little Gems Salad Kit, Champagne",
-   "brand": "Church Brothers Farms",
-   "upcs": [],
-   "upcs_raw": [],
-   "code_info": "Church Brothers Farms of Salinas, California is voluntarily recalling 295 cases of Little Gems Salad Kit, Champagne because it may contain undeclared egg. People who have an allergy or severe sensitivity to eggs run the risk of serious or life-threatening allergic reaction if they consume this product.\nThe recalled product was distributed to retailers in six states including California, Louisiana, Nebraska, Ohio, Utah and Washington. Church Brothers Farms has notified these customers and is working with them to ensure rapid compliance with the recall.\nThe recalled product is identified below:\nProduct\nDescription\nGS1 Lot Codes\nBest if Used By\nLittle Gems Salad Kit,\nChampagne 8.4 oz\nplastic bag\nLittle Gem lettuce\nblend, golden figs, feta\ncheese, sourdough\ncrumbles, Champagne\ndressing\nN345-CB17262-16A-G*\nN345-CB17262-16B-G*\n12/27/2026*\n*Can be found in upper\nright-hand corner of the\npackage\nTo date, no allergen-related illnesses have been reported in connection with this recall.\nIn response to consumer reporting, the recall was initiated after Church Brothers Farms identified that an isolated number of Champagne Little Gems Salad Kits may contain Caesar dressing, which contains egg. The Champagne kit\u2019s label does not declare egg.\nOnly the product, lot codes, and dates named in this announcement are being recalled. No other Church Brothers Farms products are affected.\nConsumers who have purchased the recalled product should not consume it. They should discard it or return it to the place of purchase for a full refund.\nConsumers with questions may contact the Church Brothers Farms Consumer Hotline at 1-877-590-0428, 8:00 am to 4:00 pm PST, Monday through Friday, or email consumerinfo@churchbrothers.com .\nThis voluntary recall is being conducted in cooperation with the U.S. Food and Drug Administration.\n# # #\nAbout Church Brothers Farms\nChurch Brothers Farms is a leading grower, processor and shipper of fresh produce with operations throughout California, Arizona and Mexico. The company supplies a full line of fresh vegetables, salads and value-added products to retail, foodservice and wholesale customers across North America. Headquartered in Salinas, California, Church Brothers Farms is committed to delivering quality, innovation and service from seed to shelf.",
-   "lots": [
-    "N345-CB17262-16A-G*",
-    "N345-CB17262-16B-G*"
-   ],
-   "best_by_ranges": [
-    {
-     "start": "2026-12-27",
-     "end": "2026-12-27",
-     "raw": "12/27/2026",
-     "kind": "best if used by"
-    }
-   ],
-   "distribution_states": [
-    "CA",
-    "LA",
-    "NE",
-    "OH",
-    "UT",
-    "WA"
-   ],
-   "nationwide": false,
-   "distribution_raw": "The recalled product was distributed to retailers in six states including California, Louisiana, Nebraska, Ohio, Utah and Washington. The company supplies a full line of fresh vegetables, salads and value-added products to retail, foodservice and wholesale customers across North America.",
-   "classification": null,
-   "class_pending": true,
-   "reason": "Undeclared Allergen \u2013eggs",
-   "recall_date": "2026-12-22",
-   "report_date": "2026-12-22",
-   "status": "Announced",
-   "notice_type": "recall",
-   "action": "Do not eat/use. Return to the place of purchase for a refund or discard, per the official notice.",
-   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
-   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
-   "event_id": null,
-   "announcement_title": "Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg",
-   "announcement_products": 1,
-   "product_type": "Food & Beverages Allergens",
-   "fda_announcement_via": "fda food-safety rss",
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24"
-  },
-  {
-   "source": "FDA-ANNOUNCEMENT",
    "recall_number": "california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor#01",
    "firm": "California Snax",
    "product_description": "California Snax / Organic Hummus, NET WT (7.5 OZ (213 G)",
@@ -642,7 +586,6 @@
    "announcement_products": 3,
    "product_group": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
    "product_type": "Food & Beverages Allergens",
-   "fda_announcement_via": "fda food-safety rss",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-24"
   },
@@ -693,7 +636,6 @@
    "announcement_products": 3,
    "product_group": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
    "product_type": "Food & Beverages Allergens",
-   "fda_announcement_via": "fda food-safety rss",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-24"
   },
@@ -744,7 +686,54 @@
    "announcement_products": 3,
    "product_group": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
    "product_type": "Food & Beverages Allergens",
-   "fda_announcement_via": "fda food-safety rss",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "source": "FDA-ANNOUNCEMENT",
+   "recall_number": "church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+   "firm": "Church Brothers Farms",
+   "product_description": "Little Gems Salad Kit, Champagne",
+   "brand": "Church Brothers Farms",
+   "upcs": [],
+   "upcs_raw": [],
+   "code_info": "Church Brothers Farms of Salinas, California is voluntarily recalling 295 cases of Little Gems Salad Kit, Champagne because it may contain undeclared egg. People who have an allergy or severe sensitivity to eggs run the risk of serious or life-threatening allergic reaction if they consume this product.\nThe recalled product was distributed to retailers in six states including California, Louisiana, Nebraska, Ohio, Utah and Washington. Church Brothers Farms has notified these customers and is working with them to ensure rapid compliance with the recall.\nThe recalled product is identified below:\nProduct\nDescription\nGS1 Lot Codes\nBest if Used By\nLittle Gems Salad Kit,\nChampagne 8.4 oz\nplastic bag\nLittle Gem lettuce\nblend, golden figs, feta\ncheese, sourdough\ncrumbles, Champagne\ndressing\nN345-CB17262-16A-G*\nN345-CB17262-16B-G*\n12/27/2026*\n*Can be found in upper\nright-hand corner of the\npackage\nTo date, no allergen-related illnesses have been reported in connection with this recall.\nIn response to consumer reporting, the recall was initiated after Church Brothers Farms identified that an isolated number of Champagne Little Gems Salad Kits may contain Caesar dressing, which contains egg. The Champagne kit\u2019s label does not declare egg.\nOnly the product, lot codes, and dates named in this announcement are being recalled. No other Church Brothers Farms products are affected.\nConsumers who have purchased the recalled product should not consume it. They should discard it or return it to the place of purchase for a full refund.\nConsumers with questions may contact the Church Brothers Farms Consumer Hotline at 1-877-590-0428, 8:00 am to 4:00 pm PST, Monday through Friday, or email consumerinfo@churchbrothers.com .\nThis voluntary recall is being conducted in cooperation with the U.S. Food and Drug Administration.\n# # #\nAbout Church Brothers Farms\nChurch Brothers Farms is a leading grower, processor and shipper of fresh produce with operations throughout California, Arizona and Mexico. The company supplies a full line of fresh vegetables, salads and value-added products to retail, foodservice and wholesale customers across North America. Headquartered in Salinas, California, Church Brothers Farms is committed to delivering quality, innovation and service from seed to shelf.",
+   "lots": [
+    "N345-CB17262-16A-G*",
+    "N345-CB17262-16B-G*"
+   ],
+   "best_by_ranges": [
+    {
+     "start": "2026-12-27",
+     "end": "2026-12-27",
+     "raw": "12/27/2026",
+     "kind": "best if used by"
+    }
+   ],
+   "distribution_states": [
+    "CA",
+    "LA",
+    "NE",
+    "OH",
+    "UT",
+    "WA"
+   ],
+   "nationwide": false,
+   "distribution_raw": "The recalled product was distributed to retailers in six states including California, Louisiana, Nebraska, Ohio, Utah and Washington. The company supplies a full line of fresh vegetables, salads and value-added products to retail, foodservice and wholesale customers across North America.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "Undeclared Allergen \u2013eggs",
+   "recall_date": "2026-12-22",
+   "report_date": "2026-12-22",
+   "status": "Announced",
+   "notice_type": "recall",
+   "action": "Do not eat/use. Return to the place of purchase for a refund or discard, per the official notice.",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+   "event_id": null,
+   "announcement_title": "Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg",
+   "announcement_products": 1,
+   "product_type": "Food & Beverages Allergens",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-24"
   },
@@ -778,7 +767,6 @@
    "announcement_title": "Cub Foods Issues Allergy Alert on Two-Count Filled Chocolate Croissants",
    "announcement_products": 1,
    "product_type": "Food & Beverages Allergens",
-   "fda_announcement_via": "fda food-safety rss",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-24"
   },
@@ -4220,37 +4208,6 @@
   },
   {
    "source": "FDA-ANNOUNCEMENT",
-   "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "firm": "Zenith Foods LLC",
-   "product_description": "Bakreu Dried Taranka with Caviar 1.13lb.",
-   "brand": "Bakreu",
-   "upcs": [],
-   "upcs_raw": [],
-   "code_info": "Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. \u201cBAKREU Dried Taranka with Caviar\u201d because the product was found to be improperly eviscerated.\nThe recalled \u201cBAKREU Dried Taranka with Caviar\u201d was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic package marked with a production date of 06/02/2026.\nThe recall was initiated after routine sampling by New York State Department of Agriculture and Markets Food Inspectors and subsequent analysis by the Department\u2019s Food Laboratory revealed that the product was not properly eviscerated prior to processing.\nThe sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium botulinum spores are more likely to be concentrated in the viscera than any other portion of the fish. Uneviscerated fish have been linked to outbreaks of botulism poisoning. Symptoms of botulism include dizziness, blurred or double vision and trouble with speaking or swallowing. Other symptoms may include difficulty breathing, muscle weakness, abdominal swelling and constipation. Seek immediate medical attention if you experience any of these symptoms.\nNo illnesses have been reported to date in connection with this problem.\nConsumers who have purchased the recalled 1.13 lb packages of \u201cBAKREU Dried Taranka with Caviar\u201d should not consume the product and are urged to return it to the place of purchase for a full refund. Consumers with questions may contact the company at 718-682-3125.",
-   "lots": [],
-   "best_by_ranges": [],
-   "distribution_states": [],
-   "nationwide": true,
-   "distribution_raw": "The recalled \u201cBAKREU Dried Taranka with Caviar\u201d was distributed nationwide in retail stores.",
-   "classification": null,
-   "class_pending": true,
-   "reason": "The product was found to be improperly eviscerated.",
-   "recall_date": "2026-12-09",
-   "report_date": "2026-12-11",
-   "status": "Announced",
-   "notice_type": "safety_alert",
-   "action": "Do not eat/use. Return to the place of purchase per the official notice.",
-   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "event_id": null,
-   "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Taranka with Caviar\u201d",
-   "announcement_products": 1,
-   "product_type": "Food & Beverages Foodborne Illness",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-24"
-  },
-  {
-   "source": "FDA-ANNOUNCEMENT",
    "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
    "firm": "Zenith Foods LLC",
    "product_description": "Bakreu Dried Goby 250g",
@@ -4275,6 +4232,37 @@
    "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
    "event_id": null,
    "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Goby\u201d",
+   "announcement_products": 1,
+   "product_type": "Food & Beverages Foodborne Illness",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "source": "FDA-ANNOUNCEMENT",
+   "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "firm": "Zenith Foods LLC",
+   "product_description": "Bakreu Dried Taranka with Caviar 1.13lb.",
+   "brand": "Bakreu",
+   "upcs": [],
+   "upcs_raw": [],
+   "code_info": "Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. \u201cBAKREU Dried Taranka with Caviar\u201d because the product was found to be improperly eviscerated.\nThe recalled \u201cBAKREU Dried Taranka with Caviar\u201d was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic package marked with a production date of 06/02/2026.\nThe recall was initiated after routine sampling by New York State Department of Agriculture and Markets Food Inspectors and subsequent analysis by the Department\u2019s Food Laboratory revealed that the product was not properly eviscerated prior to processing.\nThe sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium botulinum spores are more likely to be concentrated in the viscera than any other portion of the fish. Uneviscerated fish have been linked to outbreaks of botulism poisoning. Symptoms of botulism include dizziness, blurred or double vision and trouble with speaking or swallowing. Other symptoms may include difficulty breathing, muscle weakness, abdominal swelling and constipation. Seek immediate medical attention if you experience any of these symptoms.\nNo illnesses have been reported to date in connection with this problem.\nConsumers who have purchased the recalled 1.13 lb packages of \u201cBAKREU Dried Taranka with Caviar\u201d should not consume the product and are urged to return it to the place of purchase for a full refund. Consumers with questions may contact the company at 718-682-3125.",
+   "lots": [],
+   "best_by_ranges": [],
+   "distribution_states": [],
+   "nationwide": true,
+   "distribution_raw": "The recalled \u201cBAKREU Dried Taranka with Caviar\u201d was distributed nationwide in retail stores.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "The product was found to be improperly eviscerated.",
+   "recall_date": "2026-12-09",
+   "report_date": "2026-12-11",
+   "status": "Announced",
+   "notice_type": "safety_alert",
+   "action": "Do not eat/use. Return to the place of purchase per the official notice.",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "event_id": null,
+   "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Taranka with Caviar\u201d",
    "announcement_products": 1,
    "product_type": "Food & Beverages Foodborne Illness",
    "first_seen": "2026-12-15",
