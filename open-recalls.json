@@ -1,16 +1,16 @@
 {
  "meta": {
-  "generated": "2026-12-26T08:10:37-05:00",
+  "generated": "2026-12-26T20:18:26-05:00",
   "fda_ongoing_api_total": 1055,
   "counts": {
    "FDA": 1124,
    "FSIS": 11,
-   "total": 1227,
+   "total": 1228,
    "with_upcs": 705,
    "class_I": 527,
-   "FDA-ANNOUNCEMENT": 87,
+   "FDA-ANNOUNCEMENT": 88,
    "COMPANY-NOTICE": 5,
-   "class_pending": 94,
+   "class_pending": 95,
    "merged_announcements": 13,
    "fda_report_direct": 69,
    "company_scan": 0
@@ -103,7 +103,7 @@
   "company_scan_stats": {
    "days": 3,
    "prn_candidates": 0,
-   "news_leads": 152,
+   "news_leads": 140,
    "statements_checked": 1,
    "accepted": [
     {
@@ -140,12 +140,22 @@
    "covered": [],
    "rejected": [],
    "lead_lookups": 40,
-   "lead_groups": 66,
+   "lead_groups": 63,
    "explained_groups": [
     {
      "lead": "Home Run Inn frozen pizzas recalled - ABC7 Chicago",
      "explained_by": "FSIS:030-2026",
-     "n": 12
+     "n": 16
+    },
+    {
+     "lead": "Cat food recalled across 17 states over FDA Salmonella contamination fears: Avoid this impacted product - Fast Company",
+     "explained_by": "COMPANY-NOTICE:co-recall",
+     "n": 2
+    },
+    {
+     "lead": "Lead found in Raley's fruit cocktail prompts recall of cans with a 2028 best-by date - The Cool Down",
+     "explained_by": "FDA-ANNOUNCEMENT:raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
+     "n": 1
     },
     {
      "lead": "RAWR Recalled One Lot of Chicken Eats Raw Cat Food After an FDA Sample Found Salmonellaat a Distributor. The Company Says Its Own Test Came Back Negative and Wants FDA\u2019s Paperwork. Fifteen Months Ago It Was the Same Product, Bird Flu, a Dea - Food Poison Journal",
@@ -155,12 +165,12 @@
     {
      "lead": "Chocolate lentils recalled after consumer reports allergic reaction from undeclared milk - Food Safety News",
      "explained_by": "FDA-ANNOUNCEMENT:kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
-     "n": 7
+     "n": 6
     },
     {
-     "lead": "Ballerina Farm Recalls Tomato Relish and Chunky Pear & Apple Sauce Over Botulism Risk - Food Poison Journal",
+     "lead": "Pear and apple sauce and tomato relish recalled because of botulism risk - Food Safety News",
      "explained_by": "FDA-ANNOUNCEMENT:ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
-     "n": 5
+     "n": 6
     },
     {
      "lead": "Church Brothers recalls bagged salad because of undeclared egg - Food Safety News",
@@ -168,19 +178,9 @@
      "n": 5
     },
     {
-     "lead": "Hummus recalled in California over undeclared sesame: FDA - NewsNation",
-     "explained_by": "FDA-ANNOUNCEMENT:california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
-     "n": 5
-    },
-    {
-     "lead": "GoMacro recalls MacroBars sold in Hawaii over cherry pits - Honolulu Star-Advertiser",
-     "explained_by": "FDA-ANNOUNCEMENT:gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
-     "n": 6
-    },
-    {
      "lead": "Dave's Killer Bread Recall: Full List, Dates and States - Digital Boom",
-     "explained_by": "FDA-ANNOUNCEMENT:flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
-     "n": 2
+     "explained_by": "COMPANY-NOTICE:flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination",
+     "n": 1
     },
     {
      "lead": "Trader Joe\u2019s Recall List and the USDA Meatloaf Soy Alert - Digital Boom",
@@ -188,24 +188,38 @@
      "n": 1
     },
     {
-     "lead": "Organicgirl Recalls 400 Cases of 16-Ounce Baby Spring Mix Shipped to 6 States, California, Washington, Oregon, Iowa, Idaho and Pennsylvania, Over Possible Listeria - NewsBreak: Local News & Alerts",
+     "lead": "California Snax Organic Hummus Recalled For Undeclared Sesame - Food Poisoning Bulletin",
+     "explained_by": "FDA-ANNOUNCEMENT:california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
+     "n": 1
+    },
+    {
+     "lead": "400 cases of baby spring mix recalled in U.S. over Listeria risk - Hortidaily",
      "explained_by": "FDA-ANNOUNCEMENT:organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
-     "n": 4
+     "n": 2
+    },
+    {
+     "lead": "GoMacro cherry bars recalled over pit risk | ONTV News - OrionONTV",
+     "explained_by": "FDA-ANNOUNCEMENT:gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
+     "n": 3
     }
    ],
-   "leads_written": 55,
+   "leads_written": 65,
    "rejected_count": 0,
    "stored_notices": 3
   },
   "include_fsis_pha": false,
   "announcement_stats": {
    "listed": 33,
-   "food": 26,
+   "food": 27,
    "page_errors": 0,
    "manual_rows": 36,
    "rss_items": 20,
-   "ein_links": 48,
+   "ein_links": 49,
    "extra_announcements": [
+    {
+     "slug": "abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
+     "via": "fda food-safety rss"
+    },
     {
      "slug": "laubs-feeding-cubing-inc-voluntary-recalls-grade-mini-hay-cubes-because-potential-clostridium",
      "via": "ein presswire copy of fda announcement"
@@ -646,6 +660,38 @@
    "announcement_products": 1,
    "product_type": "Food & Beverages Foodborne Illness",
    "first_seen": "2026-12-25",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "source": "FDA-ANNOUNCEMENT",
+   "recall_number": "abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
+   "firm": "Abbott",
+   "product_description": "Select therapeutic nutrition products in 8-fluid-ounce cartons",
+   "brand": "Abbott",
+   "upcs": [],
+   "upcs_raw": [],
+   "code_info": "Abbott initiated a voluntary recall of select therapeutic nutrition products in 8-fluid-ounce cartons due to the potential of spoilage\nRecalled products are sold predominantly to institutional customers (hospital, nursing home and medical centers) and distributors in the U.S. and certain Caribbean islands\nRecall does not affect mass-market retail product \u2013 such as Ensure or Glucerna in plastic bottles \u2013 that are available to general consumers\nNo infant formula products are impacted\nInstitutions, distributors and patients should immediately stop using or distributing the recalled lots and follow provided instructions; consuming spoiled product could lead to transient gastrointestinal symptoms\nContact the Abbott U.S. Customer Service at 1-800-544-7495 Monday through Friday 8:30 a.m. \u2013 5:00 p.m. EST for further instructions\nABBOTT PARK, Ill., December 23, 2026 \u2014 Abbott is initiating a voluntary recall of fifty-two (52) lots of select therapeutic nutrition products in 8-fluid-ounce cartons due to the potential of spoilage. The recalled lots are sold predominantly to institutional customers for medical use \u2013 including hospitals, nursing homes and medical centers \u2013 and distributors. The recall does not impact mass-market retail product\u2013 such as Ensure and Glucerna in plastic bottles \u2013 that are available to general consumers. No infant formula products are impacted.\nWhile not all of the lots in this recall have demonstrated signs of spoilage, there is potential that some of the individual units in these lots could be affected. Spoiled product could lead to transient gastrointestinal symptoms and should not be consumed.\nRecalled therapeutic nutrition products include select lots of 8-fluid-ounce cartons, available predominantly in institutional settings, of Nepro, Osmolite 1.2 Cal and Osmolite 1.5 Cal, Pivot 1.5 Cal, Suplena and Vital 1.0 Cal, Vital 1.2 Cal, Vital 1.5 Cal and Vital Peptide 1.5 Cal, Ensure Original, Ensure Plus, Ensure High Protein, Ensure Surgery, Glucerna 1.2 Cal, Glucerna 1.5 Cal and Glucerna Therapeutic Nutrition.\nTwo of the recalled products \u2013 Ensure Surgery and Nepro \u2013 are also available online at Walmart.com and Amazon in addition to institutional channels. Less than 0.5% of the cases impacted by the recall were sold to Walmart or Amazon. General consumers who may have purchased these products online for medical use should check the lot number on the top of the carton package or the side of the cardboard case (see images provided in table below).\nMedical centers, distributors and any individual in possession of the recalled product should stop using it immediately. The product may clog feeding tubes and could pose a risk of gastrointestinal issues if consumed.\nHow to Identify the Recalled Lots of Select Therapeutic Nutrition Products\nLook for the lot number on the top of the carton package or the side of the cardboard case (see images provided). No infant formula products are impacted.\nList of Recalled 8-fluid-ounce Carton Product Names and Lot Numbers\nIf you have product from one of these lots, do not consume .\nDestroy the recalled product so that it cannot be consumed\nCustomer Instructions :\nIf you have product from one of these lots, do not consume .\nContact Abbott Customer Service at 1-800-544-7495 Monday through Friday 8:30 a.m. 5:00 p.m. EST for further instructions.\nAbout Abbott :\nAbbott is a global healthcare leader that helps people live more fully at all stages of life. Our portfolio of life-changing technologies spans the spectrum of healthcare, with leading businesses and products in diagnostics, medical devices, nutritional and branded generic medicines. Our 122,000 colleagues serve people in more than 160 countries.\nConnect with us at www.abbott.com and www.abbott.in , and on Facebook , LinkedIn , Instagram , X and YouTube .\nAbbott Media :\nU.S. Inquiries\nMichelle Schott, michelle.schott@abbott.com , 614-286-4727\nList of Recalled Products With Images",
+   "lots": [],
+   "best_by_ranges": [],
+   "distribution_states": [],
+   "nationwide": false,
+   "distribution_raw": "Abbott initiated a voluntary recall of select therapeutic nutrition products in 8-fluid-ounce cartons due to the potential of spoilage Recalled products are sold predominantly to institutional customers (hospital, nursing home and medical centers) and distributors in the U.S. and certain Caribbean islands Recall does not affect mass-market retail product \u2013 such as Ensure or Glucerna in plastic bottles \u2013 that are available to general consumers No infant formula products are impacted Institutions, distributors and patients should immediately stop using or distributing the recalled lots and follo",
+   "classification": null,
+   "class_pending": true,
+   "reason": "Due to the potential of spoilage",
+   "recall_date": "2026-12-23",
+   "report_date": "2026-12-26",
+   "status": "Announced",
+   "notice_type": "recall",
+   "action": "Do not eat/use. Check the official notice and follow its instructions.",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
+   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
+   "event_id": null,
+   "announcement_title": "Abbott Voluntarily Recalls Select Therapeutic Nutrition Products Sold Predominantly in Institutional Settings Due to the Potential of Spoilage; Mass-Market Retail Product is Not Impacted",
+   "announcement_products": 1,
+   "product_type": "Food & Beverages",
+   "fda_announcement_via": "fda food-safety rss",
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -4317,37 +4363,6 @@
   },
   {
    "source": "FDA-ANNOUNCEMENT",
-   "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "firm": "Zenith Foods LLC",
-   "product_description": "Bakreu Dried Taranka with Caviar 1.13lb.",
-   "brand": "Bakreu",
-   "upcs": [],
-   "upcs_raw": [],
-   "code_info": "Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. \u201cBAKREU Dried Taranka with Caviar\u201d because the product was found to be improperly eviscerated.\nThe recalled \u201cBAKREU Dried Taranka with Caviar\u201d was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic package marked with a production date of 06/02/2026.\nThe recall was initiated after routine sampling by New York State Department of Agriculture and Markets Food Inspectors and subsequent analysis by the Department\u2019s Food Laboratory revealed that the product was not properly eviscerated prior to processing.\nThe sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium botulinum spores are more likely to be concentrated in the viscera than any other portion of the fish. Uneviscerated fish have been linked to outbreaks of botulism poisoning. Symptoms of botulism include dizziness, blurred or double vision and trouble with speaking or swallowing. Other symptoms may include difficulty breathing, muscle weakness, abdominal swelling and constipation. Seek immediate medical attention if you experience any of these symptoms.\nNo illnesses have been reported to date in connection with this problem.\nConsumers who have purchased the recalled 1.13 lb packages of \u201cBAKREU Dried Taranka with Caviar\u201d should not consume the product and are urged to return it to the place of purchase for a full refund. Consumers with questions may contact the company at 718-682-3125.",
-   "lots": [],
-   "best_by_ranges": [],
-   "distribution_states": [],
-   "nationwide": true,
-   "distribution_raw": "The recalled \u201cBAKREU Dried Taranka with Caviar\u201d was distributed nationwide in retail stores.",
-   "classification": null,
-   "class_pending": true,
-   "reason": "The product was found to be improperly eviscerated.",
-   "recall_date": "2026-12-09",
-   "report_date": "2026-12-11",
-   "status": "Announced",
-   "notice_type": "safety_alert",
-   "action": "Do not eat/use. Return to the place of purchase per the official notice.",
-   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "event_id": null,
-   "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Taranka with Caviar\u201d",
-   "announcement_products": 1,
-   "product_type": "Food & Beverages Foodborne Illness",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "source": "FDA-ANNOUNCEMENT",
    "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
    "firm": "Zenith Foods LLC",
    "product_description": "Bakreu Dried Goby 250g",
@@ -4372,6 +4387,37 @@
    "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
    "event_id": null,
    "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Goby\u201d",
+   "announcement_products": 1,
+   "product_type": "Food & Beverages Foodborne Illness",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "source": "FDA-ANNOUNCEMENT",
+   "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "firm": "Zenith Foods LLC",
+   "product_description": "Bakreu Dried Taranka with Caviar 1.13lb.",
+   "brand": "Bakreu",
+   "upcs": [],
+   "upcs_raw": [],
+   "code_info": "Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. \u201cBAKREU Dried Taranka with Caviar\u201d because the product was found to be improperly eviscerated.\nThe recalled \u201cBAKREU Dried Taranka with Caviar\u201d was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic package marked with a production date of 06/02/2026.\nThe recall was initiated after routine sampling by New York State Department of Agriculture and Markets Food Inspectors and subsequent analysis by the Department\u2019s Food Laboratory revealed that the product was not properly eviscerated prior to processing.\nThe sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium botulinum spores are more likely to be concentrated in the viscera than any other portion of the fish. Uneviscerated fish have been linked to outbreaks of botulism poisoning. Symptoms of botulism include dizziness, blurred or double vision and trouble with speaking or swallowing. Other symptoms may include difficulty breathing, muscle weakness, abdominal swelling and constipation. Seek immediate medical attention if you experience any of these symptoms.\nNo illnesses have been reported to date in connection with this problem.\nConsumers who have purchased the recalled 1.13 lb packages of \u201cBAKREU Dried Taranka with Caviar\u201d should not consume the product and are urged to return it to the place of purchase for a full refund. Consumers with questions may contact the company at 718-682-3125.",
+   "lots": [],
+   "best_by_ranges": [],
+   "distribution_states": [],
+   "nationwide": true,
+   "distribution_raw": "The recalled \u201cBAKREU Dried Taranka with Caviar\u201d was distributed nationwide in retail stores.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "The product was found to be improperly eviscerated.",
+   "recall_date": "2026-12-09",
+   "report_date": "2026-12-11",
+   "status": "Announced",
+   "notice_type": "safety_alert",
+   "action": "Do not eat/use. Return to the place of purchase per the official notice.",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "event_id": null,
+   "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Taranka with Caviar\u201d",
    "announcement_products": 1,
    "product_type": "Food & Beverages Foodborne Illness",
    "first_seen": "2026-12-15",
