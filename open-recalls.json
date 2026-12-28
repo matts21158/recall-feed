@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-27T08:18:52-05:00",
+  "generated": "2026-12-27T20:16:04-05:00",
   "fda_ongoing_api_total": 1055,
   "counts": {
    "FDA": 1124,
@@ -103,7 +103,7 @@
   "company_scan_stats": {
    "days": 3,
    "prn_candidates": 0,
-   "news_leads": 132,
+   "news_leads": 120,
    "statements_checked": 1,
    "accepted": [
     {
@@ -140,26 +140,11 @@
    "covered": [],
    "rejected": [],
    "lead_lookups": 40,
-   "lead_groups": 56,
+   "lead_groups": 49,
    "explained_groups": [
     {
-     "lead": "Cat food recalled across 17 states over FDA Salmonella contamination fears: Avoid this impacted product - Fast Company",
-     "explained_by": "COMPANY-NOTICE:co-recall",
-     "n": 2
-    },
-    {
-     "lead": "27 tons of frozen pizza recalled after consumer complaints about plastic - Food Safety News",
-     "explained_by": "FSIS:030-2026",
-     "n": 19
-    },
-    {
-     "lead": "Lead found in Raley's fruit cocktail prompts recall of cans with a 2028 best-by date - The Cool Down",
-     "explained_by": "FDA-ANNOUNCEMENT:raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
-     "n": 1
-    },
-    {
-     "lead": "RAWR Recalled One Lot of Chicken Eats Raw Cat Food After an FDA Sample Found Salmonellaat a Distributor. The Company Says Its Own Test Came Back Negative and Wants FDA\u2019s Paperwork. Fifteen Months Ago It Was the Same Product, Bird Flu, a Dea - Food Poison Journal",
-     "explained_by": "COMPANY-NOTICE:co-recall",
+     "lead": "Nationwide recall on Trader Joe\u2019s burritos - Vicksburg Daily News",
+     "explained_by": "FDA:H-0164-2027",
      "n": 1
     },
     {
@@ -168,37 +153,37 @@
      "n": 4
     },
     {
-     "lead": "Ballerina Farm Recalls Tomato Relish and Chunky Pear & Apple Sauce Over Botulism Risk - Food Poison Journal",
-     "explained_by": "FDA-ANNOUNCEMENT:ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
-     "n": 6
+     "lead": "Lead found in Raley's fruit cocktail prompts recall of cans with a 2028 best-by date - The Cool Down",
+     "explained_by": "FDA-ANNOUNCEMENT:raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
+     "n": 1
     },
     {
-     "lead": "Abbott recalls therapeutic nutrition products over spoilage risk - The Peninsula Qatar",
-     "explained_by": "FDA-ANNOUNCEMENT:abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
+     "lead": "Health alert as popular ready-made meals sold in Spar, Londis & Mace recalled - The Irish Sun",
+     "explained_by": "FDA-ANNOUNCEMENT:fresh-ready-foods-llc-expands-recall-include-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-and",
      "n": 1
+    },
+    {
+     "lead": "Dave's Killer Bread, Nature's Own and Great Value loaves recalled in 12 states - NewsBreak: Local News & Alerts",
+     "explained_by": "COMPANY-NOTICE:flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination",
+     "n": 2
+    },
+    {
+     "lead": "Ballerina Farm Recall: Don\u2019t Eat the Tomato Relish or Pear and Apple Sauce - Digital Boom",
+     "explained_by": "FDA-ANNOUNCEMENT:ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
+     "n": 2
     },
     {
      "lead": "Church Brothers salad kits recalled after Caesar dressing containing undeclared egg was packed in some bags - Medical Daily",
      "explained_by": "FDA-ANNOUNCEMENT:church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
-     "n": 2
+     "n": 3
     },
     {
-     "lead": "California Snax Organic Hummus Recalled For Undeclared Sesame - Food Poisoning Bulletin",
-     "explained_by": "FDA-ANNOUNCEMENT:california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
-     "n": 1
-    },
-    {
-     "lead": "Organicgirl spring mix recalled over listeria contamination - NonStop Local KHQ",
-     "explained_by": "FDA-ANNOUNCEMENT:organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk",
-     "n": 1
-    },
-    {
-     "lead": "GoMacro recalls snack bars over potential choking and injury risks - WKRN News 2",
-     "explained_by": "FDA-ANNOUNCEMENT:gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
-     "n": 2
+     "lead": "Abbott recalls therapeutic nutrition products over spoilage risk - The Peninsula Qatar",
+     "explained_by": "FDA-ANNOUNCEMENT:abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
+     "n": 3
     }
    ],
-   "leads_written": 44,
+   "leads_written": 57,
    "rejected_count": 0,
    "stored_notices": 3
   },
@@ -338,9 +323,13 @@
     {
      "slug": "western-mixers-produce-nuts-issues-allergy-alert-undeclared-peanuts-first-street-brand-dark",
      "via": "ein presswire copy of fda announcement"
+    },
+    {
+     "slug": "azuma-foods-international-inc-issues-allergy-alert-undeclared-fish-tako-wasabi",
+     "via": "ein presswire copy of fda announcement"
     }
    ],
-   "extra_skipped_old": 24,
+   "extra_skipped_old": 25,
    "company_scan_rows": 3
   },
   "announcement_merges": [
@@ -4353,37 +4342,6 @@
   },
   {
    "source": "FDA-ANNOUNCEMENT",
-   "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "firm": "Zenith Foods LLC",
-   "product_description": "Bakreu Dried Taranka with Caviar 1.13lb.",
-   "brand": "Bakreu",
-   "upcs": [],
-   "upcs_raw": [],
-   "code_info": "Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. \u201cBAKREU Dried Taranka with Caviar\u201d because the product was found to be improperly eviscerated.\nThe recalled \u201cBAKREU Dried Taranka with Caviar\u201d was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic package marked with a production date of 06/02/2026.\nThe recall was initiated after routine sampling by New York State Department of Agriculture and Markets Food Inspectors and subsequent analysis by the Department\u2019s Food Laboratory revealed that the product was not properly eviscerated prior to processing.\nThe sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium botulinum spores are more likely to be concentrated in the viscera than any other portion of the fish. Uneviscerated fish have been linked to outbreaks of botulism poisoning. Symptoms of botulism include dizziness, blurred or double vision and trouble with speaking or swallowing. Other symptoms may include difficulty breathing, muscle weakness, abdominal swelling and constipation. Seek immediate medical attention if you experience any of these symptoms.\nNo illnesses have been reported to date in connection with this problem.\nConsumers who have purchased the recalled 1.13 lb packages of \u201cBAKREU Dried Taranka with Caviar\u201d should not consume the product and are urged to return it to the place of purchase for a full refund. Consumers with questions may contact the company at 718-682-3125.",
-   "lots": [],
-   "best_by_ranges": [],
-   "distribution_states": [],
-   "nationwide": true,
-   "distribution_raw": "The recalled \u201cBAKREU Dried Taranka with Caviar\u201d was distributed nationwide in retail stores.",
-   "classification": null,
-   "class_pending": true,
-   "reason": "The product was found to be improperly eviscerated.",
-   "recall_date": "2026-12-09",
-   "report_date": "2026-12-11",
-   "status": "Announced",
-   "notice_type": "safety_alert",
-   "action": "Do not eat/use. Return to the place of purchase per the official notice.",
-   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
-   "event_id": null,
-   "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Taranka with Caviar\u201d",
-   "announcement_products": 1,
-   "product_type": "Food & Beverages Foodborne Illness",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-27"
-  },
-  {
-   "source": "FDA-ANNOUNCEMENT",
    "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
    "firm": "Zenith Foods LLC",
    "product_description": "Bakreu Dried Goby 250g",
@@ -4408,6 +4366,37 @@
    "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
    "event_id": null,
    "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Goby\u201d",
+   "announcement_products": 1,
+   "product_type": "Food & Beverages Foodborne Illness",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-27"
+  },
+  {
+   "source": "FDA-ANNOUNCEMENT",
+   "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "firm": "Zenith Foods LLC",
+   "product_description": "Bakreu Dried Taranka with Caviar 1.13lb.",
+   "brand": "Bakreu",
+   "upcs": [],
+   "upcs_raw": [],
+   "code_info": "Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. \u201cBAKREU Dried Taranka with Caviar\u201d because the product was found to be improperly eviscerated.\nThe recalled \u201cBAKREU Dried Taranka with Caviar\u201d was distributed nationwide in retail stores. The product comes in a 1.13 lb clear plastic package marked with a production date of 06/02/2026.\nThe recall was initiated after routine sampling by New York State Department of Agriculture and Markets Food Inspectors and subsequent analysis by the Department\u2019s Food Laboratory revealed that the product was not properly eviscerated prior to processing.\nThe sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium botulinum spores are more likely to be concentrated in the viscera than any other portion of the fish. Uneviscerated fish have been linked to outbreaks of botulism poisoning. Symptoms of botulism include dizziness, blurred or double vision and trouble with speaking or swallowing. Other symptoms may include difficulty breathing, muscle weakness, abdominal swelling and constipation. Seek immediate medical attention if you experience any of these symptoms.\nNo illnesses have been reported to date in connection with this problem.\nConsumers who have purchased the recalled 1.13 lb packages of \u201cBAKREU Dried Taranka with Caviar\u201d should not consume the product and are urged to return it to the place of purchase for a full refund. Consumers with questions may contact the company at 718-682-3125.",
+   "lots": [],
+   "best_by_ranges": [],
+   "distribution_states": [],
+   "nationwide": true,
+   "distribution_raw": "The recalled \u201cBAKREU Dried Taranka with Caviar\u201d was distributed nationwide in retail stores.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "The product was found to be improperly eviscerated.",
+   "recall_date": "2026-12-09",
+   "report_date": "2026-12-11",
+   "status": "Announced",
+   "notice_type": "safety_alert",
+   "action": "Do not eat/use. Return to the place of purchase per the official notice.",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "event_id": null,
+   "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Taranka with Caviar\u201d",
    "announcement_products": 1,
    "product_type": "Food & Beverages Foodborne Illness",
    "first_seen": "2026-12-15",
