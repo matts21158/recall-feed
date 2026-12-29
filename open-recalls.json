@@ -1,16 +1,16 @@
 {
  "meta": {
-  "generated": "2026-12-28T08:13:58-05:00",
+  "generated": "2026-12-28T20:12:26-05:00",
   "fda_ongoing_api_total": 1055,
   "counts": {
    "FDA": 1124,
    "FSIS": 11,
-   "total": 1228,
-   "with_upcs": 705,
+   "total": 1230,
+   "with_upcs": 707,
    "class_I": 527,
-   "FDA-ANNOUNCEMENT": 88,
+   "FDA-ANNOUNCEMENT": 90,
    "COMPANY-NOTICE": 5,
-   "class_pending": 95,
+   "class_pending": 97,
    "merged_announcements": 11,
    "fda_report_direct": 69,
    "company_scan": 0
@@ -103,23 +103,48 @@
   "company_scan_stats": {
    "days": 3,
    "prn_candidates": 0,
-   "news_leads": 110,
+   "news_leads": 111,
    "statements_checked": 0,
    "accepted": [],
    "covered": [],
    "rejected": [],
    "lead_lookups": 29,
-   "lead_groups": 36,
+   "lead_groups": 40,
    "explained_groups": [
     {
-     "lead": "Ballerina Farm Recalls Tomato Relish and Chunky Pear & Apple Sauce Over Botulism Risk - Law Commentary",
+     "lead": "Hannah Neeleman's Ballerina Farm recalls food products over botulism risk - CBS News",
      "explained_by": "FDA-ANNOUNCEMENT:ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
-     "n": 4
+     "n": 9
     },
     {
-     "lead": "Chocolate lentils recalled after consumer reports allergic reaction from undeclared milk - Food Safety News",
-     "explained_by": "FDA-ANNOUNCEMENT:kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils",
-     "n": 5
+     "lead": "More frozen food sold at NC stores recalled for possible plastic contamination - Raleigh News & Observer",
+     "explained_by": "FDA-ANNOUNCEMENT:fresh-ready-foods-llc-expands-recall-include-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-and",
+     "n": 21
+    },
+    {
+     "lead": "Abbott recalls nutritional products supplied to hospitals and nursing homes - Houston Chronicle",
+     "explained_by": "FDA-ANNOUNCEMENT:abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
+     "n": 1
+    },
+    {
+     "lead": "Ensure and Glucerna products included in recall - Food Safety News",
+     "explained_by": "FDA-ANNOUNCEMENT:abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
+     "n": 2
+    },
+    {
+     "lead": "Ensure, other Abbott products recalled over possible spoilage - NewsNation",
+     "explained_by": "FDA-ANNOUNCEMENT:abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
+     "n": 10
+    },
+    {
+     "lead": "Church Brothers Farms recalls Little Gems salad kits over undeclared egg in Caesar dressing mix-up - AOL.com",
+     "explained_by": "FDA-ANNOUNCEMENT:church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
+     "n": 1
+    },
+    {
+     "lead": "California Snax recalls organic hummus sold at Erewhon over undeclared sesame - AOL.com",
+     "explained_by": "FDA-ANNOUNCEMENT:california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
+     "n": 1
     },
     {
      "lead": "Lead found in Raley's fruit cocktail prompts recall of cans with a 2028 best-by date - The Cool Down",
@@ -129,12 +154,7 @@
     {
      "lead": "Dave's Killer Bread, Nature's Own and Great Value loaves recalled in 12 states - NewsBreak: Local News & Alerts",
      "explained_by": "COMPANY-NOTICE:flowers-foods-issues-recall-of-select-products-due-to-possible-foreign-matter-contamination",
-     "n": 2
-    },
-    {
-     "lead": "Church Brothers salad kits recalled after Caesar dressing containing undeclared egg was packed in some bags - Medical Daily",
-     "explained_by": "FDA-ANNOUNCEMENT:church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg",
-     "n": 2
+     "n": 1
     },
     {
      "lead": "Health alert as popular ready-made meals sold in Spar, Londis & Mace recalled - The Irish Sun",
@@ -142,24 +162,36 @@
      "n": 1
     },
     {
-     "lead": "Abbott recalls therapeutic nutrition products over spoilage risk - The Peninsula Qatar",
+     "lead": "Brown County Public Health shares information about Abbott product recall - Yahoo",
      "explained_by": "FDA-ANNOUNCEMENT:abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
-     "n": 5
+     "n": 1
     }
    ],
-   "leads_written": 29,
+   "leads_written": 47,
    "rejected_count": 0,
    "stored_notices": 3
   },
   "include_fsis_pha": false,
   "announcement_stats": {
-   "listed": 30,
-   "food": 25,
+   "listed": 29,
+   "food": 27,
    "page_errors": 0,
    "manual_rows": 36,
    "rss_items": 20,
-   "ein_links": 48,
+   "ein_links": 49,
    "extra_announcements": [
+    {
+     "slug": "south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+     "via": "fda food-safety rss"
+    },
+    {
+     "slug": "abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
+     "via": "fda food-safety rss"
+    },
+    {
+     "slug": "superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip",
+     "via": "fda food-safety rss"
+    },
     {
      "slug": "advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black-due-undeclared-dmaa",
      "via": "ein presswire copy of fda announcement"
@@ -287,13 +319,9 @@
     {
      "slug": "western-mixers-produce-nuts-issues-allergy-alert-undeclared-peanuts-first-street-brand-dark",
      "via": "ein presswire copy of fda announcement"
-    },
-    {
-     "slug": "azuma-foods-international-inc-issues-allergy-alert-undeclared-fish-tako-wasabi",
-     "via": "ein presswire copy of fda announcement"
     }
    ],
-   "extra_skipped_old": 25,
+   "extra_skipped_old": 24,
    "company_scan_rows": 3
   },
   "announcement_merges": [
@@ -499,6 +527,47 @@
  },
  "recalls": [
   {
+   "source": "FDA-ANNOUNCEMENT",
+   "recall_number": "south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+   "firm": "South Asian Food, Inc.",
+   "product_description": "Dry Silver Pomfret",
+   "brand": "South Asian Food",
+   "upcs": [
+    "7692596561565"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "7692596 561565",
+     "normalized": "7692596561565",
+     "check_digit_valid": true,
+     "labeled": true
+    }
+   ],
+   "code_info": "South Asian Food Inc. of Maspeth, NY, is recalling its 200gm packages of \u201cDry Silver Pomfret\u201d because the product was found to be uneviscerated.\nThe recalled \u201cDry Silver Pomfret\u201d were distributed nationwide in retail stores. The product comes in a 200gm, clear plastic package and with an expiration date of September 2028 stamped on the top of backside. The product UPC code is 7692596 561565.\nThe recall was initiated after routine sampling by New York State Department of Agriculture and Markets Food Inspectors and subsequent analysis by Food Laboratory staff revealed the product was not properly eviscerated prior to processing.\nThe sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium botulinum spores are more likely to be concentrated in the viscera than any other portion of the fish. Uneviscerated fish have been linked to outbreaks of botulism poisoning. Symptoms of botulism include dizziness, blurred or double vision and trouble with speaking or swallowing. Difficulty in breathing, weakness of other muscles, abdominal distension, and constipation may also be common symptoms. People experiencing these problems should seek immediate medical attention.\nNo illnesses have been reported to date in connection with this problem.\nConsumers who have purchased 200gm packages of \u201cDry Silver Pomfret\u201d are urged to return them to the place of purchase for a full refund. Consumers with questions may contact the company at 1-347-493-5452.",
+   "lots": [],
+   "best_by_ranges": [],
+   "distribution_states": [],
+   "nationwide": true,
+   "distribution_raw": "The recalled \u201cDry Silver Pomfret\u201d were distributed nationwide in retail stores.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "Found to be uneviscerated",
+   "recall_date": "2026-12-28",
+   "report_date": "2026-12-28",
+   "status": "Announced",
+   "notice_type": "safety_alert",
+   "action": "Do not eat/use. Return to the place of purchase per the official notice.",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+   "event_id": null,
+   "announcement_title": "South Asian Food Inc. Issues Alert on Uneviscerated \u201cDry Silver Pomfret\u201d",
+   "announcement_products": 1,
+   "product_type": "Food & Beverages Foodborne Illness",
+   "fda_announcement_via": "fda food-safety rss",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  {
    "source": "FSIS",
    "recall_number": "030-2026",
    "firm": "Woodridge 31 Copacking Company LLC, Home Run Inn Pizza",
@@ -602,6 +671,7 @@
    "announcement_title": "Abbott Voluntarily Recalls Select Therapeutic Nutrition Products Sold Predominantly in Institutional Settings Due to the Potential of Spoilage; Mass-Market Retail Product is Not Impacted",
    "announcement_products": 1,
    "product_type": "Food & Beverages",
+   "fda_announcement_via": "fda food-safety rss",
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
   },
@@ -834,6 +904,58 @@
    "announcement_products": 1,
    "product_type": "Food & Beverages Allergens",
    "first_seen": "2026-12-23",
+   "last_seen": "2026-12-28"
+  },
+  {
+   "source": "FDA-ANNOUNCEMENT",
+   "recall_number": "superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip",
+   "firm": "Superior Foods Company",
+   "product_description": "Ranch Dip in plastic 11 oz containers.",
+   "brand": "Hy-Vee",
+   "upcs": [
+    "754508406986",
+    "754508407358"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "75450 84069 8",
+     "normalized": "754508406986",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "11-digit, check digit computed"
+    },
+    {
+     "raw": "75450 84073 5",
+     "normalized": "754508407358",
+     "check_digit_valid": true,
+     "labeled": true,
+     "note": "11-digit, check digit computed"
+    }
+   ],
+   "code_info": "KENTWOOD, Mich. \u2014 Superior Foods Company is voluntarily recalling a specific production lot of Hy-Vee brand 11 oz. Ranch Dip because certain packages contain undeclared egg. People who have an allergy or severe sensitivity to egg run the risk of a serious or life-threatening allergic reaction if they consume the affected product.\nThe affected product was manufactured exclusively for Hy-Vee under its private-label program and distributed through Hy-Vee\u2019s regional retail network across multiple states, including at Hy-Vee grocery stores, Hy-Vee Drugstores, Dollar Fresh Markets, and Hy-Vee Mainstreet locations.\nProduct Hy-Vee Ranch Dip, 11 oz. Lot code 32426 Sell-by date January 19, 2027 Correct Ranch Dip UPC 75450 84069 8 Incorrect Fruit Dip UPC 75450 84073 5\nThe product is sold in refrigerated 11 oz. clear plastic cups identified as Hy-Vee Ranch Dip. Certain containers bear the ingredient statement and UPC for Hy-Vee Fruit Dip. The incorrect label declares milk but does not declare egg. Consumers should check the lot code and sell-by date regardless of which UPC appears on the container.\nAs of December 22, 2026, Superior Foods Company has received no reports of illness, injury, or allergic reactions related to the affected product.\nConsumers who purchased the affected product should not consume it and may return it to their Hy-Vee store for a full refund.\nConsumers with questions may contact Amie Anderson at (616) 698-7700 Ext. 140 from 8 a.m. to 4 p.m. Eastern Standard Time.\nSuperior Foods Company is working with Hy-Vee and regulatory authorities to remove the affected product from the marketplace. Based on the investigation to date, the recall is limited to the identified Hy-Vee private-label product and production lot.",
+   "lots": [
+    "32426"
+   ],
+   "best_by_ranges": [],
+   "distribution_states": [],
+   "nationwide": false,
+   "distribution_raw": "The affected product was manufactured exclusively for Hy-Vee under its private-label program and distributed through Hy-Vee\u2019s regional retail network across multiple states, including at Hy-Vee grocery stores, Hy-Vee Drugstores, Dollar Fresh Markets, and Hy-Vee Mainstreet locations. Lot code 32426 Sell-by date January 19, 2027 Correct Ranch Dip UPC 75450 84069 8 Incorrect Fruit Dip UPC 75450 84073 5 The product is sold in refrigerated 11 oz.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "Undeclared egg",
+   "recall_date": "2026-12-22",
+   "report_date": "2026-12-28",
+   "status": "Announced",
+   "notice_type": "safety_alert",
+   "action": "Do not eat/use. Return to the place of purchase per the official notice.",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip",
+   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip",
+   "event_id": null,
+   "announcement_title": "Superior Foods Company Issues Allergy Alert on Undeclared Egg in Hy-Vee Brand Ranch Dip",
+   "announcement_products": 1,
+   "product_type": "Food & Beverages Allergens",
+   "fda_announcement_via": "fda food-safety rss",
+   "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
   },
   {
@@ -4274,37 +4396,6 @@
   },
   {
    "source": "FDA-ANNOUNCEMENT",
-   "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "firm": "Zenith Foods LLC",
-   "product_description": "Bakreu Dried Goby 250g",
-   "brand": "Bakreu",
-   "upcs": [],
-   "upcs_raw": [],
-   "code_info": "Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of \u201cBAKREU Dried Goby\u201d because the product was found to be improperly eviscerated.\nThe recalled \u201cBAKREU Dried Goby\u201d was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a production date of 06/19/2026.\nThe recall was initiated after routine sampling by New York State Department of Agriculture and Markets Food Inspectors and subsequent analysis by the Department\u2019s Food Laboratory revealed that the product was not properly eviscerated prior to processing.\nThe sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium botulinum spores are more likely to be concentrated in the viscera than any other portion of the fish. Uneviscerated fish have been linked to outbreaks of botulism poisoning. Symptoms of botulism include dizziness, blurred or double vision and trouble with speaking or swallowing. Other symptoms may include difficulty breathing, muscle weakness, abdominal swelling and constipation. Seek immediate medical attention if you experience any of these symptoms.\nNo illnesses have been reported to date in connection with this problem.\nConsumers who have purchased the recalled 250 g packages of \u201cBAKREU Dried Goby\u201d should not consume the product and are urged to return it to the place of purchase for a full refund. Consumers with questions may contact the company at 718-682-3125.",
-   "lots": [],
-   "best_by_ranges": [],
-   "distribution_states": [],
-   "nationwide": true,
-   "distribution_raw": "The recalled \u201cBAKREU Dried Goby\u201d was distributed nationwide in retail stores.",
-   "classification": null,
-   "class_pending": true,
-   "reason": "The product was found to be improperly eviscerated.",
-   "recall_date": "2026-12-09",
-   "report_date": "2026-12-11",
-   "status": "Announced",
-   "notice_type": "safety_alert",
-   "action": "Do not eat/use. Return to the place of purchase per the official notice.",
-   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "event_id": null,
-   "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Goby\u201d",
-   "announcement_products": 1,
-   "product_type": "Food & Beverages Foodborne Illness",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-28"
-  },
-  {
-   "source": "FDA-ANNOUNCEMENT",
    "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
    "firm": "Zenith Foods LLC",
    "product_description": "Bakreu Dried Taranka with Caviar 1.13lb.",
@@ -4329,6 +4420,37 @@
    "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
    "event_id": null,
    "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Taranka with Caviar\u201d",
+   "announcement_products": 1,
+   "product_type": "Food & Beverages Foodborne Illness",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-28"
+  },
+  {
+   "source": "FDA-ANNOUNCEMENT",
+   "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "firm": "Zenith Foods LLC",
+   "product_description": "Bakreu Dried Goby 250g",
+   "brand": "Bakreu",
+   "upcs": [],
+   "upcs_raw": [],
+   "code_info": "Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of \u201cBAKREU Dried Goby\u201d because the product was found to be improperly eviscerated.\nThe recalled \u201cBAKREU Dried Goby\u201d was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a production date of 06/19/2026.\nThe recall was initiated after routine sampling by New York State Department of Agriculture and Markets Food Inspectors and subsequent analysis by the Department\u2019s Food Laboratory revealed that the product was not properly eviscerated prior to processing.\nThe sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium botulinum spores are more likely to be concentrated in the viscera than any other portion of the fish. Uneviscerated fish have been linked to outbreaks of botulism poisoning. Symptoms of botulism include dizziness, blurred or double vision and trouble with speaking or swallowing. Other symptoms may include difficulty breathing, muscle weakness, abdominal swelling and constipation. Seek immediate medical attention if you experience any of these symptoms.\nNo illnesses have been reported to date in connection with this problem.\nConsumers who have purchased the recalled 250 g packages of \u201cBAKREU Dried Goby\u201d should not consume the product and are urged to return it to the place of purchase for a full refund. Consumers with questions may contact the company at 718-682-3125.",
+   "lots": [],
+   "best_by_ranges": [],
+   "distribution_states": [],
+   "nationwide": true,
+   "distribution_raw": "The recalled \u201cBAKREU Dried Goby\u201d was distributed nationwide in retail stores.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "The product was found to be improperly eviscerated.",
+   "recall_date": "2026-12-09",
+   "report_date": "2026-12-11",
+   "status": "Announced",
+   "notice_type": "safety_alert",
+   "action": "Do not eat/use. Return to the place of purchase per the official notice.",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "event_id": null,
+   "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Goby\u201d",
    "announcement_products": 1,
    "product_type": "Food & Beverages Foodborne Illness",
    "first_seen": "2026-12-15",
