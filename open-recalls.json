@@ -1,19 +1,20 @@
 {
  "meta": {
-  "generated": "2026-12-31T08:12:37-05:00",
+  "generated": "2026-12-31T15:00:25-05:00",
   "fda_ongoing_api_total": 1055,
   "counts": {
    "FDA": 1132,
    "FSIS": 7,
-   "total": 1217,
-   "with_upcs": 696,
+   "total": 1226,
+   "with_upcs": 697,
    "class_I": 528,
    "FDA-ANNOUNCEMENT": 73,
-   "COMPANY-NOTICE": 5,
-   "class_pending": 80,
-   "merged_announcements": 13,
+   "COMPANY-NOTICE": 14,
+   "class_pending": 89,
+   "merged_announcements": 34,
    "fda_report_direct": 77,
-   "company_scan": 0
+   "company_scan": 9,
+   "state_notices": 9
   },
   "fda_report_stats": {
    "weekly": {
@@ -111,33 +112,38 @@
   "company_scan_stats": {
    "days": 3,
    "prn_candidates": 0,
-   "news_leads": 147,
-   "statements_checked": 2,
+   "news_leads": 158,
+   "statements_checked": 3,
    "accepted": [],
    "covered": [],
    "rejected": [],
-   "lead_lookups": 28,
+   "lead_lookups": 34,
    "prn_rss_items": 20,
-   "prn_sitemap_items": 741,
-   "access_sitemap_items": 1888,
-   "ein_sitemap_items": 898,
+   "prn_sitemap_items": 750,
+   "access_sitemap_items": 2006,
+   "ein_sitemap_items": 862,
    "wire_candidates": 0,
-   "lead_groups": 40,
+   "lead_groups": 46,
    "explained_groups": [
     {
-     "lead": "Recall alert: South Asian Food recalls uneviscerated Dry Silver Pomfret - WPXI",
+     "lead": "Nationwide cheese recall after two people hospitalized for listeria - Vicksburg Daily News",
+     "explained_by": "FDA-ANNOUNCEMENT:robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
+     "n": 44
+    },
+    {
+     "lead": "Suspiros Cakes Listeria Recall Expanded: Two More Lot Codes, Sold December 9 to 14 in Arizona and California - Food Poison Journal",
+     "explained_by": "COMPANY-NOTICE:state-ca-novacab-s-a-p-i-de-c-v-multiple-suspiros-cakes-products-12-03-26-8bed3e",
+     "n": 3
+    },
+    {
+     "lead": "Recall alert: South Asian Food recalls uneviscerated Dry Silver Pomfret - WSB-TV",
      "explained_by": "FDA-ANNOUNCEMENT:south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
      "n": 4
     },
     {
      "lead": "Throw away now: Major grocery store chain recalls popular party dip - Cleveland.com",
      "explained_by": "FDA-ANNOUNCEMENT:superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip",
-     "n": 16
-    },
-    {
-     "lead": "Ballerina Farm Recalls Two Jarred Food Products Over Botulism Concerns - Quality Assurance & Food Safety",
-     "explained_by": "FDA-ANNOUNCEMENT:ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
-     "n": 25
+     "n": 14
     },
     {
      "lead": "Hy Vee Ranch Dip Recalled For Undeclared Egg - Food Poisoning Bulletin",
@@ -145,33 +151,23 @@
      "n": 3
     },
     {
-     "lead": "Amy\u2019s Kitchen Just Recalled This Beloved Vegan Product in 12 States - VegNews.com",
-     "explained_by": "FDA-ANNOUNCEMENT:amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+     "lead": "Sea King Dry Suri Cut Fish Recalled For Botulism Risk - Food Poisoning Bulletin",
+     "explained_by": "COMPANY-NOTICE:state-ny-blue-water-issues-alert-uneviscerated-sea-king-dry-suri-cut-small-head-hairtail",
      "n": 1
-    },
-    {
-     "lead": "Original Sandwich King Recall: Ohio, West Virginia List - Digital Boom",
-     "explained_by": "FDA-ANNOUNCEMENT:original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens",
-     "n": 3
     },
     {
      "lead": "California Snax Hummus Recall: Sesame Not on the Label - Digital Boom",
      "explained_by": "FDA-ANNOUNCEMENT:california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
-     "n": 2
-    },
-    {
-     "lead": "Abbott recalls nutritional products supplied to hospitals and nursing homes - Houston Chronicle",
-     "explained_by": "FDA-ANNOUNCEMENT:abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
      "n": 1
-    },
-    {
-     "lead": "Recalled: 55,000 pounds of sausage, pepperoni frozen pizzas - NewsNation",
-     "explained_by": "FDA-ANNOUNCEMENT:fresh-ready-foods-llc-expands-recall-include-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-and",
-     "n": 16
     },
     {
      "lead": "Abbott recalls some therapeutic nutrition products - upi",
      "explained_by": "FDA-ANNOUNCEMENT:abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
+     "n": 5
+    },
+    {
+     "lead": "The Original Sandwich King recalls sandwiches over allergens - Dispatch Argus",
+     "explained_by": "FDA-ANNOUNCEMENT:original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens",
      "n": 5
     },
     {
@@ -180,26 +176,259 @@
      "n": 1
     },
     {
+     "lead": "Aldi Recall List 2026: Bread, Cereal, Pasta, Meatballs - Digital Boom",
+     "explained_by": "FDA:H-0260-2027",
+     "n": 1
+    },
+    {
      "lead": "Hy-Vee dip recalled because of undeclared egg - NewsBreak: Local News & Alerts",
      "explained_by": "FDA-ANNOUNCEMENT:superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip",
      "n": 1
     }
    ],
-   "leads_written": 28,
-   "rejected_count": 2,
+   "leads_written": 43,
+   "rejected_count": 3,
    "stored_notices": 3
+  },
+  "state_feed_stats": {
+   "window_days": 30,
+   "listed": {
+    "NY": 20,
+    "CA": 38,
+    "WA": 130,
+    "CT": 4,
+    "MA": 1,
+    "NJ": 7
+   },
+   "old": 160,
+   "accepted": [
+    {
+     "recall_number": "state-ny-blue-water-issues-alert-uneviscerated-sea-king-dry-suri-cut-small-head-hairtail",
+     "firm": "Blue Water USA Inc.",
+     "product": "SEA KING DRY SURI CUT (SMALL HEAD HAIRTAIL) (200g)",
+     "url": "https://agriculture.ny.gov/news/blue-water-issues-alert-uneviscerated-sea-king-dry-suri-cut-small-head-hairtail"
+    },
+    {
+     "recall_number": "state-ny-z2k-inc-issues-alert-uneviscerated-fresh-dry-fish-calbasu-calbasu-fish-dry-ghoinnya",
+     "firm": "Z2K Inc.",
+     "product": "FRESH DRY FISH CALBASU-CALBASU/ FISH DRY GHOINNYA (11-lb)",
+     "url": "https://agriculture.ny.gov/news/z2k-inc-issues-alert-uneviscerated-fresh-dry-fish-calbasu-calbasu-fish-dry-ghoinnya"
+    },
+    {
+     "recall_number": "state-ny-consumer-alert-improperly-pasteurized-chevre-goat-cheese",
+     "firm": "Go Goats Milk",
+     "product": "Chevre goat cheese",
+     "url": "https://agriculture.ny.gov/news/consumer-alert-improperly-pasteurized-chevre-goat-cheese"
+    },
+    {
+     "recall_number": "state-ca-script-llc-script-botanicals-x-maui-labs-paradise-blend-uncaria-tomentosa-chewable-tablets-12-3-0998e3",
+     "firm": "Script LLC",
+     "product": "Paradise Blend Chewable Tablets",
+     "url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/"
+    },
+    {
+     "recall_number": "state-ca-chapo-extrax-various-flavors-of-blend-indoblend-chewable-tablets-12-24-26-33e281",
+     "firm": "Chapo Extrax",
+     "product": "Blend Indoblend\u2122 Chewable Tablets",
+     "url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/"
+    },
+    {
+     "recall_number": "state-ca-delightful-foods-affected-golden-crust-dessert-pies-12-01-2026-631506",
+     "firm": "Delightful Foods",
+     "product": "\"Golden Crust\" dessert pies",
+     "url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/"
+    },
+    {
+     "recall_number": "state-wa-cowlitz-hill-guernseys-raw-milk-6c80e5",
+     "firm": "Cowlitz Hill Guernseys",
+     "product": "raw whole milk",
+     "url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls"
+    },
+    {
+     "recall_number": "state-wa-true-north-creamery-dcfe59",
+     "firm": "True North Creamery",
+     "product": "raw whole milk",
+     "url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls"
+    },
+    {
+     "recall_number": "state-ct-wholesalekakesrecall",
+     "firm": "Wholesale Kakes",
+     "product": "individually wrapped chocolate chip cookies and brownies",
+     "url": "https://portal.ct.gov/dcp/news-releases-from-the-department-of-consumer-protection/2026-news-releases/wholesalekakesrecall"
+    }
+   ],
+   "covered": [
+    {
+     "recall_number": "state-ca-abbott-select-therapeutic-nutrition-products-12-23-26-4f2080",
+     "firm": "Abbott",
+     "product": "Abbott brand therapeutic nutrition products",
+     "url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/"
+    },
+    {
+     "recall_number": "state-ca-church-brothers-farms-little-gems-salad-kit-champagne-12-22-26-e699f9",
+     "firm": "Church Brothers Farms",
+     "product": "Church Brothers Farms brand Little Gems Salad Kit, Champagne",
+     "url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/"
+    },
+    {
+     "recall_number": "state-ca-california-snax-raw-sprouted-organic-hummus-and-flavor-variants-12-22-26-58833f",
+     "firm": "California Snax",
+     "product": "Original Raw Sprouted Hummus, Kalamata Olive Hummus, Zattar Hummus, and Cilantro Jalapeno Hummus",
+     "url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/"
+    },
+    {
+     "recall_number": "state-ca-organicgirl-16-ounce-baby-spring-mix-12-19-26-ca9baf",
+     "firm": "organicgirl",
+     "product": "organicgirl brand Baby Spring Mix",
+     "url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/"
+    },
+    {
+     "recall_number": "state-ca-raley-s-fruit-cocktail-in-peach-and-pear-juice-12-18-26-7792dd",
+     "firm": "Raley\u2019s",
+     "product": "Raley\u2019s brand Fruit Cocktail in peach and pear juice from concentrate",
+     "url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/"
+    },
+    {
+     "recall_number": "state-ca-gomacro-voluntarily-select-lots-of-cherries-berries-macrobar-and-breakfast-variety-pack-12-17-2-c534e2",
+     "firm": "GoMacro",
+     "product": "GoMacro Brand Cherries + Berries MacroBar and Breakfast Variety Pack",
+     "url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/"
+    },
+    {
+     "recall_number": "state-ca-hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-due-to-possible-salm-988422",
+     "firm": "Hanscomb & Marra Inc.",
+     "product": "San Francisco Herb Company brand Yellow Dock Root",
+     "url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/"
+    },
+    {
+     "recall_number": "state-ca-zenith-foods-llc-bakreu-dried-goby-12-09-26-b877a6",
+     "firm": "Zenith Foods LLC",
+     "product": "Bakreu brand Dried Goby",
+     "url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/"
+    },
+    {
+     "recall_number": "state-ca-zenith-foods-llc-bakreu-dried-taranka-with-caviar-12-09-26-7ddbf4",
+     "firm": "Zenith Foods LLC",
+     "product": "Bakreu brand Dried Taranka with Caviar",
+     "url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/"
+    },
+    {
+     "recall_number": "state-ca-post-consumer-brands-select-cereal-products-12-07-26-e36945",
+     "firm": "Post Consumer Brands (Post)",
+     "product": "Various brands of cereal",
+     "url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/"
+    },
+    {
+     "recall_number": "state-ca-iyasa-holistics-llc-8oz-organic-neem-leaf-powder-12-05-26-f42942",
+     "firm": "Iyasa Holistics LLC",
+     "product": "Iyasa Holistics brand Organic Neem Leaf Powder",
+     "url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/"
+    },
+    {
+     "recall_number": "state-ca-novacab-s-a-p-i-de-c-v-multiple-suspiros-cakes-products-12-03-26-8bed3e",
+     "firm": "Novacab S.A.P.I. de C.V",
+     "product": "Suspiros Cakes brand cakes",
+     "url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/"
+    },
+    {
+     "recall_number": "state-wa-kleins-naturals-chocolate-lentil-line-fcf32f",
+     "firm": "Kleins Naturals",
+     "product": "Chocolate Lentil Line",
+     "url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls"
+    },
+    {
+     "recall_number": "state-wa-church-brothers-farms-little-gems-salad-kit-6e5a47",
+     "firm": "Church Brothers Farms",
+     "product": "Little Gems Salad Kit",
+     "url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls"
+    },
+    {
+     "recall_number": "state-wa-organicgirl-baby-spring-mix-ff09f9",
+     "firm": "Organicgirl",
+     "product": "baby spring mix",
+     "url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls"
+    },
+    {
+     "recall_number": "state-wa-rize-of-hope-chocolate-bars-898e91",
+     "firm": "South Prime Enterprises",
+     "product": "Rize of Hope chocolate bars",
+     "url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls"
+    },
+    {
+     "recall_number": "state-wa-sanniu-evergreen-biscuits-ba20d4",
+     "firm": "Shanghai San Niu Food Co.",
+     "product": "Sanniu Evergreen Biscuits",
+     "url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls"
+    },
+    {
+     "recall_number": "state-wa-ayyub-natural-organic-apricot-5020b5",
+     "firm": "Delicious Food Distribution Inc.",
+     "product": "Ayyub Natural Organic Apricot with pits",
+     "url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls"
+    },
+    {
+     "recall_number": "state-wa-kind-oats-honey-with-toasted-coconut-granola-789e3f",
+     "firm": "KIND",
+     "product": "Oats & Honey with Toasted Coconut Granola",
+     "url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls"
+    },
+    {
+     "recall_number": "state-wa-augason-farms-vegetable-medley-d9b8f6",
+     "firm": "Blue Chip Group",
+     "product": "Augason Farms Vegetable Medley",
+     "url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls"
+    },
+    {
+     "recall_number": "state-wa-oats-honey-with-toasted-coconut-granola-e2ce63",
+     "firm": "KIND",
+     "product": "Oats & Honey with Toasted Coconut Granola",
+     "url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls"
+    }
+   ],
+   "rejected": [
+    {
+     "url": "https://agriculture.ny.gov/news/milk-marketing-advisory-council-meet-monday-december-14-2026",
+     "title": "Milk Marketing Advisory Council to Meet Monday, December 14, 2026",
+     "why": "not a recall or consumer food warning"
+    },
+    {
+     "url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/#like-a-lion-llc-dba-rawr-chicken-eats-frozen-raw-cat-food-12-22-26-2026-12-22",
+     "title": "Like A Lion LLC dba RAWR \u2013 Chicken Eats Frozen Raw Cat Food 12/22/26",
+     "why": "pet food / animal product"
+    },
+    {
+     "url": "https://portal.ct.gov/dcp/news-releases-from-the-department-of-consumer-protection/2026-news-releases/cash-totals-round-to-nearest-nickel-starting-january-1",
+     "title": "Consumer Protection Advisory: Cash Totals Round to Nearest Nickel Starting January 1",
+     "why": "not a recall or consumer food warning"
+    }
+   ],
+   "deferred": 0,
+   "fetches": 15,
+   "stored_notices": 30
   },
   "include_fsis_pha": false,
   "announcement_stats": {
-   "listed": 33,
+   "listed": 31,
    "food": 29,
    "page_errors": 0,
    "manual_rows": 36,
    "rss_items": 20,
-   "ein_links": 77,
+   "ein_links": 81,
    "extra_announcements": [
     {
      "slug": "robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
+     "via": "fda food-safety rss"
+    },
+    {
+     "slug": "original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens",
+     "via": "fda food-safety rss"
+    },
+    {
+     "slug": "novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-possible-health-risk",
+     "via": "fda food-safety rss"
+    },
+    {
+     "slug": "gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
      "via": "ein presswire copy of fda announcement"
     },
     {
@@ -289,14 +518,11 @@
     {
      "slug": "lehi-valley-trading-company-issues-allergy-alert-undeclared-peanuts-chocolate-covered-raisins",
      "via": "ein presswire copy of fda announcement"
-    },
-    {
-     "slug": "western-mixers-produce-nuts-issues-allergy-alert-undeclared-peanuts-first-street-brand-dark",
-     "via": "ein presswire copy of fda announcement"
     }
    ],
-   "extra_skipped_old": 18,
-   "company_scan_rows": 3
+   "extra_skipped_old": 17,
+   "company_scan_rows": 3,
+   "state_rows": 30
   },
   "announcement_merges": [
    {
@@ -560,6 +786,300 @@
     "how": [
      "fda.gov posted it"
     ]
+   },
+   {
+    "announcement": "state-ca-novacab-s-a-p-i-de-c-v-multiple-suspiros-cakes-products-12-03-26-8bed3e",
+    "source": "COMPANY-NOTICE",
+    "firm": "Novacab S.A.P.I. de C.V",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA:H-0333-2027"
+    ],
+    "how": [
+     "name:0.50"
+    ]
+   },
+   {
+    "announcement": "state-ca-iyasa-holistics-llc-8oz-organic-neem-leaf-powder-12-05-26-f42942",
+    "source": "COMPANY-NOTICE",
+    "firm": "Iyasa Holistics LLC",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA-ANNOUNCEMENT:iyasa-holistics-llc-recalls-8-oz-organic-neem-leaf-powder-lot-no-25247-due-possible-salmonella"
+    ],
+    "how": [
+     "linked federal notice"
+    ]
+   },
+   {
+    "announcement": "state-ca-post-consumer-brands-select-cereal-products-12-07-26-e36945",
+    "source": "COMPANY-NOTICE",
+    "firm": "Post Consumer Brands (Post)",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA:H-0371-2027"
+    ],
+    "how": [
+     "linked federal notice"
+    ]
+   },
+   {
+    "announcement": "state-ca-zenith-foods-llc-bakreu-dried-goby-12-09-26-b877a6",
+    "source": "COMPANY-NOTICE",
+    "firm": "Zenith Foods LLC",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA-ANNOUNCEMENT:zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby"
+    ],
+    "how": [
+     "linked federal notice"
+    ]
+   },
+   {
+    "announcement": "state-ca-zenith-foods-llc-bakreu-dried-taranka-with-caviar-12-09-26-7ddbf4",
+    "source": "COMPANY-NOTICE",
+    "firm": "Zenith Foods LLC",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA-ANNOUNCEMENT:zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar"
+    ],
+    "how": [
+     "linked federal notice"
+    ]
+   },
+   {
+    "announcement": "state-ca-hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-due-to-possible-salm-988422",
+    "source": "COMPANY-NOTICE",
+    "firm": "Hanscomb & Marra Inc.",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA:H-0320-2027"
+    ],
+    "how": [
+     "linked federal notice"
+    ]
+   },
+   {
+    "announcement": "state-ca-gomacro-voluntarily-select-lots-of-cherries-berries-macrobar-and-breakfast-variety-pack-12-17-2-c534e2",
+    "source": "COMPANY-NOTICE",
+    "firm": "GoMacro",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA-ANNOUNCEMENT:gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due"
+    ],
+    "how": [
+     "linked federal notice"
+    ]
+   },
+   {
+    "announcement": "state-wa-augason-farms-vegetable-medley-d9b8f6",
+    "source": "COMPANY-NOTICE",
+    "firm": "Blue Chip Group",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA:H-0316-2027"
+    ],
+    "how": [
+     "linked federal notice"
+    ]
+   },
+   {
+    "announcement": "state-wa-ayyub-natural-organic-apricot-5020b5",
+    "source": "COMPANY-NOTICE",
+    "firm": "Delicious Food Distribution Inc.",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA-ANNOUNCEMENT:delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
+    ],
+    "how": [
+     "linked federal notice"
+    ]
+   },
+   {
+    "announcement": "state-wa-kind-oats-honey-with-toasted-coconut-granola-789e3f",
+    "source": "COMPANY-NOTICE",
+    "firm": "KIND",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA:H-0325-2027"
+    ],
+    "how": [
+     "name:1.00"
+    ]
+   },
+   {
+    "announcement": "state-wa-oats-honey-with-toasted-coconut-granola-e2ce63",
+    "source": "COMPANY-NOTICE",
+    "firm": "KIND",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA:H-0325-2027"
+    ],
+    "how": [
+     "name:1.00"
+    ]
+   },
+   {
+    "announcement": "state-wa-rize-of-hope-chocolate-bars-898e91",
+    "source": "COMPANY-NOTICE",
+    "firm": "South Prime Enterprises",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA:H-0322-2027"
+    ],
+    "how": [
+     "linked federal notice"
+    ]
+   },
+   {
+    "announcement": "state-wa-sanniu-evergreen-biscuits-ba20d4",
+    "source": "COMPANY-NOTICE",
+    "firm": "Shanghai San Niu Food Co.",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA:H-0240-2027"
+    ],
+    "how": [
+     "name:1.00"
+    ]
+   },
+   {
+    "announcement": "state-ca-raley-s-fruit-cocktail-in-peach-and-pear-juice-12-18-26-7792dd",
+    "source": "COMPANY-NOTICE",
+    "firm": "Raley\u2019s",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA-ANNOUNCEMENT:raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk"
+    ],
+    "how": [
+     "linked federal notice"
+    ]
+   },
+   {
+    "announcement": "state-ca-organicgirl-16-ounce-baby-spring-mix-12-19-26-ca9baf",
+    "source": "COMPANY-NOTICE",
+    "firm": "organicgirl",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA-ANNOUNCEMENT:organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk"
+    ],
+    "how": [
+     "linked federal notice"
+    ]
+   },
+   {
+    "announcement": "state-wa-organicgirl-baby-spring-mix-ff09f9",
+    "source": "COMPANY-NOTICE",
+    "firm": "Organicgirl",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA-ANNOUNCEMENT:organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk"
+    ],
+    "how": [
+     "linked federal notice"
+    ]
+   },
+   {
+    "announcement": "state-ca-california-snax-raw-sprouted-organic-hummus-and-flavor-variants-12-22-26-58833f",
+    "source": "COMPANY-NOTICE",
+    "firm": "California Snax",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA-ANNOUNCEMENT:california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor#02"
+    ],
+    "how": [
+     "linked federal notice"
+    ]
+   },
+   {
+    "announcement": "state-ca-church-brothers-farms-little-gems-salad-kit-champagne-12-22-26-e699f9",
+    "source": "COMPANY-NOTICE",
+    "firm": "Church Brothers Farms",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA-ANNOUNCEMENT:church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg"
+    ],
+    "how": [
+     "linked federal notice"
+    ]
+   },
+   {
+    "announcement": "state-ca-abbott-select-therapeutic-nutrition-products-12-23-26-4f2080",
+    "source": "COMPANY-NOTICE",
+    "firm": "Abbott",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA-ANNOUNCEMENT:abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional"
+    ],
+    "how": [
+     "linked federal notice"
+    ]
+   },
+   {
+    "announcement": "state-wa-church-brothers-farms-little-gems-salad-kit-6e5a47",
+    "source": "COMPANY-NOTICE",
+    "firm": "Church Brothers Farms",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA:H-0322-2027"
+    ],
+    "how": [
+     "linked federal notice"
+    ]
+   },
+   {
+    "announcement": "state-wa-kleins-naturals-chocolate-lentil-line-fcf32f",
+    "source": "COMPANY-NOTICE",
+    "firm": "Kleins Naturals",
+    "rows": 1,
+    "merged_rows": 1,
+    "kept_rows": 0,
+    "merged_into": [
+     "FDA-ANNOUNCEMENT:kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils"
+    ],
+    "how": [
+     "linked federal notice"
+    ]
    }
   ],
   "issues": []
@@ -660,7 +1180,46 @@
    "announcement_title": "Robert Giacomini Dairy, Inc. dba Point Reyes Farmstead Cheese Company Voluntarily Recalls Soft-Ripened Cheese Products Because of Listeria Monocytogenes",
    "announcement_products": 1,
    "product_type": "Food & Beverages Cheese/Cheese Product Foodborne Illness",
-   "fda_announcement_via": "ein presswire copy of fda announcement",
+   "fda_announcement_via": "fda food-safety rss",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "source": "COMPANY-NOTICE",
+   "recall_number": "state-ca-script-llc-script-botanicals-x-maui-labs-paradise-blend-uncaria-tomentosa-chewable-tablets-12-3-0998e3",
+   "firm": "Script LLC",
+   "product_description": "Paradise Blend Chewable Tablets",
+   "brand": null,
+   "upcs": [],
+   "upcs_raw": [],
+   "code_info": "Recall Date: 12/30/26 Recall Reason: Products may contain dihydro-7-hydroxymitragynine (MGM-15) and mitragynine. MGM-15 Product Description: Paradise Blend Chewable Tablets Recalling Firm: Script LLC of Huntington Beach, CA Distribution: Nationwide including California and included online sales Affected Dates: Distributed before October 1, 2026 Product Identification: Paradise Blend Chewable Tablets Flavor & Size/Packaging: All count sizes in 100 mg Berry Punch, Peach Sherbet, and Sweet Citrus All count sizes in 100 mg and 250 mg Sour Apple, Blue Sour Razz, Bomb Pop, Wavy Watermelon, and Berry Blitz Resources: Questions about this recall may be directed to Paige Allen at 1-(714)-880-4336 or Paige@caliextrax.com Mon - Fri, 9am - 4pm Pacific Time",
+   "lots": [],
+   "best_by_ranges": [],
+   "distribution_states": [
+    "CA"
+   ],
+   "nationwide": true,
+   "distribution_raw": "Nationwide including California and included online sales",
+   "classification": null,
+   "class_pending": true,
+   "reason": "Products may contain dihydro-7-hydroxymitragynine (MGM-15) and mitragynine. MGM-15",
+   "recall_date": "2026-12-30",
+   "report_date": "2026-12-30",
+   "status": "Announced",
+   "notice_type": "recall",
+   "action": "Do not eat/use. Check the official notice and follow its instructions.",
+   "source_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "announcement_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "event_id": null,
+   "announcement_title": "Script LLC \u2013 Script Botanicals x Maui Labs Paradise Blend Uncaria Tomentosa Chewable Tablets 12/30/26",
+   "announcement_products": 1,
+   "manual_entry": false,
+   "scan_entry": true,
+   "found_via": "state agency listing",
+   "company_statement_fetch": "direct",
+   "expires_after_days": 60,
+   "notice_via": "CA Department of Public Health",
+   "state_agency_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
    "first_seen": "2026-12-31",
    "last_seen": "2026-12-31"
   },
@@ -696,7 +1255,61 @@
    "announcement_title": "The Original Sandwich King Issues a Voluntary Recall Due to Undeclared Sesame and Egg Allergens",
    "announcement_products": 1,
    "product_type": "Food & Beverages Allergens",
+   "fda_announcement_via": "fda food-safety rss",
    "first_seen": "2026-12-30",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "source": "COMPANY-NOTICE",
+   "recall_number": "state-ny-blue-water-issues-alert-uneviscerated-sea-king-dry-suri-cut-small-head-hairtail",
+   "firm": "Blue Water USA Inc.",
+   "product_description": "SEA KING DRY SURI CUT (SMALL HEAD HAIRTAIL) (200g)",
+   "brand": "Sea King",
+   "upcs": [
+    "8885009015185"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "888 5009 015185",
+     "normalized": "8885009015185",
+     "check_digit_valid": true,
+     "labeled": true
+    }
+   ],
+   "code_info": "Blue Water USA Inc. of Maspeth, NY, is recalling its 200g packages of \u201cSEA KING DRY SURI CUT (SMALL HEAD HAIRTAIL )\u201d because the product was found to be uneviscerated. The recalled \u201cSEA KING DRY SURI CUT (SMALL HEAD HAIRTAIL)\u201d was distributed nationwide in retail stores. The product comes in a 200 g, clear plastic package marked with March 2026 \u2013 February 2028 date, stamped in the middle. The product UPC code is 888 5009 015185. The recall was initiated after routine sampling by New York State Department of Agriculture & Markets Food Inspectors and subsequent analysis by Food Laboratory staff revealed the product was not properly eviscerated prior to processing. The sale of uneviscerated fish is prohibited under New York State Department of Agriculture & Markets regulations because of Clostridium Botulinum spores are more likely to be concentrated in the viscera than any other portion of the fish. Uneviscerated fish have been link to outbreaks of botulism poisoning. Symptoms of botulism includes dizziness, blurred or double vision and trouble with speaking or swallowing. Difficulty in breathing, weakness of other muscles, abdominal distension, and constipation may also be common symptoms. People experiencing these problems should seek immediate medical attention. No illness have been reported to date in connection with this problem. Consumer who have purchased the 200g packages of \u201cSEA KING DRY SURI CUT (SMALL HEAD HAIRTAIL )\u201d are urged to return them to the place of purchase for a full refund. Consumers with questions may contact the company at 718- 894-0071.",
+   "lots": [],
+   "best_by_ranges": [
+    {
+     "start": "2026-03",
+     "end": "2028-02",
+     "raw": "March 2026 \u2013 February 2028",
+     "kind": "printed date"
+    }
+   ],
+   "distribution_states": [],
+   "nationwide": true,
+   "distribution_raw": "distributed nationwide in retail stores.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "the product was found to be uneviscerated",
+   "recall_date": "2026-12-29",
+   "report_date": "2026-12-29",
+   "status": "Announced",
+   "notice_type": "safety_alert",
+   "action": "Consumer who have purchased the 200g packages of \u201cSEA KING DRY SURI CUT (SMALL HEAD HAIRTAIL )\u201d are urged to return them to the place of purchase for a full refund.",
+   "source_url": "https://agriculture.ny.gov/news/blue-water-issues-alert-uneviscerated-sea-king-dry-suri-cut-small-head-hairtail",
+   "announcement_url": "https://agriculture.ny.gov/news/blue-water-issues-alert-uneviscerated-sea-king-dry-suri-cut-small-head-hairtail",
+   "event_id": null,
+   "announcement_title": "BLUE WATER ISSUES ALERT ON UNEVISCERATED \u201cSEA KING DRY SURI CUT (SMALL HEAD HAIRTAIL)\u201d",
+   "announcement_products": 1,
+   "manual_entry": false,
+   "scan_entry": true,
+   "found_via": "state agency listing",
+   "company_statement_fetch": "direct",
+   "expires_after_days": 60,
+   "notice_via": "NY Agriculture & Markets",
+   "state_agency_url": "https://agriculture.ny.gov/news/blue-water-issues-alert-uneviscerated-sea-king-dry-suri-cut-small-head-hairtail",
+   "first_seen": "2026-12-31",
    "last_seen": "2026-12-31"
   },
   {
@@ -816,6 +1429,131 @@
    "last_seen": "2026-12-31"
   },
   {
+   "source": "COMPANY-NOTICE",
+   "recall_number": "state-ca-chapo-extrax-various-flavors-of-blend-indoblend-chewable-tablets-12-24-26-33e281",
+   "firm": "Chapo Extrax",
+   "product_description": "Blend Indoblend\u2122 Chewable Tablets",
+   "brand": null,
+   "upcs": [],
+   "upcs_raw": [],
+   "code_info": "Recall Date: 12/24/26 Recall Reason: The products may contain 7-hydroxymitragynine (7-OH), dihydro-7-hydroxymitragynine (MGM-15), mitragynine pseudoindoxyl (MGPI), and mitragynine Product Description: Blend Indoblend\u2122 Chewable Tablets Recalling Firm: Chapo Extrax of Los Angeles, CA Distribution: Nationwide including California and included online sales Affected Dates: Before Oct 1, 2026 (any date if no batch code) Product Identification: Blend Indoblend\u2122 Chewable Tablets, various flavors Flavors: Blue Razz, Peach, Berry, Watermelon, Strawberry, Green Apple, and Lemon Lime Size/Packaging: All count sizes in 100mg and 250mg Lot Code: No batch code, or any batch code if distributed before Oct 1, 2026 Resources: For questions, please contact Joao Santos at 949-302-6757 or info@blendproducts.co , Monday through Friday, 9 a.m. to 4 p.m. Pacific Time",
+   "lots": [],
+   "best_by_ranges": [],
+   "distribution_states": [
+    "CA"
+   ],
+   "nationwide": true,
+   "distribution_raw": "Nationwide including California and included online sales",
+   "classification": null,
+   "class_pending": true,
+   "reason": "The products may contain 7-hydroxymitragynine (7-OH), dihydro-7-hydroxymitragynine (MGM-15), mitragynine pseudoindoxyl (MGPI), and mitragynine",
+   "recall_date": "2026-12-24",
+   "report_date": "2026-12-24",
+   "status": "Announced",
+   "notice_type": "recall",
+   "action": "Do not eat/use. Check the official notice and follow its instructions.",
+   "source_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "announcement_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "event_id": null,
+   "announcement_title": "Chapo Extrax \u2013 Various Flavors of Blend Indoblend\u2122 Chewable Tablets 12/24/26",
+   "announcement_products": 1,
+   "manual_entry": false,
+   "scan_entry": true,
+   "found_via": "state agency listing",
+   "company_statement_fetch": "direct",
+   "expires_after_days": 60,
+   "notice_via": "CA Department of Public Health",
+   "state_agency_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "source": "COMPANY-NOTICE",
+   "recall_number": "state-ct-wholesalekakesrecall",
+   "firm": "Wholesale Kakes",
+   "product_description": "individually wrapped chocolate chip cookies and brownies",
+   "brand": null,
+   "upcs": [],
+   "upcs_raw": [],
+   "code_info": "HARTFORD \u2014 The Connecticut Department of Consumer Protection\u2019s Food and Standards Division (DCP) is warning the public that individually wrapped chocolate chip cookies and brownies from Wholesale Kakes of Wallingford contain undeclared wheat, milk and soy. The wholesale box is identified under the \u201cKrafty Kakes Inc.\u201d of Wallingford label. Customers who have an allergy or severe sensitivity to these allergens are vulnerable to serious or life-threatening allergic reactions if affected products are consumed. Products included in the recall are: Chocolate Chip Cookies Brownies The recalled products were distributed throughout Connecticut, Vermont, Rhode Island and Massachusetts through the distributor Ferraro Foods of Cheshire (Napoli) to the following locations: WEST BRATTLEBORO PIZZA VERMONT INN PIZZA VERMONT INN PIZZA VERMONT INN PIZZA NARDELLI'S CROMWELL NARDELLI'S CROMWELL ILLIANO'S ( WATERFORD ) NARDELLI'S EAST HARTFORD NARDELLI'S MERIDEN NARDELLI'S MIDDLETOWN NARDELLI'S NAUGATUCK NARDELLI'S NAUGATUCK NARDELLI'S SOUTHBURY NARDELLI'S WATERTOWN AVE PIEZONI'S PIZZA FALL RVR PIEZONI'S PIZZA PAWTUCKET PIEZONI'S PIZZA RAYNHAM PIEZONI'S PIZZA RAYNHAM PIEZONI'S PIZZA STOUGHTON PIEZONI'S PIZZA WARREN PIEZONI'S PIZZA WARREN SORRENTO IMPORTING No illnesses have been reported to date. Anyone with questions about the recall request may contact Wholesale Kakes at 203-284-0299. Consumers who would like to file a complaint with the Department of Consumer Protection can email DCP.FoodandStandards@ct.gov .",
+   "lots": [],
+   "best_by_ranges": [],
+   "distribution_states": [
+    "CT",
+    "MA",
+    "RI",
+    "VT"
+   ],
+   "nationwide": false,
+   "distribution_raw": "distributed throughout Connecticut, Vermont, Rhode Island and Massachusetts through the distributor Ferraro Foods of Cheshire (Napoli) to the following locations: WEST BRATTLEBORO PIZZA VERMONT INN PIZZA VERMONT INN PIZZA VERMONT INN PIZZA NARDELLI'S CROMWELL NARDELLI'S CROMWELL ILLIANO'S ( WATERFORD ) NARDELLI'S EAST HARTFORD NARDELLI'S MERIDEN NARDELLI'S MIDDLETOWN NARDELLI'S NAUGATUCK NARDELLI'S NAUGATUCK NARDELLI'S SOUTHBURY NARDELLI'S WATERTOWN AVE PIEZONI'S PIZZA FALL RVR PIEZONI'S PIZZA PAWTUCKET PIEZONI'S PIZZA RAYNHAM PIEZONI'S PIZZA RAYNHAM PIEZONI'S PIZZA STOUGHTON PIEZONI'S PIZZA WARREN PIEZONI'S PIZZA WARREN SORRENTO IMPORTING No illnesses have been reported to date.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "contain undeclared wheat, milk and soy",
+   "recall_date": "2026-12-24",
+   "report_date": "2026-12-24",
+   "status": "Announced",
+   "notice_type": "recall",
+   "action": "Do not eat/use. Check the official notice and follow its instructions.",
+   "source_url": "https://portal.ct.gov/dcp/news-releases-from-the-department-of-consumer-protection/2026-news-releases/wholesalekakesrecall",
+   "announcement_url": "https://portal.ct.gov/dcp/news-releases-from-the-department-of-consumer-protection/2026-news-releases/wholesalekakesrecall",
+   "event_id": null,
+   "announcement_title": "Recall Notice: Consumer Protection Requests Recall of Wholesale Kakes Cookies and Brownies Containing Undeclared Wheat, Milk and Soy allergens",
+   "announcement_products": 1,
+   "manual_entry": false,
+   "scan_entry": true,
+   "found_via": "state agency listing",
+   "company_statement_fetch": "direct",
+   "expires_after_days": 60,
+   "notice_via": "CT Department of Consumer Protection",
+   "state_agency_url": "https://portal.ct.gov/dcp/news-releases-from-the-department-of-consumer-protection/2026-news-releases/wholesalekakesrecall",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "source": "COMPANY-NOTICE",
+   "recall_number": "state-wa-cowlitz-hill-guernseys-raw-milk-6c80e5",
+   "firm": "Cowlitz Hill Guernseys",
+   "product_description": "raw whole milk",
+   "brand": null,
+   "upcs": [],
+   "upcs_raw": [],
+   "code_info": "Cowlitz Hill Guernseys of Salkum, Washington recalling raw whole milk with use by dates of 12/18/26 through 1/4/27 because it may be contaminated with bacteria . FOR IMMEDIATE RELEASE 12-23-26 Cowlitz Hill Guernseys LLC 208 Fuller Rd 360 520 2510 COWLITZ HILL GUERNSEYS LLC COMPLETED RECALL ACTIONS FOR RAW MILK BECAUSE OF POSSIBLE HEALTH RISK 12/23/2026 Cowlitz Hill Guernseys LLC of Salkum WA, has completed the actions as required by WSDA to resume Retail Raw Milk operations. Consumers who have purchased Cowlitz Hill Guernseys raw milk with expiration dates 12/18/2026 through 1/4/2027. Customers are urged not to drink the milk during this timeframe and return it to the place of purchase for a full refund. Products after 1/5/2027are available for use. Consumers with questions may contact the company at 360 520 2510 anytime. Retail raw milk is legal to sell and buy in Washington, but there are serious potential health risks. Consumers should read the warning label on the retail raw milk container carefully and ask their retailer to verify the milk was produced and processed by a WSDA-licensed operation. Cowlitz Hill Registered Guernsey\u2019s Grade A Raw Milk **Product Best used by date on lid This product is perishable and does require continuous refrigeration @40 F. \u201cThis product has not been pasteurized and may contain harmful bacteria. Pregnant women, children, the elderly and persons with lowered resistance to disease have the highest risk of harm from use of this product.\u201d One (1) US Gallon /3 .78 Liters Thank You for choosing\u2026. Cowlitz Hill Golden Guernsey Milk Our milk is not certified organic but is super natural and pasture based. No hormones, antibiotics are used in our production. Cowlitz Hill Guernsey\u2019s LLC 208 Fuller Rd. Salkum, WA. 98582 Or Call: Bill Morris at 360 520 2510",
+   "lots": [],
+   "best_by_ranges": [
+    {
+     "start": "2026-12-18",
+     "end": "2027-01-04",
+     "raw": "12/18/26 through 1/4/27",
+     "kind": "use by"
+    }
+   ],
+   "distribution_states": [],
+   "nationwide": false,
+   "distribution_raw": "",
+   "classification": null,
+   "class_pending": true,
+   "reason": "it may be contaminated with bacteria",
+   "recall_date": "2026-12-24",
+   "report_date": "2026-12-24",
+   "status": "Announced",
+   "notice_type": "recall",
+   "action": "Customers are urged not to drink the milk during this timeframe and return it to the place of purchase for a full refund.",
+   "source_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "announcement_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "event_id": null,
+   "announcement_title": "Cowlitz Hill Guernseys Raw Milk",
+   "announcement_products": 1,
+   "manual_entry": false,
+   "scan_entry": true,
+   "found_via": "state agency listing",
+   "company_statement_fetch": "direct",
+   "expires_after_days": 60,
+   "notice_via": "WA Department of Health",
+   "state_agency_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
    "source": "FDA-ANNOUNCEMENT",
    "recall_number": "abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
    "firm": "Abbott",
@@ -843,7 +1581,58 @@
    "announcement_title": "Abbott Voluntarily Recalls Select Therapeutic Nutrition Products Sold Predominantly in Institutional Settings Due to the Potential of Spoilage; Mass-Market Retail Product is Not Impacted",
    "announcement_products": 1,
    "product_type": "Food & Beverages",
+   "company_notice_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "state_agency_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "notice_via": "CA Department of Public Health",
    "first_seen": "2026-12-26",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "source": "COMPANY-NOTICE",
+   "recall_number": "state-ny-z2k-inc-issues-alert-uneviscerated-fresh-dry-fish-calbasu-calbasu-fish-dry-ghoinnya",
+   "firm": "Z2K Inc.",
+   "product_description": "FRESH DRY FISH CALBASU-CALBASU/ FISH DRY GHOINNYA (11-lb)",
+   "brand": null,
+   "upcs": [],
+   "upcs_raw": [],
+   "code_info": "Z2K Inc. of 182-20 Liberty Ave., Saint Albans, NY - 11412, is recalling its 11-lb packages of \u201cFRESH DRY FISH CALBASU-CALBASU/ FISH DRY GHOINNYA\u201d because the product was found to be uneviscerated. The recalled \u201cFRESH DRY FISH CALBASU-CALBASU/ FISH DRY GHOINNYA\u201d were distributed in retail stores of New York. The product comes in a 0.06 -lb, clear plastic package with a outer brown box of total 11 lb marked with lot # FIS-076161 on the top and with an expiration date of 11/05/2027 stamped on the side. The recall was initiated after routine sampling by New York State Department of Agriculture and Markets Food Inspectors and subsequent analysis by Food Laboratory staff revealed the product was not properly eviscerated prior to processing. The sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium botulinum spores are more likely to be concentrated in the viscera than any other portion of the fish. Uneviscerated fish have been linked to outbreaks of botulism poisoning. Symptoms of botulism include dizziness, blurred or double vision and trouble with speaking or swallowing. Difficulty inbreathing, weakness of other muscles, abdominal distension, and constipation may also be common symptoms. People experiencing these problems should seek immediate medical attention. No illnesses have been reported to date in connection with this problem. Consumers who have purchased 11-lb packages of \u201cFRESH DRY FISH CALBASU-CALBASU/ FISH DRY GHOINNYA\u201d are urged to return them to the place of purchase for a full refund. Consumers with questions may contact the company at 1-917-387-9224.",
+   "lots": [
+    "FIS-076161"
+   ],
+   "best_by_ranges": [
+    {
+     "start": "2027-11-05",
+     "end": "2027-11-05",
+     "raw": "11/05/2027",
+     "kind": "expiration date"
+    }
+   ],
+   "distribution_states": [
+    "NY"
+   ],
+   "nationwide": false,
+   "distribution_raw": "distributed in retail stores of New York.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "the product was found to be uneviscerated",
+   "recall_date": "2026-12-23",
+   "report_date": "2026-12-23",
+   "status": "Announced",
+   "notice_type": "safety_alert",
+   "action": "Consumers who have purchased 11-lb packages of \u201cFRESH DRY FISH CALBASU-CALBASU/ FISH DRY GHOINNYA\u201d are urged to return them to the place of purchase for a full refund.",
+   "source_url": "https://agriculture.ny.gov/news/z2k-inc-issues-alert-uneviscerated-fresh-dry-fish-calbasu-calbasu-fish-dry-ghoinnya",
+   "announcement_url": "https://agriculture.ny.gov/news/z2k-inc-issues-alert-uneviscerated-fresh-dry-fish-calbasu-calbasu-fish-dry-ghoinnya",
+   "event_id": null,
+   "announcement_title": "Z2K Inc. Issues Alert on Uneviscerated \"FRESH DRY FISH CALBASU-CALBASU/ FISH DRY GHOINNYA\"",
+   "announcement_products": 1,
+   "manual_entry": false,
+   "scan_entry": true,
+   "found_via": "state agency listing",
+   "company_statement_fetch": "direct",
+   "expires_after_days": 60,
+   "notice_via": "NY Agriculture & Markets",
+   "state_agency_url": "https://agriculture.ny.gov/news/z2k-inc-issues-alert-uneviscerated-fresh-dry-fish-calbasu-calbasu-fish-dry-ghoinnya",
+   "first_seen": "2026-12-31",
    "last_seen": "2026-12-31"
   },
   {
@@ -943,6 +1732,9 @@
    "announcement_products": 3,
    "product_group": "Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
    "product_type": "Food & Beverages Allergens",
+   "company_notice_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "state_agency_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "notice_via": "CA Department of Public Health",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-31"
   },
@@ -1041,6 +1833,9 @@
    "announcement_title": "Church Brothers Farms Recalls Limited Quantity of Little Gems Salad Kit, Champagne Due to Undeclared Egg",
    "announcement_products": 1,
    "product_type": "Food & Beverages Allergens",
+   "company_notice_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "state_agency_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "notice_via": "CA Department of Public Health",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-31"
   },
@@ -1187,6 +1982,9 @@
    "announcement_title": "Klein\u2019s Naturals Issues Allergy Alert on Traces of Milk Allergen in Non-Dairy Chocolate Lentils",
    "announcement_products": 1,
    "product_type": "Food & Beverages Allergens",
+   "company_notice_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "state_agency_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "notice_via": "WA Department of Health",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-31"
   },
@@ -1244,6 +2042,8 @@
    "announcement_products": 1,
    "product_type": "Food & Beverages",
    "company_notice_url": "https://www.prnewswire.com/news-releases/organicgirl-recalls-limited-quantity-of-16-ounce-baby-spring-mix-due-to-possible-health-risk-302972254.html",
+   "state_agency_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "notice_via": "CA Department of Public Health",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-31"
   },
@@ -1296,6 +2096,9 @@
    "announcement_title": "Raley\u2019s Voluntarily Recalls Raley\u2019s Fruit Cocktail in Peach and Pear Juice Because of Possible Health Risk",
    "announcement_products": 1,
    "product_type": "Food & Beverages",
+   "company_notice_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "state_agency_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "notice_via": "CA Department of Public Health",
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-31"
   },
@@ -1397,6 +2200,8 @@
    "announcement_products": 1,
    "product_type": "Food & Beverages",
    "company_notice_url": "https://www.prnewswire.com/news-releases/gomacro-voluntarily-recalls-select-lots-of-cherries--berries-macrobar-and-breakfast-variety-pack-due-to-potential-health-risk-from-cherry-pits-and-fragments-302971309.html",
+   "state_agency_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "notice_via": "CA Department of Public Health",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-31"
   },
@@ -4321,6 +5126,52 @@
    "last_seen": "2026-12-31"
   },
   {
+   "source": "COMPANY-NOTICE",
+   "recall_number": "state-wa-true-north-creamery-dcfe59",
+   "firm": "True North Creamery",
+   "product_description": "raw whole milk",
+   "brand": null,
+   "upcs": [],
+   "upcs_raw": [],
+   "code_info": "True North Creamery of Northport, Washington is recalling raw whole milk because it may be contaminated with E. coli. FOR IMMEDIATE RELEASE 12/14/2026 TRUE NORTH CREAMERY LLC 3339 Hwy 25 N Lot 76 NORTHPORT WA 99157 509-675-6846 TRUE NORTH CREAMERY LLC VOLUNTARILY RECALLS WHOLE RETAIL RAW MILK BECAUSE OF POSSIBLE HEALTH RISK 12/14/2026\u2014TRUE NORTH CREAMERY of NORTHPORT WA is voluntarily recalling retail raw whole milk because it may be contaminated with Escherichia coli bacteria (E. coli) that can cause serious illness. Shiga toxin-producing E. coli infections may cause severe diarrhea, stomach cramps and bloody stool. Symptoms generally appear three to four days after exposure, but can take as long as nine days to appear. In some cases, the infection causes hemolytic uremic syndrome (HUS), a serious disease in which red blood cells are destroyed resulting in kidney failure. Infants, children, pregnant women, the elderly and those with compromised immune systems are especially at risk. Anyone experiencing these symptoms should immediately contact a health care provider. At this time, there are no known illnesses associated with the recalled product. The recall was initiated after routine sampling conducted by the Washington State Department of Agriculture (WSDA) revealed the presence of toxin-producing E. coli in retail raw whole milk 12/07/2026. TRUE NORTH CREAMERY and WSDA continue to work jointly to address the source of the problem. TRUE NORTH CREAMERY retail raw whole milk displaying Best By dates of 12/15 through 12/18 has been recalled. The recalled product was bottled in half-gallon & quart containers and was sold to customers in Eastern Washington, including retail stores. Consumers who have purchased TRUE NORTH CREAMERY retail raw whole milk with Best By dates of 12/15 through 12/18 are urged not to drink the product and return it to the place of purchase for a full refund. Consumers with questions may contact the company at 509-675-6846 between the hours of 8AM and 5PM Pacific Standard Time (PST). Retail raw milk is legal to sell and buy in Washington State, but the potential health risks are serious. Consumers should read the warning label on the retail raw milk container carefully and ask their retailer to verify the milk was produced and processed by a WSDA-licensed operation.",
+   "lots": [],
+   "best_by_ranges": [
+    {
+     "start": "2026-12-15",
+     "end": "2026-12-18",
+     "raw": "12/15 through 12/18",
+     "kind": "best by"
+    }
+   ],
+   "distribution_states": [
+    "WA"
+   ],
+   "nationwide": false,
+   "distribution_raw": "sold to customers in Eastern Washington, including retail stores.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "it may be contaminated with E. coli",
+   "recall_date": "2026-12-14",
+   "report_date": "2026-12-14",
+   "status": "Announced",
+   "notice_type": "recall",
+   "action": "Consumers who have purchased TRUE NORTH CREAMERY retail raw whole milk with Best By dates of 12/15 through 12/18 are urged not to drink the product and return it to the place of purchase for a full refund.",
+   "source_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "announcement_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "event_id": null,
+   "announcement_title": "True North Creamery",
+   "announcement_products": 1,
+   "manual_entry": false,
+   "scan_entry": true,
+   "found_via": "state agency listing",
+   "company_statement_fetch": "direct",
+   "expires_after_days": 60,
+   "notice_via": "WA Department of Health",
+   "state_agency_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
    "source": "FDA",
    "recall_number": "H-0329-2027",
    "firm": "PANOS brands LLC",
@@ -4605,37 +5456,6 @@
   },
   {
    "source": "FDA-ANNOUNCEMENT",
-   "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "firm": "Zenith Foods LLC",
-   "product_description": "Bakreu Dried Goby 250g",
-   "brand": "Bakreu",
-   "upcs": [],
-   "upcs_raw": [],
-   "code_info": "Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of \u201cBAKREU Dried Goby\u201d because the product was found to be improperly eviscerated.\nThe recalled \u201cBAKREU Dried Goby\u201d was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a production date of 06/19/2026.\nThe recall was initiated after routine sampling by New York State Department of Agriculture and Markets Food Inspectors and subsequent analysis by the Department\u2019s Food Laboratory revealed that the product was not properly eviscerated prior to processing.\nThe sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium botulinum spores are more likely to be concentrated in the viscera than any other portion of the fish. Uneviscerated fish have been linked to outbreaks of botulism poisoning. Symptoms of botulism include dizziness, blurred or double vision and trouble with speaking or swallowing. Other symptoms may include difficulty breathing, muscle weakness, abdominal swelling and constipation. Seek immediate medical attention if you experience any of these symptoms.\nNo illnesses have been reported to date in connection with this problem.\nConsumers who have purchased the recalled 250 g packages of \u201cBAKREU Dried Goby\u201d should not consume the product and are urged to return it to the place of purchase for a full refund. Consumers with questions may contact the company at 718-682-3125.",
-   "lots": [],
-   "best_by_ranges": [],
-   "distribution_states": [],
-   "nationwide": true,
-   "distribution_raw": "The recalled \u201cBAKREU Dried Goby\u201d was distributed nationwide in retail stores.",
-   "classification": null,
-   "class_pending": true,
-   "reason": "The product was found to be improperly eviscerated.",
-   "recall_date": "2026-12-09",
-   "report_date": "2026-12-11",
-   "status": "Announced",
-   "notice_type": "safety_alert",
-   "action": "Do not eat/use. Return to the place of purchase per the official notice.",
-   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
-   "event_id": null,
-   "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Goby\u201d",
-   "announcement_products": 1,
-   "product_type": "Food & Beverages Foodborne Illness",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-31"
-  },
-  {
-   "source": "FDA-ANNOUNCEMENT",
    "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
    "firm": "Zenith Foods LLC",
    "product_description": "Bakreu Dried Taranka with Caviar 1.13lb.",
@@ -4662,6 +5482,43 @@
    "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Taranka with Caviar\u201d",
    "announcement_products": 1,
    "product_type": "Food & Beverages Foodborne Illness",
+   "company_notice_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "state_agency_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "notice_via": "CA Department of Public Health",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "source": "FDA-ANNOUNCEMENT",
+   "recall_number": "zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "firm": "Zenith Foods LLC",
+   "product_description": "Bakreu Dried Goby 250g",
+   "brand": "Bakreu",
+   "upcs": [],
+   "upcs_raw": [],
+   "code_info": "Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of \u201cBAKREU Dried Goby\u201d because the product was found to be improperly eviscerated.\nThe recalled \u201cBAKREU Dried Goby\u201d was distributed nationwide in retail stores. The product comes in a 250 g plastic package marked with a production date of 06/19/2026.\nThe recall was initiated after routine sampling by New York State Department of Agriculture and Markets Food Inspectors and subsequent analysis by the Department\u2019s Food Laboratory revealed that the product was not properly eviscerated prior to processing.\nThe sale of uneviscerated fish is prohibited under New York State Agriculture and Markets regulations because Clostridium botulinum spores are more likely to be concentrated in the viscera than any other portion of the fish. Uneviscerated fish have been linked to outbreaks of botulism poisoning. Symptoms of botulism include dizziness, blurred or double vision and trouble with speaking or swallowing. Other symptoms may include difficulty breathing, muscle weakness, abdominal swelling and constipation. Seek immediate medical attention if you experience any of these symptoms.\nNo illnesses have been reported to date in connection with this problem.\nConsumers who have purchased the recalled 250 g packages of \u201cBAKREU Dried Goby\u201d should not consume the product and are urged to return it to the place of purchase for a full refund. Consumers with questions may contact the company at 718-682-3125.",
+   "lots": [],
+   "best_by_ranges": [],
+   "distribution_states": [],
+   "nationwide": true,
+   "distribution_raw": "The recalled \u201cBAKREU Dried Goby\u201d was distributed nationwide in retail stores.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "The product was found to be improperly eviscerated.",
+   "recall_date": "2026-12-09",
+   "report_date": "2026-12-11",
+   "status": "Announced",
+   "notice_type": "safety_alert",
+   "action": "Do not eat/use. Return to the place of purchase per the official notice.",
+   "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "event_id": null,
+   "announcement_title": "Zenith Foods LLC Issues Alert on Uneviscerated \u201cBAKREU Dried Goby\u201d",
+   "announcement_products": 1,
+   "product_type": "Food & Beverages Foodborne Illness",
+   "company_notice_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "state_agency_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "notice_via": "CA Department of Public Health",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-31"
   },
@@ -5319,6 +6176,9 @@
    "announcement_title": "Iyasa Holistics LLC Recalls 8 oz Organic Neem Leaf Powder (Lot No. 25247) Due to Possible Salmonella Health Risk",
    "announcement_products": 1,
    "product_type": "Food & Beverages Foodborne Illness",
+   "company_notice_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "state_agency_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "notice_via": "CA Department of Public Health",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-31"
   },
@@ -5419,6 +6279,9 @@
    "classification_date": "2026-12-29",
    "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
    "announcement_source": "FDA-ANNOUNCEMENT",
+   "company_notice_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "state_agency_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "notice_via": "CA Department of Public Health",
    "first_seen": "2026-12-30",
    "last_seen": "2026-12-31"
   },
@@ -5664,6 +6527,53 @@
    "last_seen": "2026-12-31"
   },
   {
+   "source": "COMPANY-NOTICE",
+   "recall_number": "state-ny-consumer-alert-improperly-pasteurized-chevre-goat-cheese",
+   "firm": "Go Goats Milk",
+   "product_description": "Chevre goat cheese",
+   "brand": "Go Goats Milk",
+   "upcs": [],
+   "upcs_raw": [],
+   "code_info": "The New York State Department of Agriculture and Markets today alerted consumers that Chevre goat cheese, produced by Lisa Ross, doing business as Go Goats Milk., plant #36-1264, located in Middletown, NY, is being recalled due to improper pasteurization. Proper pasteurization heats milk to effectively eliminate all pathogenic bacteria, such as Listeria and Salmonella . To date, no illnesses have been reported to the Department in connection with this product. The recalled goat cheese was sold directly from the Go Goats Milk farm store located in Middletown, New York. The affected product was packaged in four-ounce plastic tubs with a code date of 12/10 as seen in the images below. Routine inspection conducted by the New York State Department of Agriculture and Markets revealed that this lot of products had been improperly pasteurized. Consumers with questions about this product should contact Lisa Ross at 845-386-9059.",
+   "lots": [],
+   "best_by_ranges": [
+    {
+     "start": "2026-12-10",
+     "end": "2026-12-10",
+     "raw": "code date of 12/10",
+     "kind": "code date",
+     "note": "year not printed; inferred"
+    }
+   ],
+   "distribution_states": [
+    "NY"
+   ],
+   "nationwide": false,
+   "distribution_raw": "sold directly from the Go Goats Milk farm store located in Middletown, New York.",
+   "classification": null,
+   "class_pending": true,
+   "reason": "improper pasteurization",
+   "recall_date": "2026-12-04",
+   "report_date": "2026-12-04",
+   "status": "Announced",
+   "notice_type": "safety_alert",
+   "action": "Do not eat/use. Check the official notice and follow its instructions.",
+   "source_url": "https://agriculture.ny.gov/news/consumer-alert-improperly-pasteurized-chevre-goat-cheese",
+   "announcement_url": "https://agriculture.ny.gov/news/consumer-alert-improperly-pasteurized-chevre-goat-cheese",
+   "event_id": null,
+   "announcement_title": "CONSUMER ALERT: Improperly Pasteurized Chevre Goat Cheese",
+   "announcement_products": 1,
+   "manual_entry": false,
+   "scan_entry": true,
+   "found_via": "state agency listing",
+   "company_statement_fetch": "direct",
+   "expires_after_days": 60,
+   "notice_via": "NY Agriculture & Markets",
+   "state_agency_url": "https://agriculture.ny.gov/news/consumer-alert-improperly-pasteurized-chevre-goat-cheese",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
    "source": "FDA",
    "recall_number": "H-0321-2027",
    "firm": "CLARKSON SOY PRODUCTS",
@@ -5765,7 +6675,49 @@
    "classification_date": "2026-12-16",
    "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
    "announcement_source": "FDA-ANNOUNCEMENT",
+   "company_notice_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "state_agency_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "notice_via": "WA Department of Health",
    "first_seen": "2026-12-23",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "source": "COMPANY-NOTICE",
+   "recall_number": "state-ca-delightful-foods-affected-golden-crust-dessert-pies-12-01-2026-631506",
+   "firm": "Delightful Foods",
+   "product_description": "\"Golden Crust\" dessert pies",
+   "brand": null,
+   "upcs": [],
+   "upcs_raw": [],
+   "code_info": "Recall Date: 12/01/26 Product Description: \"Golden Crust\" dessert pies Recalling Firm: Delightful Foods-Oakland, CA Recall Reason: Undeclared wheat, milk, and/or sulfites Recall Class: N/A Product Identification: \"Golden Crust\" dessert pies Size/Packaging: 4.5 inch personal and 8-inch large containers Flavors: Apple, Peach, Blueberry, Three Berry, Strawberry Rhubarb, Mango, Mince Fruit, Sweet Potato, Pumpkin, Bean Pie, Pecan, Banana Cream, Chocolate Cream, Chocolate Pecan Cream, Coconut Cream, Key Lime, Blueberry Cheese, Lemon Cheese, Mango Cheese, and Strawberry Cheese Distribution: California-Includes farmers markets and events Affected dates: Distributed between August 25, 2026 and November 25, 2026 For additional information, please contact Delightful Foods at 510-710-0665 or Delightfulfoods1978@gmail.com , Monday through Friday, from 9 a.m. to 5 p.m. Pacific Time.",
+   "lots": [],
+   "best_by_ranges": [],
+   "distribution_states": [
+    "CA"
+   ],
+   "nationwide": false,
+   "distribution_raw": "California-Includes farmers markets and events",
+   "classification": null,
+   "class_pending": true,
+   "reason": "Undeclared wheat, milk, and/or sulfites",
+   "recall_date": "2026-12-01",
+   "report_date": "2026-12-01",
+   "status": "Announced",
+   "notice_type": "recall",
+   "action": "Do not eat/use. Check the official notice and follow its instructions.",
+   "source_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "announcement_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "event_id": null,
+   "announcement_title": "Delightful Foods-Affected \"Golden Crust\" Dessert Pies 12/01/2026",
+   "announcement_products": 1,
+   "manual_entry": false,
+   "scan_entry": true,
+   "found_via": "state agency listing",
+   "company_statement_fetch": "direct",
+   "expires_after_days": 60,
+   "notice_via": "CA Department of Public Health",
+   "state_agency_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "first_seen": "2026-12-31",
    "last_seen": "2026-12-31"
   },
   {
@@ -5886,6 +6838,11 @@
    "fda_report_kind": "weekly 2026-12-30",
    "fda_report_url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
    "classification_date": "2026-12-18",
+   "announcement_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "announcement_source": "COMPANY-NOTICE",
+   "company_notice_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "state_agency_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "notice_via": "WA Department of Health",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-31"
   },
@@ -5921,6 +6878,9 @@
    "classification_date": "2026-12-22",
    "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-possible-health-risk",
    "announcement_source": "FDA-ANNOUNCEMENT",
+   "company_notice_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "state_agency_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "notice_via": "CA Department of Public Health",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-31"
   },
@@ -8171,6 +9131,9 @@
    "classification_date": "2026-12-17",
    "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health",
    "announcement_source": "FDA-ANNOUNCEMENT",
+   "company_notice_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "state_agency_url": "https://www.cdph.ca.gov/ceh/dfdcs/fdbprograms/foodsafetyprogram/foodrecalls/",
+   "notice_via": "CA Department of Public Health",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-31"
   },
@@ -8685,6 +9648,9 @@
    "classification_date": "2026-12-18",
    "announcement_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
    "announcement_source": "FDA-ANNOUNCEMENT",
+   "company_notice_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "state_agency_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "notice_via": "WA Department of Health",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-31"
   },
@@ -8965,6 +9931,11 @@
    "action": "Do not eat/use. Check the official notice; return to place of purchase or discard per firm instructions.",
    "source_url": "https://api.fda.gov/food/enforcement.json?search=recall_number:\"H-0240-2027\"",
    "event_id": "100345",
+   "announcement_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "announcement_source": "COMPANY-NOTICE",
+   "company_notice_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "state_agency_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "notice_via": "WA Department of Health",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-31"
   },
@@ -14171,6 +15142,9 @@
    "announcement_title": "Delicious Food Distribution Inc. Issues Alert on Undeclared Sulfites in \u201cAyyub Natural Organic Apricots with Pits\u201d",
    "announcement_products": 1,
    "product_type": "Food & Beverages Allergens",
+   "company_notice_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "state_agency_url": "https://doh.wa.gov/you-and-your-family/food-safety/recalls",
+   "notice_via": "WA Department of Health",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-31"
   },
