@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2027-01-01T20:20:20-05:00",
+  "generated": "2027-01-01T20:24:09-05:00",
   "fda_ongoing_api_total": 1055,
   "counts": {
    "FDA": 1132,
@@ -930,7 +930,14 @@
    "lots": [
     "0926094"
    ],
-   "best_by_ranges": [],
+   "best_by_ranges": [
+    {
+     "start": "2029-09",
+     "end": "2029-09",
+     "raw": "09/2029",
+     "kind": "best by"
+    }
+   ],
    "distribution_states": [
     "CA",
     "CO",
@@ -961,7 +968,7 @@
    "report_date": "2027-01-01",
    "status": "Announced",
    "notice_type": "recall",
-   "action": "Do not eat/use. Return to the place of purchase for a refund or discard, per the official notice.",
+   "action": "Do not eat/use. Consumers who have this affected product lot should stop using it now and contact the company to seek a refund. Please do not throw the product away.",
    "source_url": "https://www.prnewswire.com/news-releases/core-nutritionals-llc-recalls-core-glucose-disposal-agent-dietary-supplement-due-to-undeclared-caffeine-302977256.html",
    "announcement_url": "https://www.prnewswire.com/news-releases/core-nutritionals-llc-recalls-core-glucose-disposal-agent-dietary-supplement-due-to-undeclared-caffeine-302977256.html",
    "event_id": null,
