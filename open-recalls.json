@@ -1,19 +1,19 @@
 {
  "meta": {
-  "generated": "2027-01-01T08:13:50-05:00",
+  "generated": "2027-01-01T20:20:20-05:00",
   "fda_ongoing_api_total": 1055,
   "counts": {
    "FDA": 1132,
    "FSIS": 7,
-   "total": 1226,
-   "with_upcs": 697,
+   "total": 1227,
+   "with_upcs": 698,
    "class_I": 528,
    "FDA-ANNOUNCEMENT": 73,
-   "COMPANY-NOTICE": 14,
-   "class_pending": 89,
+   "COMPANY-NOTICE": 15,
+   "class_pending": 90,
    "merged_announcements": 34,
    "fda_report_direct": 77,
-   "company_scan": 9,
+   "company_scan": 10,
    "state_notices": 9
   },
   "fda_report_stats": {
@@ -111,29 +111,34 @@
   },
   "company_scan_stats": {
    "days": 3,
-   "prn_candidates": 0,
-   "news_leads": 175,
+   "prn_candidates": 1,
+   "news_leads": 164,
    "statements_checked": 1,
    "accepted": [],
    "covered": [],
    "rejected": [],
-   "lead_lookups": 38,
+   "lead_lookups": 37,
    "prn_rss_items": 20,
-   "prn_sitemap_items": 739,
-   "access_sitemap_items": 1848,
-   "ein_sitemap_items": 606,
-   "wire_candidates": 0,
-   "lead_groups": 49,
+   "prn_sitemap_items": 632,
+   "access_sitemap_items": 2082,
+   "ein_sitemap_items": 445,
+   "wire_candidates": 1,
+   "lead_groups": 51,
    "explained_groups": [
     {
-     "lead": "Dairy product recall: Point Reyes Farmstead Cheese - Maui Now",
-     "explained_by": "FDA-ANNOUNCEMENT:robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
-     "n": 39
-    },
-    {
-     "lead": "Recall alert: South Asian Food recalls uneviscerated Dry Silver Pomfret - WSB-TV",
+     "lead": "December food recalls in Texas flagged cereals, spoiled drinks and dried fish - Houston Chronicle",
      "explained_by": "FDA-ANNOUNCEMENT:south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
      "n": 3
+    },
+    {
+     "lead": "North Bay cheesemaker recalls soft cheeses over potential Listeria contamination - The Press Democrat",
+     "explained_by": "FDA-ANNOUNCEMENT:robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
+     "n": 50
+    },
+    {
+     "lead": "Recall alert: South Asian Food recalls uneviscerated Dry Silver Pomfret - WHIO TV",
+     "explained_by": "FDA-ANNOUNCEMENT:south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+     "n": 2
     },
     {
      "lead": "Cakes added to recall for Listeria risk - Food Safety News",
@@ -141,24 +146,9 @@
      "n": 3
     },
     {
-     "lead": "Ballerina Farm Recalls Two Jarred Food Products Over Botulism Concerns - Quality Assurance & Food Safety",
-     "explained_by": "FDA-ANNOUNCEMENT:ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
-     "n": 15
-    },
-    {
-     "lead": "Throw away now: Major grocery store chain recalls popular party dip - Cleveland.com",
-     "explained_by": "FDA-ANNOUNCEMENT:superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip",
-     "n": 12
-    },
-    {
-     "lead": "FDA report links nationwide fish recall to botulism risk - Houston Chronicle",
-     "explained_by": "COMPANY-NOTICE:state-ny-blue-water-issues-alert-uneviscerated-sea-king-dry-suri-cut-small-head-hairtail",
-     "n": 2
-    },
-    {
-     "lead": "Hy-Vee brand ranch dip voluntarily recalled due to undeclared egg - weareiowa.com",
-     "explained_by": "FDA-ANNOUNCEMENT:superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip",
-     "n": 2
+     "lead": "Dairy product recall: Point Reyes Farmstead Cheese - Maui Now",
+     "explained_by": "FDA-ANNOUNCEMENT:robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
+     "n": 6
     },
     {
      "lead": "Amy\u2019s Kitchen Just Recalled This Beloved Vegan Product in 12 States - VegNews.com",
@@ -166,9 +156,9 @@
      "n": 1
     },
     {
-     "lead": "Abbott recalls some therapeutic nutrition products - upi",
-     "explained_by": "FDA-ANNOUNCEMENT:abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
-     "n": 4
+     "lead": "Ballerina Farm recalls tomato relish and pear-apple sauce sold in Utah - KMYU",
+     "explained_by": "FDA-ANNOUNCEMENT:ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
+     "n": 8
     },
     {
      "lead": "Original Sandwich King Recall: Ohio, West Virginia List - Digital Boom",
@@ -176,14 +166,39 @@
      "n": 5
     },
     {
+     "lead": "Hy Vee Ranch Dip Recalled For Undeclared Egg - Food Poisoning Bulletin",
+     "explained_by": "FDA-ANNOUNCEMENT:superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip",
+     "n": 4
+    },
+    {
+     "lead": "Sea King Dry Suri Cut Fish Recalled For Botulism Risk - Food Poisoning Bulletin",
+     "explained_by": "COMPANY-NOTICE:state-ny-blue-water-issues-alert-uneviscerated-sea-king-dry-suri-cut-small-head-hairtail",
+     "n": 1
+    },
+    {
+     "lead": "California Snax Hummus Recall: Sesame Not on the Label - Digital Boom",
+     "explained_by": "FDA-ANNOUNCEMENT:california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
+     "n": 1
+    },
+    {
+     "lead": "Post Consumer Brands Recalls Great Value, Malt-O-Meal and Other Cereals Over Choking Risk. What Parents Need to Check - NewsBreak: Local News & Alerts",
+     "explained_by": "FDA:H-0332-2027",
+     "n": 1
+    },
+    {
      "lead": "Hy-Vee dip recalled because of undeclared egg - NewsBreak: Local News & Alerts",
      "explained_by": "FDA-ANNOUNCEMENT:superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip",
      "n": 1
+    },
+    {
+     "lead": "Abbott recalls some Ensure, Glucerna cartons | ONTV News - OrionONTV",
+     "explained_by": "FDA-ANNOUNCEMENT:abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
+     "n": 1
     }
    ],
-   "leads_written": 38,
-   "rejected_count": 1,
-   "stored_notices": 3
+   "leads_written": 54,
+   "rejected_count": 2,
+   "stored_notices": 4
   },
   "state_feed_stats": {
    "window_days": 30,
@@ -200,26 +215,18 @@
    "covered": [],
    "rejected": [],
    "deferred": 0,
-   "fetches": 9,
+   "fetches": 10,
    "stored_notices": 30
   },
   "include_fsis_pha": false,
   "announcement_stats": {
-   "listed": 32,
+   "listed": 35,
    "food": 29,
    "page_errors": 0,
    "manual_rows": 36,
    "rss_items": 20,
-   "ein_links": 83,
+   "ein_links": 87,
    "extra_announcements": [
-    {
-     "slug": "robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
-     "via": "fda food-safety rss"
-    },
-    {
-     "slug": "gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
-     "via": "ein presswire copy of fda announcement"
-    },
     {
      "slug": "advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black-due-undeclared-dmaa",
      "via": "ein presswire copy of fda announcement"
@@ -245,6 +252,18 @@
      "via": "ein presswire copy of fda announcement"
     },
     {
+     "slug": "fresh-ready-foods-llc-expands-recall-include-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-and",
+     "via": "ein presswire copy of fda announcement"
+    },
+    {
+     "slug": "breckenridge-pharmaceutical-inc-issues-voluntary-nationwide-consumer-level-recall-one-lot",
+     "via": "ein presswire copy of fda announcement"
+    },
+    {
+     "slug": "medline-updates-customers-and-patients-repair-and-replace-program-recall-medline-brand-beds-rails",
+     "via": "ein presswire copy of fda announcement"
+    },
+    {
      "slug": "kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
      "via": "ein presswire copy of fda announcement"
     },
@@ -258,6 +277,10 @@
     },
     {
      "slug": "larbi-inc-recalls-yellow-dock-root-because-possible-health-risk",
+     "via": "ein presswire copy of fda announcement"
+    },
+    {
+     "slug": "aldi-recalls-priano-protein-carbonara-tortelloni-and-priano-protein-herb-cheese-tortelloni-because",
      "via": "ein presswire copy of fda announcement"
     },
     {
@@ -321,8 +344,8 @@
      "via": "ein presswire copy of fda announcement"
     }
    ],
-   "extra_skipped_old": 19,
-   "company_scan_rows": 3,
+   "extra_skipped_old": 21,
+   "company_scan_rows": 4,
    "state_rows": 30
   },
   "announcement_merges": [
@@ -883,11 +906,74 @@
     ]
    }
   ],
-  "issues": [
-   "state recalls CT list failed https://portal.ct.gov/dcp/news-releases-from-the-department-of-consumer-protection/2027-news-releases: HTTP Error 404: Not Found; previous state notices kept"
-  ]
+  "issues": []
  },
  "recalls": [
+  {
+   "source": "COMPANY-NOTICE",
+   "recall_number": "co-core-nutritionals-llc-recalls-core-glucose-disposal-agent-dietary-supplement-due-to-undeclared-caffeine",
+   "firm": "Core Nutritionals, LLC",
+   "product_description": "Core Nutritionals, LLC Recalls Core Glucose Disposal Agent Dietary Supplement Due to Undeclared Caffeine",
+   "brand": null,
+   "upcs": [
+    "850080302682"
+   ],
+   "upcs_raw": [
+    {
+     "raw": "8 50080 30268 2",
+     "normalized": "850080302682",
+     "check_digit_valid": true,
+     "labeled": false
+    }
+   ],
+   "code_info": "STATESVILLE, N.C. , Jan. 1, 2027 /PRNewswire/ -- Core Nutritionals, LLC is recalling one lot of Core Clinical Strength Glucose Disposal Agent (GDA), a dietary supplement sold in jars of 180 vegetable capsules, because it contains undeclared caffeine. The recall covers lot 0926094 only.\nContinue Reading\nCore GDA, lot 0926094, 180 Vegetable Capsules\nLaboratory tests by the firm found between 1,615 mg and 2,190 mg of caffeine in each 6-capsule serving, or roughly 270 mg to 365 mg per capsule. A cup of coffee has roughly 80 mg to 100 mg. Symptoms of caffeine overdose can include rapid or dangerously erratic heartbeat, seizures, and death. Vomiting, diarrhea, stupor, and disorientation are also symptoms of caffeine toxicity. People who are sensitive to caffeine, are pregnant, or have a heart or seizure condition are at greater risk.\nOn November 11th, 2026, the company's contract manufacturer notified the company in writing that caffeine had mistakenly been used in place of the green coffee bean extract listed on the label. The same day the company both stopped distribution and initiated a recall of the affected lot.\nThe company has received six reports of adverse events to date associated with this lot.\nProduct affected:\nProduct\nSize\nLot\nUPC\nBest By\nCore GDA, Clinical Strength Glucose Disposal Agent\n180 vegetable capsules\n0926094\n8 50080 30268 2\n09/2029\nThe lot number and best by date are stamped on the bottom of the jar. The product was distributed between October 5th and November 9th, 2026, through the company's online store, six retail accounts and a small number of free units, to customers in California, Colorado, Florida, Georgia, Illinois, Indiana, Massachusetts, Michigan, Nebraska, New Jersey, New York, North Carolina, Oklahoma, Pennsylvania, South Carolina, Tennessee, Texas, Virginia and West Virginia, and to one customer each in Australia and the Netherlands.\nConsumers who have this affected product lot should stop using it now and contact the company to seek a refund. Please do not throw the product away. Contact Core Nutritionals at (888) 978-2332, Monday to Friday, 9:00 a.m. to 5:00 p.m. Eastern, or email [email protected] for a full refund and, within the United States, receive a prepaid return label. Consumers should contact their healthcare provider if they have experienced any health problems associated with the use of this product.\nReactions or quality experienced with the use of this product may be reported to FDA's MedWatch Adverse Events Reporting program:\nOnline: www.fda.gov/medwatch or\nRegular Mail or Fax: obtain a reporting form at www.fda.gov/medwatch/getforms.htm or by calling 1-800-FDA-1088. Complete and return the form by mail or fax to 1-800-FDA-0178\nThis recall is being made with the knowledge of the Food and Drug Administration.\nMedia contact: Doug Miller, (888) 978-2332, [email protected]\nSOURCE Core Nutritionals, LLC",
+   "lots": [
+    "0926094"
+   ],
+   "best_by_ranges": [],
+   "distribution_states": [
+    "CA",
+    "CO",
+    "FL",
+    "GA",
+    "IL",
+    "IN",
+    "MA",
+    "MI",
+    "NC",
+    "NE",
+    "NJ",
+    "NY",
+    "OK",
+    "PA",
+    "SC",
+    "TN",
+    "TX",
+    "VA",
+    "WV"
+   ],
+   "nationwide": false,
+   "distribution_raw": "1, 2027 /PRNewswire/ -- Core Nutritionals, LLC is recalling one lot of Core Clinical Strength Glucose Disposal Agent (GDA), a dietary supplement sold in jars of 180 vegetable capsules, because it contains undeclared caffeine. The same day the company both stopped distribution and initiated a recall of the affected lot. The product was distributed between October 5th and November 9th, 2026, through the company's online store, six retail accounts and a small number of free units, to customers in California, Colorado, Florida, Georgia, Illinois, Indiana, Massachusetts, Michigan, Nebraska, New Jer",
+   "classification": null,
+   "class_pending": true,
+   "reason": "Due to Undeclared Caffeine",
+   "recall_date": "2027-01-01",
+   "report_date": "2027-01-01",
+   "status": "Announced",
+   "notice_type": "recall",
+   "action": "Do not eat/use. Return to the place of purchase for a refund or discard, per the official notice.",
+   "source_url": "https://www.prnewswire.com/news-releases/core-nutritionals-llc-recalls-core-glucose-disposal-agent-dietary-supplement-due-to-undeclared-caffeine-302977256.html",
+   "announcement_url": "https://www.prnewswire.com/news-releases/core-nutritionals-llc-recalls-core-glucose-disposal-agent-dietary-supplement-due-to-undeclared-caffeine-302977256.html",
+   "event_id": null,
+   "announcement_title": "Core Nutritionals, LLC Recalls Core Glucose Disposal Agent Dietary Supplement Due to Undeclared Caffeine",
+   "announcement_products": 1,
+   "company_statement_fetch": "direct",
+   "found_via": "prnewswire product recalls rss",
+   "scan_entry": true,
+   "expires_after_days": 60,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
   {
    "source": "FDA-ANNOUNCEMENT",
    "recall_number": "robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
@@ -983,7 +1069,6 @@
    "announcement_title": "Robert Giacomini Dairy, Inc. dba Point Reyes Farmstead Cheese Company Voluntarily Recalls Soft-Ripened Cheese Products Because of Listeria Monocytogenes",
    "announcement_products": 1,
    "product_type": "Food & Beverages Cheese/Cheese Product Foodborne Illness",
-   "fda_announcement_via": "fda food-safety rss",
    "first_seen": "2026-12-31",
    "last_seen": "2027-01-01"
   },
